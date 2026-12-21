@@ -405,8 +405,20 @@ const menuColumns = [
     .menu-overlay__grid {
       grid-template-columns: 1fr;
     }
-    .site-header__logo-img {
-      height: 32px;
+    .site-header__inner {
+      gap: 1rem;
+    }
+    .site-header__logo {
+      flex: 0 1 278px;
+      min-width: 0;
+    }
+    .site-header__logo :global(img.site-header__logo-img) {
+      width: 100%;
+      height: auto;
+    }
+    .site-header__actions {
+      flex-shrink: 0;
+      gap: 0.5rem;
     }
   }
 </style>
