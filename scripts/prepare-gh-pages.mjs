@@ -62,6 +62,11 @@ for (const file of htmlFiles) {
     `$1${FULL_BASE}$2`
   );
 
+  // The GitHub Pages copy is a demo: keep it out of search results so it can't compete with davidallen.com.
+  // robots.txt must keep allowing crawling, or search engines never see this tag.
+  html = html.replace(/<meta\s+name="robots"[^>]*>/gi, '');
+  html = html.replace(/<head>/i, '<head><meta name="robots" content="noindex, nofollow">');
+
   fs.writeFileSync(file, html, 'utf8');
   rewrittenCount++;
 }
