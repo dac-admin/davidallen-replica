@@ -1,0 +1,112 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import BlogCard from '@/components/BlogCard.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { getBlogPosts, getSeoForPath } from '@/lib/content';
+
+const posts = getBlogPosts();
+const topics = [...new Set(posts.map((p) => p.primaryTopic).filter(Boolean))].sort();
+const seo = getSeoForPath('/category/blog/');
+
+const title = seo?.seoTitle || seo?.title || 'Commercial Flooring Blog & Technical Guides | David Allen';
+const description =
+  seo?.metaDescription ||
+  seo?.description ||
+  'Expert commercial flooring guides from David Allen Company covering terrazzo, polished concrete, ceramic tile, DCOF slip resistance, lifecycle cost, and maintenance.';
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath="/category/blog/"
+  breadcrumbs={[
+    { name: 'Home', url: '/' },
+    { name: 'Blog', url: '/category/blog/' },
+  ]}
+>
+  <PageHero
+    title="Blog"
+    breadcrumbs={[
+      { name: 'Home', url: '/' },
+      { name: 'Blog', url: '/category/blog/' },
+    ]}
+  />
+
+  <section class="section">
+    <div class="container">
+      {topics.length > 1 && (
+        <div class="topic-bar" role="tablist" aria-label="Filter articles by topic">
+          <button type="button" class="topic-pill is-active" data-topic="all">All Articles ({posts.length})</button>
+          {topics.map((topic) => (
+            <button type="button" class="topic-pill" data-topic={topic}>{topic}</button>
+          ))}
+        </div>
+      )}
+
+      <div class="grid grid--3" id="blog-grid">
+        {posts.map((post) => (
+          <div class="blog-grid-item" data-topic={post.primaryTopic}>
+            <BlogCard
+              title={post.title}
+              href={`/${post.slug}/`}
+              image={post.featuredImage || 'https://davidallen.com/wp-content/uploads/2026/06/WillRogersAirport1.jpg'}
+              categories={post.categories}
+              date={post.publishDate}
+              readTime={post.readingTimeMinutes ? `${post.readingTimeMinutes} min read` : undefined}
+              excerpt={post.excerpt}
+            />
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>
+
+<style>
+  .topic-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-bottom: 2.25rem;
+  }
+
+  .topic-pill {
+    font-family: var(--font-sans);
+    font-size: 0.875rem;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--dac-border-strong);
+    background: var(--dac-white);
+    color: var(--dac-ink-body);
+    cursor: pointer;
+    transition: background-color var(--transition), color var(--transition), border-color var(--transition);
+  }
+
+  .topic-pill:hover,
+  .topic-pill.is-active {
+    background: var(--dac-blue);
+    color: var(--dac-white);
+    border-color: var(--dac-blue);
+  }
+</style>
+
+<script is:inline>
+  (() => {
+    const buttons = document.querySelectorAll('.topic-pill');
+    const items = document.querySelectorAll('.blog-grid-item');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const topic = btn.getAttribute('data-topic');
+        buttons.forEach((b) => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        items.forEach((el) => {
+          el.style.display = topic === 'all' || el.getAttribute('data-topic') === topic ? '' : 'none';
+        });
+      });
+    });
+  })();
+</script>

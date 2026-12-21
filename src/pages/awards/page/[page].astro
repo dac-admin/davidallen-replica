@@ -1,0 +1,80 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import ProjectCard from '@/components/ProjectCard.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { getAwards } from '@/lib/siteData';
+import { getSeoForPath } from '@/lib/content';
+
+export function getStaticPaths() {
+  const awards = getAwards();
+  const perPage = 10;
+  const totalPages = Math.max(3, Math.ceil(awards.length / perPage));
+  const out = [];
+  for (let p = 2; p <= totalPages; p++) {
+    out.push({
+      params: { page: String(p) },
+      props: { pageNum: p, totalPages, items: awards.slice((p - 1) * perPage, p * perPage) },
+    });
+  }
+  return out;
+}
+
+const { pageNum, totalPages, items } = Astro.props;
+const seo = getSeoForPath(`/awards/page/${pageNum}/`);
+---
+
+<BaseLayout
+  title={seo?.title || `Awards — Page ${pageNum} | David Allen Company`}
+  description={seo?.description || `Page ${pageNum} of David Allen Company's NTMA Honor Awards and commercial flooring recognition.`}
+  canonicalPath={`/awards/page/${pageNum}/`}
+  breadcrumbs={[
+    { name: 'Home', url: '/' },
+    { name: 'Awards', url: '/awards/' },
+    { name: `Page ${pageNum}`, url: `/awards/page/${pageNum}/` },
+  ]}
+>
+  <PageHero
+    eyebrow={`Awards — Page ${pageNum} of ${totalPages}`}
+    title={seo?.h1 || `David Allen Company Awards (Page ${pageNum})`}
+    breadcrumbs={[
+      { name: 'Home', url: '/' },
+      { name: 'Awards', url: '/awards/' },
+      { name: `Page ${pageNum}`, url: `/awards/page/${pageNum}/` },
+    ]}
+  />
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid--3">
+        {items.map((aw) => (
+          <ProjectCard
+            title={aw.title}
+            href={aw.path}
+            image={aw.heroImage}
+            category={aw.year ? `Award • ${aw.year}` : 'Industry Award'}
+          />
+        ))}
+      </div>
+
+      <nav class="pagination" aria-label="Awards archive pages">
+        <a href="/awards/" class="pagination__item">1</a>
+        {Array.from({ length: totalPages - 1 }, (_, i) => i + 2).map((n) =>
+          n === pageNum ? (
+            <span class="pagination__item is-current">{n}</span>
+          ) : (
+            <a href={`/awards/page/${n}/`} class="pagination__item">{n}</a>
+          )
+        )}
+      </nav>
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>
+
+<style>
+  .pagination { display: flex; justify-content: center; gap: 0.45rem; margin-top: 3rem; }
+  .pagination__item { min-width: 40px; height: 40px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--dac-border-strong); border-radius: var(--radius-sm); font-weight: 600; color: var(--dac-blue); }
+  .pagination__item.is-current, .pagination__item:hover { background: var(--dac-blue); color: var(--dac-white); border-color: var(--dac-blue); }
+</style>

@@ -1,0 +1,190 @@
+---
+export interface Props {
+  formTitle?: string;
+  formSubtitle?: string;
+  submitLabel?: string;
+  includeProjectFields?: boolean;
+  defaultSubject?: string;
+}
+
+const {
+  formTitle = 'Send Us a Message',
+  formSubtitle = 'Complete the form below and a David Allen Company representative will respond promptly.',
+  submitLabel = 'Submit Inquiry',
+  includeProjectFields = false,
+  defaultSubject = '',
+} = Astro.props;
+---
+
+<div class="dac-form-card">
+  {formTitle && <h2 class="dac-form-card__title font-serif">{formTitle}</h2>}
+  {formSubtitle && <p class="dac-form-card__sub">{formSubtitle}</p>}
+
+  <form class="dac-form" data-dac-form novalidate>
+    <div class="dac-form__row">
+      <div class="dac-form__field">
+        <label for="dac-name">Full Name <span aria-hidden="true">*</span></label>
+        <input id="dac-name" name="name" type="text" required autocomplete="name" placeholder="Jane Doe" />
+      </div>
+      <div class="dac-form__field">
+        <label for="dac-company">Company / Organization</label>
+        <input id="dac-company" name="company" type="text" autocomplete="organization" placeholder="Architecture Firm or GC" />
+      </div>
+    </div>
+
+    <div class="dac-form__row">
+      <div class="dac-form__field">
+        <label for="dac-email">Email Address <span aria-hidden="true">*</span></label>
+        <input id="dac-email" name="email" type="email" required autocomplete="email" placeholder="you@company.com" />
+      </div>
+      <div class="dac-form__field">
+        <label for="dac-phone">Phone Number</label>
+        <input id="dac-phone" name="phone" type="tel" autocomplete="tel" placeholder="(919) 555-0100" />
+      </div>
+    </div>
+
+    {includeProjectFields && (
+      <div class="dac-form__row">
+        <div class="dac-form__field">
+          <label for="dac-service">Primary Flooring Scope</label>
+          <select id="dac-service" name="service">
+            <option value="">Select a service...</option>
+            <option value="Terrazzo">Terrazzo</option>
+            <option value="Tile">Tile</option>
+            <option value="Stone">Stone</option>
+            <option value="Underlayment">Underlayment</option>
+            <option value="Carpet & Resilient Flooring">Carpet &amp; Resilient Flooring</option>
+            <option value="Polished Concrete">Polished Concrete</option>
+            <option value="Multiple Scopes">Multiple Scopes</option>
+          </select>
+        </div>
+        <div class="dac-form__field">
+          <label for="dac-location">Project City &amp; State</label>
+          <input id="dac-location" name="projectLocation" type="text" placeholder="e.g., Raleigh, NC" />
+        </div>
+      </div>
+    )}
+
+    <div class="dac-form__field">
+      <label for="dac-message">Project Details / Message <span aria-hidden="true">*</span></label>
+      <textarea
+        id="dac-message"
+        name="message"
+        rows="5"
+        required
+        placeholder={defaultSubject ? `Regarding: ${defaultSubject}` : 'Tell us about your project timeline, scope, or inquiry...'}
+      ></textarea>
+    </div>
+
+    <div class="dac-form__actions">
+      <button type="submit" class="btn btn--red">{submitLabel}</button>
+      <span class="dac-form__note">Or call us directly at <a href="tel:9198217100">(919) 821-7100</a>.</span>
+    </div>
+
+    <div class="dac-form__status" role="status" aria-live="polite" hidden></div>
+  </form>
+</div>
+
+<style>
+  .dac-form-card {
+    background: var(--dac-white);
+    border: 1px solid var(--dac-border);
+    border-top: 4px solid var(--dac-blue);
+    border-radius: var(--radius-sm);
+    padding: clamp(1.5rem, 3vw, 2.5rem);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .dac-form-card__title {
+    color: var(--dac-blue);
+    margin-bottom: 0.4rem;
+    font-size: 1.5rem;
+  }
+
+  .dac-form-card__sub {
+    margin: 0 0 1.5rem;
+    color: var(--dac-ink-muted);
+    font-size: 0.95rem;
+  }
+
+  .dac-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+  }
+
+  .dac-form__row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.1rem;
+  }
+
+  .dac-form__field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+
+  .dac-form__field label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--dac-ink-dark);
+  }
+
+  .dac-form__field label span {
+    color: var(--dac-red);
+  }
+
+  .dac-form__field input,
+  .dac-form__field select,
+  .dac-form__field textarea {
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    padding: 0.7rem 0.85rem;
+    border: 1px solid var(--dac-border-strong);
+    border-radius: var(--radius-sm);
+    background: var(--dac-white);
+    color: var(--dac-ink-dark);
+  }
+
+  .dac-form__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 0.35rem;
+  }
+
+  .dac-form__note {
+    font-size: 0.875rem;
+    color: var(--dac-ink-muted);
+  }
+
+  .dac-form__status {
+    padding: 0.85rem 1rem;
+    border-radius: var(--radius-sm);
+    background: var(--dac-blue-tint);
+    border-left: 4px solid var(--dac-blue);
+    color: var(--dac-ink-dark);
+    font-size: 0.9375rem;
+  }
+</style>
+
+<script is:inline>
+  document.querySelectorAll('[data-dac-form]').forEach((form) => {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const status = form.querySelector('.dac-form__status');
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+      if (status) {
+        status.hidden = false;
+        status.textContent =
+          'Thank you for contacting David Allen Company. Your inquiry has been recorded—for immediate assistance, please call (919) 821-7100 or email info@davidallen.com.';
+      }
+      form.reset();
+    });
+  });
+</script>

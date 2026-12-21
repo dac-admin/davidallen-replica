@@ -1,0 +1,235 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import DriveImage from '@/components/DriveImage.astro';
+import BlogCard from '@/components/BlogCard.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import CorePageRenderer from '@/components/CorePageRenderer.astro';
+import { getBlogPosts, type BlogPost } from '@/lib/content';
+import { getAllCorePages, type CorePageData } from '@/lib/siteData';
+import { renderMarkdown } from '@/lib/markdown';
+
+export function getStaticPaths() {
+  const STATIC_HANDLED = new Set([
+    '',
+    'our-work',
+    'contact-us',
+    'office-locations',
+    'estimates-bidding',
+    'history',
+    'visualizer',
+    'terrazzo-samples-gallery',
+    'industries',
+    'states',
+    'portfolio',
+    'projects',
+    'awards',
+    'testimonials',
+    'careers',
+  ]);
+
+  const paths: Array<{
+    params: { slug: string };
+    props: { kind: 'blog'; post: BlogPost } | { kind: 'core'; page: CorePageData; slug: string };
+  }> = [];
+
+  const seen = new Set<string>();
+
+  for (const post of getBlogPosts()) {
+    seen.add(post.slug);
+    paths.push({
+      params: { slug: post.slug },
+      props: { kind: 'blog', post },
+    });
+  }
+
+  for (const [rawPath, page] of Object.entries(getAllCorePages())) {
+    const clean = rawPath.replace(/^\/|\/$/g, '');
+    if (!clean || clean.includes('/') || STATIC_HANDLED.has(clean) || seen.has(clean)) continue;
+    seen.add(clean);
+    paths.push({
+      params: { slug: clean },
+      props: { kind: 'core', page, slug: clean },
+    });
+  }
+
+  return paths;
+}
+
+type Props =
+  | { kind: 'blog'; post: BlogPost }
+  | { kind: 'core'; page: CorePageData; slug: string };
+
+const props = Astro.props;
+const isBlog = props.kind === 'blog';
+const post = isBlog ? props.post : null;
+const htmlBody = post ? renderMarkdown(post.bodyMarkdown) : '';
+const related = post
+  ? getBlogPosts()
+      .filter((p) => p.slug !== post.slug)
+      .sort((a, b) => (a.primaryTopic === post.primaryTopic ? -1 : 1) - (b.primaryTopic === post.primaryTopic ? -1 : 1))
+      .slice(0, 3)
+  : [];
+---
+
+{!isBlog ? (
+  <CorePageRenderer page={props.page} slug={props.slug} />
+) : post && (
+  <BaseLayout
+    title={post.seoTitle || `${post.title} | David Allen Company`}
+    description={post.metaDescription || post.excerpt}
+    canonicalPath={`/${post.slug}/`}
+    ogType="article"
+    ogImage={post.featuredImage}
+    preloadImage={post.featuredImage}
+    publishedTime={post.publishDate}
+    modifiedTime={post.updatedDate}
+    breadcrumbs={[
+      { name: 'Home', url: '/' },
+      { name: 'Blog', url: '/category/blog/' },
+      { name: post.title, url: `/${post.slug}/` },
+    ]}
+    jsonLd={post.jsonLd}
+  >
+    <article class="article-page">
+      <header class="article-hero">
+        <div class="container container--narrow">
+          <nav aria-label="Breadcrumb" class="breadcrumbs breadcrumbs--on-dark">
+            <ol>
+              <li><a href="/">Home</a></li>
+              <li><a href="/category/blog/">Blog</a></li>
+              <li aria-current="page">{post.primaryTopic}</li>
+            </ol>
+          </nav>
+
+          <span class="eyebrow eyebrow--white">{post.primaryTopic}</span>
+          <h1 class="font-serif">{post.title}</h1>
+
+          <div class="article-meta">
+            <span>By {post.author}</span>
+            <span aria-hidden="true">&bull;</span>
+            <time datetime={post.publishDate}>Published {post.publishDate}</time>
+            {post.readingTimeMinutes && (
+              <>
+                <span aria-hidden="true">&bull;</span>
+                <span>{post.readingTimeMinutes} min read</span>
+              </>
+            )}
+          </div>
+        </div>
+      </header>
+
+      <div class="container container--narrow article-content-wrap">
+        {post.featuredImage && (
+          <figure class="article-lead-img">
+            <DriveImage
+              src={post.featuredImage}
+              alt={post.featuredImageAlt || post.title}
+              width={1200}
+              height={675}
+              widths={[640, 1024, 1400]}
+              sizes="(max-width: 920px) 100vw, 880px"
+              loading="eager"
+              fetchpriority="high"
+            />
+          </figure>
+        )}
+
+        <div class="prose article-prose" set:html={htmlBody} />
+
+        {post.tags && post.tags.length > 0 && (
+          <div class="article-tags" aria-label="Article topics">
+            {post.tags.map((tag) => (
+              <span class="article-tag">{tag}</span>
+            ))}
+          </div>
+        )}
+      </div>
+    </article>
+
+    {related.length > 0 && (
+      <section class="section section--light">
+        <div class="container">
+          <h2 class="dac-heading">Related Commercial Flooring Guides</h2>
+          <div class="grid grid--3">
+            {related.map((rel) => (
+              <BlogCard
+                title={rel.title}
+                href={`/${rel.slug}/`}
+                image={rel.featuredImage || 'https://davidallen.com/wp-content/uploads/2026/06/WillRogersAirport1.jpg'}
+                categories={rel.categories}
+                date={rel.publishDate}
+                readTime={rel.readingTimeMinutes ? `${rel.readingTimeMinutes} min read` : undefined}
+                excerpt={rel.excerpt}
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+    )}
+
+    <CtaBand
+      title={post.ctaHeading || 'Planning a Commercial Flooring Project?'}
+      description={post.ctaText || 'Connect with David Allen Company for expert estimating, value engineering, and commercial installation across terrazzo, tile, stone, and polished concrete.'}
+      primaryHref={post.ctaHref || '/estimates-bidding/'}
+    />
+  </BaseLayout>
+)}
+
+<style>
+  .article-hero {
+    background-color: var(--dac-blue);
+    color: var(--dac-white);
+    padding-top: calc(var(--header-height) + clamp(2.75rem, 5vw, 4rem));
+    padding-bottom: clamp(2.75rem, 5vw, 4rem);
+  }
+
+  .article-hero h1 {
+    color: var(--dac-white);
+    font-size: clamp(1.85rem, 3.2vw, 2.75rem);
+    margin-bottom: 1rem;
+  }
+
+  .article-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.88);
+  }
+
+  .article-content-wrap {
+    padding-block: clamp(2.25rem, 4vw, 3.5rem);
+  }
+
+  .article-lead-img {
+    margin: 0 0 2rem;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .article-lead-img img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
+  .article-tags {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--dac-border);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .article-tag {
+    font-size: 0.8rem;
+    font-weight: 600;
+    background: var(--dac-blue-tint);
+    color: var(--dac-blue);
+    padding: 0.3rem 0.75rem;
+    border-radius: 999px;
+  }
+</style>

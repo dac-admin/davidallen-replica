@@ -1,0 +1,76 @@
+---
+import { resolveAsset, buildDriveSrcSet, buildDriveImageUrl, isDriveImageUrl } from '@/lib/assets';
+
+export interface Props {
+  /** Original URL, Drive CDN URL, filename, or manifest key */
+  src: string;
+  alt?: string;
+  width?: number;
+  height?: number;
+  sizes?: string;
+  widths?: number[];
+  class?: string;
+  style?: string;
+  loading?: 'lazy' | 'eager';
+  fetchpriority?: 'high' | 'low' | 'auto';
+  decoding?: 'async' | 'sync' | 'auto';
+  decorative?: boolean;
+  /** Optional object-fit helper */
+  fit?: 'cover' | 'contain' | 'fill' | 'none';
+}
+
+const {
+  src,
+  alt,
+  width,
+  height,
+  sizes = '(max-width: 768px) 100vw, 1200px',
+  widths = [480, 800, 1200, 1600],
+  class: className = '',
+  style = '',
+  loading = 'lazy',
+  fetchpriority = 'auto',
+  decoding = loading === 'eager' ? 'sync' : 'async',
+  decorative = false,
+  fit,
+} = Astro.props;
+
+const asset = resolveAsset(src);
+const resolvedUrl = asset.cdnUrl;
+const resolvedWidth = width ?? asset.width ?? 1200;
+const resolvedHeight = height ?? asset.height ?? 800;
+const resolvedAlt = decorative ? '' : (alt ?? asset.alt ?? 'David Allen Company specialty flooring');
+
+const isSvg = resolvedUrl.endsWith('.svg') || asset.type === 'svg' || asset.filename?.endsWith('.svg');
+// Google's =w{width}-rw resizer strips VP8X alpha on PNG-derived WebPs (rendering black backgrounds).
+// Serve the already-optimized bare cdnUrl for PNG/GIF/SVG assets to preserve crisp alpha transparency!
+const mayHaveAlpha = /\.(png|gif|svg)$/i.test(asset.filename || asset.originalUrl || '');
+const canSrcSet = !isSvg && !mayHaveAlpha && isDriveImageUrl(resolvedUrl);
+const maxW = Math.max(resolvedWidth, 1600);
+const filteredWidths = widths.filter((w) => w <= maxW * 1.25);
+const srcset = canSrcSet ? buildDriveSrcSet(resolvedUrl, filteredWidths.length ? filteredWidths : [480, 800, 1200]) : undefined;
+const defaultSrc = canSrcSet
+  ? buildDriveImageUrl(resolvedUrl, Math.min(Math.max(resolvedWidth, 800), 1920))
+  : resolvedUrl;
+
+const combinedStyle = [
+  fit ? `object-fit:${fit};` : '',
+  style,
+].filter(Boolean).join('');
+---
+
+<img
+  src={defaultSrc}
+  srcset={srcset}
+  sizes={srcset ? sizes : undefined}
+  alt={resolvedAlt}
+  width={resolvedWidth}
+  height={resolvedHeight}
+  loading={loading}
+  decoding={decoding}
+  fetchpriority={fetchpriority}
+  class={className || undefined}
+  style={combinedStyle || undefined}
+  aria-hidden={decorative ? 'true' : undefined}
+  referrerpolicy="no-referrer"
+/>

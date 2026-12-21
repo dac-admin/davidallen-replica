@@ -1,0 +1,49 @@
+---
+import SEOHead, { type BreadcrumbItem } from '@/components/SEOHead.astro';
+import Header from '@/components/Header.astro';
+import Footer from '@/components/Footer.astro';
+import '@/styles/global.css';
+
+export interface Props {
+  title: string;
+  description: string;
+  canonicalPath?: string;
+  ogImage?: string;
+  ogType?: 'website' | 'article';
+  noindex?: boolean;
+  preloadImage?: string;
+  preloadImageSizes?: string;
+  breadcrumbs?: BreadcrumbItem[];
+  jsonLd?: Record<string, unknown> | Array<Record<string, unknown>>;
+  publishedTime?: string;
+  modifiedTime?: string;
+}
+
+const props = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <SEOHead {...props} />
+  </head>
+  <body class="dac-body">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <Header />
+    <main id="main-content" tabindex="-1">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>
+
+<style is:global>
+  .dac-body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  #main-content {
+    flex: 1 0 auto;
+  }
+</style>

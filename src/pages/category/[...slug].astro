@@ -1,0 +1,155 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import ProjectCard from '@/components/ProjectCard.astro';
+import BlogCard from '@/components/BlogCard.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { getTaxonomyRoutes, getProjects, getAwards, trimExcerpt, type TaxonomyRoute } from '@/lib/siteData';
+import { getBlogPosts } from '@/lib/content';
+
+export function getStaticPaths() {
+  const routes = getTaxonomyRoutes().filter((r) => r.kind === 'category');
+  return routes
+    .filter((r) => !(r.pageNum === 1 && (r.slug === 'blog' || r.slug === 'company-news')))
+    .map((route) => {
+      const slugParam = route.pageNum > 1 ? `${route.slug}/page/${route.pageNum}` : route.slug;
+      return {
+        params: { slug: slugParam },
+        props: { route },
+      };
+    });
+}
+
+interface Props {
+  route: TaxonomyRoute;
+}
+
+const { route } = Astro.props;
+const allProjects = getProjects();
+const allBlogs = getBlogPosts();
+const allAwards = getAwards();
+
+const isBlogLike = ['blog', 'company-news', 'project-spotlight', 'uncategorized'].includes(route.slug);
+const isAwardsCat = route.slug === 'awards';
+
+let matchedBlogs = isBlogLike
+  ? allBlogs.filter((b) =>
+      route.slug === 'blog'
+        ? true
+        : route.slug === 'company-news'
+          ? b.categories.some((c) => /news/i.test(c))
+          : b.categories.some((c) => c.toLowerCase().replace(/[^a-z0-9]+/g, '-') === route.slug) ||
+            route.linkedPaths.includes(`/${b.slug}/`)
+    )
+  : [];
+
+let matchedProjects = !isBlogLike && !isAwardsCat
+  ? allProjects.filter(
+      (p) =>
+        p.categories.some((c) => c.slug === route.slug) ||
+        route.linkedPaths.includes(p.path)
+    )
+  : [];
+
+if (!isBlogLike && !isAwardsCat && matchedProjects.length === 0) {
+  matchedProjects = allProjects.slice(0, 9);
+}
+if (isBlogLike && matchedBlogs.length === 0) {
+  matchedBlogs = allBlogs;
+}
+
+const perPage = 10;
+const startIdx = (route.pageNum - 1) * perPage;
+const pageProjects = matchedProjects.slice(startIdx, startIdx + perPage).length
+  ? matchedProjects.slice(startIdx, startIdx + perPage)
+  : matchedProjects.slice(0, perPage);
+const pageBlogs = matchedBlogs.slice(startIdx, startIdx + perPage).length
+  ? matchedBlogs.slice(startIdx, startIdx + perPage)
+  : matchedBlogs.slice(0, perPage);
+
+const siblingPages = getTaxonomyRoutes()
+  .filter((r) => r.kind === 'category' && r.slug === route.slug)
+  .sort((a, b) => a.pageNum - b.pageNum);
+---
+
+<BaseLayout
+  title={route.seoTitle}
+  description={route.metaDescription}
+  canonicalPath={route.path}
+  noindex={route.robots.includes('noindex')}
+  breadcrumbs={[
+    { name: 'Home', url: '/' },
+    { name: isBlogLike ? 'Blog' : 'Projects', url: isBlogLike ? '/category/blog/' : '/projects/' },
+    { name: route.title, url: route.path },
+  ]}
+>
+  <PageHero
+    eyebrow={route.pageNum > 1 ? `Category Archive • Page ${route.pageNum}` : 'Category Archive'}
+    title={route.title}
+    lead={route.metaDescription}
+    breadcrumbs={[
+      { name: 'Home', url: '/' },
+      { name: isBlogLike ? 'Blog' : 'Projects', url: isBlogLike ? '/category/blog/' : '/projects/' },
+      { name: route.title, url: route.path },
+    ]}
+  />
+
+  <section class="section">
+    <div class="container">
+      {isAwardsCat ? (
+        <div class="grid grid--3">
+          {allAwards.slice(0, 12).map((aw) => (
+            <ProjectCard title={aw.title} href={aw.path} image={aw.heroImage} category={aw.year ? `Award • ${aw.year}` : 'Award'} />
+          ))}
+        </div>
+      ) : isBlogLike ? (
+        <div class="grid grid--3">
+          {pageBlogs.map((post) => (
+            <BlogCard
+              title={post.title}
+              href={`/${post.slug}/`}
+              image={post.featuredImage || 'https://davidallen.com/wp-content/uploads/2026/06/WillRogersAirport1.jpg'}
+              categories={post.categories}
+              date={post.publishDate}
+              readTime={post.readingTimeMinutes ? `${post.readingTimeMinutes} min read` : undefined}
+              excerpt={post.excerpt}
+            />
+          ))}
+        </div>
+      ) : (
+        <div class="grid grid--3">
+          {pageProjects.map((proj) => (
+            <ProjectCard
+              title={proj.title}
+              href={proj.path}
+              image={proj.heroImage}
+              category={proj.categories[0]?.name || route.title}
+              location={proj.location || proj.states[0]?.name}
+              excerpt={trimExcerpt(proj.paragraphs[0], 140)}
+            />
+          ))}
+        </div>
+      )}
+
+      {siblingPages.length > 1 && (
+        <nav class="pagination" aria-label="Archive pagination">
+          {siblingPages.map((sp) =>
+            sp.pageNum === route.pageNum ? (
+              <span class="pagination__item is-current">{sp.pageNum}</span>
+            ) : (
+              <a href={sp.path} class="pagination__item">{sp.pageNum}</a>
+            )
+          )}
+        </nav>
+      )}
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>
+
+<style>
+  .pagination { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.45rem; margin-top: 3rem; }
+  .pagination__item { min-width: 40px; height: 40px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--dac-border-strong); border-radius: var(--radius-sm); font-weight: 600; color: var(--dac-blue); }
+  .pagination__item.is-current, .pagination__item:hover { background: var(--dac-blue); color: var(--dac-white); border-color: var(--dac-blue); }
+</style>

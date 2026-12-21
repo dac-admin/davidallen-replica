@@ -1,0 +1,21 @@
+{
+  "name": "davidallen-replica",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "build:gh-pages": "node scripts/prepare-gh-pages.mjs",
+    "preview": "node scripts/serve.mjs",
+    "preview:astro": "astro preview --host 127.0.0.1 --port 4321"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.2.1",
+    "astro": "^5.5.0"
+  },
+  "devDependencies": {
+    "gray-matter": "^4.0.3",
+    "marked": "^18.4.2"
+  }
+}

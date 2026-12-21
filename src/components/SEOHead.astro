@@ -1,0 +1,191 @@
+---
+import { resolveAsset, isDriveImageUrl } from '@/lib/assets';
+
+export interface BreadcrumbItem {
+  name: string;
+  url: string;
+}
+
+export interface Props {
+  title: string;
+  description: string;
+  canonicalPath?: string;
+  ogImage?: string;
+  ogType?: 'website' | 'article';
+  noindex?: boolean;
+  preloadImage?: string;
+  preloadImageSizes?: string;
+  breadcrumbs?: BreadcrumbItem[];
+  jsonLd?: Record<string, unknown> | Array<Record<string, unknown>>;
+  publishedTime?: string;
+  modifiedTime?: string;
+}
+
+const SITE_URL = 'https://davidallen.com';
+const SITE_NAME = 'David Allen Company';
+
+const {
+  title,
+  description,
+  canonicalPath = Astro.url.pathname,
+  ogImage,
+  ogType = 'website',
+  noindex = false,
+  preloadImage,
+  preloadImageSizes = '100vw',
+  breadcrumbs,
+  jsonLd,
+  publishedTime,
+  modifiedTime,
+} = Astro.props;
+
+const cleanPath = canonicalPath.startsWith('/') ? canonicalPath : `/${canonicalPath}`;
+const normalizedPath = cleanPath.endsWith('/') || cleanPath.includes('.') ? cleanPath : `${cleanPath}/`;
+const canonicalUrl = `${SITE_URL}${normalizedPath}`;
+
+function polishMetaDescription(raw: string, pathForPage: string): string {
+  let d = (raw || '').replace(/\s+/g, ' ').trim();
+  if (!d) return 'David Allen Company — specialty commercial terrazzo, tile, natural stone, and flooring contractor since 1920.';
+  d = d
+    .replace(/\.\s*Trusted by\.?$/i, '.')
+    .replace(/,\s*technical precision,\s*and\.?$/i, ' and technical precision.')
+    .replace(/\s+built to\.?$/i, ' built to last.')
+    .replace(/,\s*(?:and|or)\.?\s*$/i, '.')
+    .replace(/\s+(?:and|or|by|for|with|of|to|in|the|a|an|from|on|at|as|into|across|via|including|featuring)\.?\s*$/i, '.');
+  if (!/[.!?]$/.test(d)) d += '.';
+  const pageMatch = pathForPage.match(/\/page\/(\d+)\/$/i);
+  if (pageMatch && !new RegExp(`page\\s+${pageMatch[1]}\\b`, 'i').test(d)) {
+    d = d.replace(/\.$/, '') + ` (Page ${pageMatch[1]}).`;
+  }
+  return d;
+}
+
+const cleanDescription = polishMetaDescription(description, normalizedPath);
+
+const resolvedOg = ogImage ? resolveAsset(ogImage).cdnUrl : resolveAsset('hero-default').cdnUrl;
+const ogImageUrl = isDriveImageUrl(resolvedOg) ? `${resolvedOg}=w1200-rw` : resolvedOg;
+
+const resolvedPreload = preloadImage ? resolveAsset(preloadImage).cdnUrl : undefined;
+const preloadHref = resolvedPreload && isDriveImageUrl(resolvedPreload)
+  ? `${resolvedPreload}=w1600-rw`
+  : resolvedPreload;
+const preloadSrcSet = resolvedPreload && isDriveImageUrl(resolvedPreload)
+  ? [640, 1024, 1600, 1920].map((w) => `${resolvedPreload}=w${w}-rw ${w}w`).join(', ')
+  : undefined;
+
+const organizationSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  '@id': `${SITE_URL}/#organization`,
+  name: 'David Allen Company',
+  legalName: 'David Allen Company, Inc.',
+  url: SITE_URL,
+  foundingDate: '1920',
+  telephone: '+1-919-821-7100',
+  email: 'info@davidallen.com',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: '150 Rush Street',
+    addressLocality: 'Raleigh',
+    addressRegion: 'NC',
+    postalCode: '27603',
+    addressCountry: 'US',
+  },
+  sameAs: [
+    'https://www.facebook.com/davidallencompany',
+    'https://x.com/davidallen_co',
+    'https://www.instagram.com/davidallencompany/',
+    'https://www.linkedin.com/company/david-allen-company-inc.',
+    'https://www.youtube.com/@davidallencompany9630',
+  ],
+};
+
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': `${SITE_URL}/#website`,
+  url: SITE_URL,
+  name: SITE_NAME,
+  publisher: { '@id': `${SITE_URL}/#organization` },
+};
+
+const breadcrumbSchema = breadcrumbs && breadcrumbs.length > 0
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: breadcrumbs.map((item, idx) => ({
+        '@type': 'ListItem',
+        position: idx + 1,
+        name: item.name,
+        item: item.url.startsWith('http') ? item.url : `${SITE_URL}${item.url}`,
+      })),
+    }
+  : null;
+
+const schemas: Array<Record<string, unknown>> = [organizationSchema, websiteSchema];
+if (breadcrumbSchema) schemas.push(breadcrumbSchema);
+if (jsonLd) {
+  if (Array.isArray(jsonLd)) {
+    schemas.push(...jsonLd);
+  } else {
+    schemas.push(jsonLd);
+  }
+}
+---
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link
+  rel="icon"
+  type="image/svg+xml"
+  href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231357AA'/%3E%3Cpath d='M16 16h32v32H16z' fill='none' stroke='%23ffffff' stroke-width='4'/%3E%3Cpath d='M16 16l32 32M48 16L16 48' stroke='%23ffffff' stroke-width='4'/%3E%3C/svg%3E"
+/>
+<title>{title}</title>
+<meta name="description" content={cleanDescription} />
+<link rel="canonical" href={canonicalUrl} />
+{noindex && <meta name="robots" content="noindex, follow" />}
+
+<!-- Performance preconnects -->
+<link rel="preconnect" href="https://lh3.googleusercontent.com" crossorigin />
+<link rel="dns-prefetch" href="https://lh3.googleusercontent.com" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+<!-- Typography: Libre Baskerville (serif) + Plus Jakarta Sans (clean geometric grotesk matching Stage Grotesk) -->
+<link
+  rel="stylesheet"
+  href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+/>
+
+{preloadHref && (
+  <link
+    rel="preload"
+    as="image"
+    href={preloadHref}
+    imagesrcset={preloadSrcSet}
+    imagesizes={preloadImageSizes}
+    fetchpriority="high"
+  />
+)}
+
+<!-- Open Graph -->
+<meta property="og:site_name" content={SITE_NAME} />
+<meta property="og:type" content={ogType} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={cleanDescription} />
+<meta property="og:url" content={canonicalUrl} />
+{ogImageUrl && <meta property="og:image" content={ogImageUrl} />}
+{publishedTime && <meta property="article:published_time" content={publishedTime} />}
+{modifiedTime && <meta property="article:modified_time" content={modifiedTime} />}
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@davidallen_co" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={cleanDescription} />
+{ogImageUrl && <meta name="twitter:image" content={ogImageUrl} />}
+
+<!-- Structured Data (JSON-LD) -->
+{schemas.map((schema) => (
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+))}

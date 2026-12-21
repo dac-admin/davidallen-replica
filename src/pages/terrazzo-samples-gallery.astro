@@ -1,0 +1,69 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import DriveImage from '@/components/DriveImage.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { getSamples } from '@/lib/siteData';
+import { getSeoForPath } from '@/lib/content';
+
+const samples = getSamples();
+const seo = getSeoForPath('/terrazzo-samples-gallery/');
+---
+
+<BaseLayout
+  title={seo?.title || 'Terrazzo Samples Gallery | David Allen Company'}
+  description={seo?.description || 'Browse David Allen Company curated commercial terrazzo samples featuring marble, recycled glass, mother-of-pearl, and custom epoxy resin blends.'}
+  canonicalPath="/terrazzo-samples-gallery/"
+  breadcrumbs={[
+    { name: 'Home', url: '/' },
+    { name: 'Terrazzo', url: '/terrazzo/' },
+    { name: 'Samples Gallery', url: '/terrazzo-samples-gallery/' },
+  ]}
+>
+  <PageHero
+    eyebrow="In-House Sample Shop"
+    title={seo?.h1 || 'Terrazzo Samples Gallery'}
+    lead="Browse David Allen Company's curated commercial terrazzo samples featuring marble, recycled glass, mother-of-pearl, and custom epoxy resin blends."
+    backgroundImage="https://davidallen.com/wp-content/uploads/2026/06/WillRogersAirport1.jpg"
+    breadcrumbs={[
+      { name: 'Home', url: '/' },
+      { name: 'Terrazzo', url: '/terrazzo/' },
+      { name: 'Samples Gallery', url: '/terrazzo-samples-gallery/' },
+    ]}
+  />
+
+  <section class="section">
+    <div class="container">
+      <div style="max-width:74ch;margin-bottom:2.25rem;">
+        <h2 class="dac-heading">Curated Commercial Terrazzo Blends</h2>
+        <p>
+          Browse David Allen Company&rsquo;s curated commercial terrazzo samples featuring marble, recycled glass, mother-of-pearl, and custom epoxy resin blends. Explore by sample code to inspire your design&mdash;and remember, our in-house terrazzo shop can match virtually any architectural color specification or custom aggregate mix.
+        </p>
+      </div>
+
+      <div class="grid grid--4">
+        {samples.map((s) => (
+          <article class="card">
+            {s.heroImage && (
+              <a href={s.path} class="card__media" tabindex="-1" aria-hidden="true">
+                <DriveImage src={s.heroImage} alt={`Terrazzo sample ${s.title}`} width={480} height={360} widths={[360, 480]} loading="lazy" />
+              </a>
+            )}
+            <div class="card__body">
+              <span class="card__meta">Terrazzo Sample</span>
+              <h3 class="card__title"><a href={s.path}>{s.title}</a></h3>
+              <a href={s.path} class="card__link">View Sample Details &rarr;</a>
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <div style="margin-top:2.5rem;display:flex;flex-wrap:wrap;gap:1rem;">
+        <a href="/visualizer/" class="btn btn--primary">Open Terrazzo Visualizer</a>
+        <a href="/estimates-bidding/" class="btn btn--red">Request Physical Plaques</a>
+      </div>
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>

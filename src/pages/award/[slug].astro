@@ -1,0 +1,84 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import DriveImage from '@/components/DriveImage.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { getAwards, type AwardItem } from '@/lib/siteData';
+
+export function getStaticPaths() {
+  return getAwards().map((award) => ({
+    params: { slug: award.slug },
+    props: { award },
+  }));
+}
+
+interface Props {
+  award: AwardItem;
+}
+
+const { award } = Astro.props;
+const bodyParagraphs = award.paragraphs.filter((p) => !/^See Project:/i.test(p));
+---
+
+<BaseLayout
+  title={award.seoTitle}
+  description={award.metaDescription}
+  canonicalPath={award.path}
+  ogImage={award.heroImage}
+  breadcrumbs={[
+    { name: 'Home', url: '/' },
+    { name: 'Awards', url: '/awards/' },
+    { name: award.title, url: award.path },
+  ]}
+>
+  <PageHero
+    eyebrow={award.year ? `Industry Award • ${award.year}` : 'David Allen Company Award'}
+    title={award.title}
+    backgroundImage={award.heroImage}
+    breadcrumbs={[
+      { name: 'Home', url: '/' },
+      { name: 'Awards', url: '/awards/' },
+      { name: award.title, url: award.path },
+    ]}
+  />
+
+  <section class="section">
+    <div class="container container--narrow">
+      {award.heroImage && (
+        <figure class="award-media">
+          <DriveImage
+            src={award.heroImage}
+            alt={award.title}
+            width={1100}
+            height={700}
+            widths={[640, 1100]}
+            sizes="(max-width: 920px) 100vw, 880px"
+            loading="eager"
+            fetchpriority="high"
+          />
+        </figure>
+      )}
+
+      <div class="prose">
+        {bodyParagraphs.map((p) => <p>{p}</p>)}
+      </div>
+
+      {award.relatedProjects.length > 0 && (
+        <div class="award-links">
+          {award.relatedProjects.map((rp) => (
+            <a href={rp.href} class="btn btn--primary">See Project: {rp.name}</a>
+          ))}
+          <a href="/awards/" class="btn btn--outline-blue">All Awards</a>
+        </div>
+      )}
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>
+
+<style>
+  .award-media { margin: 0 0 2rem; border-radius: var(--radius-sm); overflow: hidden; box-shadow: var(--shadow-sm); }
+  .award-media img { width: 100%; height: auto; max-height: 540px; object-fit: cover; }
+  .award-links { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
+</style>

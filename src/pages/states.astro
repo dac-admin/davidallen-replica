@@ -1,0 +1,97 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import DriveImage from '@/components/DriveImage.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { getTaxonomyRoutes, getProjects } from '@/lib/siteData';
+import { getSeoForPath } from '@/lib/content';
+
+const seo = getSeoForPath('/states/');
+const projects = getProjects();
+const stateRoutes = getTaxonomyRoutes()
+  .filter((r) => r.kind === 'state' && r.pageNum === 1)
+  .map((r) => ({
+    ...r,
+    count: projects.filter((p) => p.states.some((s) => s.slug === r.slug)).length,
+  }))
+  .sort((a, b) => b.count - a.count || a.title.localeCompare(b.title));
+---
+
+<BaseLayout
+  title={seo?.title || 'Projects by State | David Allen Company'}
+  description={seo?.description || 'Browse David Allen Company commercial terrazzo, tile, natural stone, and flooring projects completed across 20+ U.S. states.'}
+  canonicalPath="/states/"
+  breadcrumbs={[
+    { name: 'Home', url: '/' },
+    { name: 'Projects by State', url: '/states/' },
+  ]}
+>
+  <PageHero
+    eyebrow="National Reach"
+    title={seo?.h1 || 'Projects by State'}
+    lead="Explore our commercial terrazzo, tile, natural stone, and specialty flooring footprint across the Southeast, Mid-Atlantic, and nationwide."
+    backgroundImage="https://davidallen.com/wp-content/uploads/2026/05/CLT-Airport.jpg"
+    breadcrumbs={[
+      { name: 'Home', url: '/' },
+      { name: 'Projects by State', url: '/states/' },
+    ]}
+  />
+
+  <section class="section">
+    <div class="container">
+      <div class="states-layout">
+        <div>
+          <h2 class="dac-heading">Select a State</h2>
+          <div class="grid grid--2">
+            {stateRoutes.map((st) => (
+              <a href={st.path} class="dir-card">
+                <h3 class="font-serif">{st.title}</h3>
+                <span class="dir-card__count">
+                  {st.count > 0 ? `${st.count} Project${st.count === 1 ? '' : 's'}` : 'Explore Projects'} &rarr;
+                </span>
+              </a>
+            ))}
+          </div>
+        </div>
+
+        <figure class="states-map">
+          <DriveImage
+            src="https://davidallen.com/wp-content/uploads/2025/03/DAC-Map.jpg"
+            alt="Map of states where David Allen Company completes commercial flooring projects"
+            width={900}
+            height={580}
+            widths={[480, 900]}
+            loading="lazy"
+          />
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>
+
+<style>
+  .states-layout {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: clamp(2rem, 4vw, 3.5rem);
+    align-items: start;
+  }
+  .dir-card {
+    background: var(--dac-white);
+    border: 1px solid var(--dac-border);
+    border-left: 4px solid var(--dac-blue);
+    border-radius: var(--radius-sm);
+    padding: 1.15rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    transition: transform var(--transition), box-shadow var(--transition);
+  }
+  .dir-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-left-color: var(--dac-red); }
+  .dir-card h3 { margin: 0; color: var(--dac-blue); font-size: 1.15rem; }
+  .dir-card__count { font-size: 0.85rem; font-weight: 700; color: var(--dac-ink-muted); }
+  .states-map { margin: 0; border: 1px solid var(--dac-border); border-radius: var(--radius-sm); overflow: hidden; }
+  @media (max-width: 900px) { .states-layout { grid-template-columns: 1fr; } }
+</style>

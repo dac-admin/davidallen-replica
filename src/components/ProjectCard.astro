@@ -1,0 +1,44 @@
+---
+import DriveImage from '@/components/DriveImage.astro';
+
+export interface Props {
+  title: string;
+  href: string;
+  image?: string;
+  category?: string;
+  location?: string;
+  excerpt?: string;
+}
+
+const { title, href, image, category, location, excerpt } = Astro.props;
+---
+
+<article class="card">
+  {image && (
+    <a href={href} class="card__media" tabindex="-1" aria-hidden="true">
+      <DriveImage
+        src={image}
+        alt={title}
+        width={640}
+        height={400}
+        widths={[400, 640, 960]}
+        sizes="(max-width: 768px) 100vw, 400px"
+        loading="lazy"
+      />
+    </a>
+  )}
+  <div class="card__body">
+    {(category || location) && (
+      <div class="card__meta">
+        {[category, location].filter(Boolean).join(' • ')}
+      </div>
+    )}
+    <h3 class="card__title">
+      <a href={href}>{title}</a>
+    </h3>
+    {excerpt && <p class="card__excerpt">{excerpt}</p>}
+    <a href={href} class="card__link">
+      View Project <span aria-hidden="true">&rarr;</span>
+    </a>
+  </div>
+</article>

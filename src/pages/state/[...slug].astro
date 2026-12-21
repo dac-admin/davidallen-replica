@@ -1,0 +1,94 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import ProjectCard from '@/components/ProjectCard.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { getTaxonomyRoutes, getProjects, trimExcerpt, type TaxonomyRoute } from '@/lib/siteData';
+
+export function getStaticPaths() {
+  const routes = getTaxonomyRoutes().filter((r) => r.kind === 'state');
+  return routes.map((route) => ({
+    params: { slug: route.pageNum > 1 ? `${route.slug}/page/${route.pageNum}` : route.slug },
+    props: { route },
+  }));
+}
+
+interface Props {
+  route: TaxonomyRoute;
+}
+
+const { route } = Astro.props;
+const allProjects = getProjects();
+let matched = allProjects.filter(
+  (p) => p.states.some((s) => s.slug === route.slug) || route.linkedPaths.includes(p.path)
+);
+if (matched.length === 0) matched = allProjects.slice(0, 6);
+
+const perPage = 10;
+const startIdx = (route.pageNum - 1) * perPage;
+const items = matched.slice(startIdx, startIdx + perPage).length ? matched.slice(startIdx, startIdx + perPage) : matched.slice(0, perPage);
+
+const siblingPages = getTaxonomyRoutes()
+  .filter((r) => r.kind === 'state' && r.slug === route.slug)
+  .sort((a, b) => a.pageNum - b.pageNum);
+---
+
+<BaseLayout
+  title={route.seoTitle}
+  description={route.metaDescription}
+  canonicalPath={route.path}
+  noindex={route.robots.includes('noindex')}
+  breadcrumbs={[
+    { name: 'Home', url: '/' },
+    { name: 'States', url: '/states/' },
+    { name: route.title, url: route.path },
+  ]}
+>
+  <PageHero
+    eyebrow={route.pageNum > 1 ? `Projects by State • Page ${route.pageNum}` : 'Projects by State'}
+    title={route.title}
+    lead={route.metaDescription}
+    breadcrumbs={[
+      { name: 'Home', url: '/' },
+      { name: 'States', url: '/states/' },
+      { name: route.title, url: route.path },
+    ]}
+  />
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid--3">
+        {items.map((proj) => (
+          <ProjectCard
+            title={proj.title}
+            href={proj.path}
+            image={proj.heroImage}
+            category={proj.categories[0]?.name || 'Commercial Flooring'}
+            location={proj.location || proj.states[0]?.name}
+            excerpt={trimExcerpt(proj.paragraphs[0], 140)}
+          />
+        ))}
+      </div>
+
+      {siblingPages.length > 1 && (
+        <nav class="pagination" aria-label="State pagination">
+          {siblingPages.map((sp) =>
+            sp.pageNum === route.pageNum ? (
+              <span class="pagination__item is-current">{sp.pageNum}</span>
+            ) : (
+              <a href={sp.path} class="pagination__item">{sp.pageNum}</a>
+            )
+          )}
+        </nav>
+      )}
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>
+
+<style>
+  .pagination { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.45rem; margin-top: 3rem; }
+  .pagination__item { min-width: 40px; height: 40px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--dac-border-strong); border-radius: var(--radius-sm); font-weight: 600; color: var(--dac-blue); }
+  .pagination__item.is-current, .pagination__item:hover { background: var(--dac-blue); color: var(--dac-white); border-color: var(--dac-blue); }
+</style>

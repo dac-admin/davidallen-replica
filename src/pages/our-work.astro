@@ -1,0 +1,229 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import DriveImage from '@/components/DriveImage.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { getProjects } from '@/lib/siteData';
+import { getSeoForPath } from '@/lib/content';
+
+const seo = getSeoForPath('/our-work/');
+const featured = getProjects().find((p) => p.slug === 'caesars-virginia') || getProjects()[0];
+
+const services = [
+  {
+    title: 'Terrazzo Installations',
+    href: '/terrazzo/',
+    image: 'Will-Rogers-Airport.jpg',
+    desc: 'Award-winning epoxy and cementitious poured-in-place terrazzo, precast stairs, logos, medallions, and architectural wayfinding built to last the life of the building.',
+  },
+  {
+    title: 'Tile Applications',
+    href: '/tile/',
+    image: 'https://davidallen.com/wp-content/uploads/2025/01/slideshow-1-tile-1920-web-2.jpg',
+    desc: 'Precision commercial ceramic, porcelain, glass, and large-format tile installations engineered to ANSI and TCNA standards across healthcare, hospitality, and aviation.',
+  },
+  {
+    title: 'Stone Fabrication & Installation',
+    href: '/stone/',
+    image: 'https://davidallen.com/wp-content/uploads/2026/06/CaesarsLobby.jpg',
+    desc: 'Interior and exterior natural marble, granite, limestone, travertine, and architectural cladding—fabricated and installed with unmatched structural accuracy.',
+  },
+  {
+    title: 'Polished Concrete',
+    href: '/polished-concrete/',
+    image: 'https://davidallen.com/wp-content/uploads/2025/05/DSC_0642.jpg',
+    desc: 'Mechanically ground, honed, densified, and polished concrete floors delivering low-maintenance reflectivity, abrasion resistance, and sustainability.',
+  },
+  {
+    title: 'Underlayment & Floor Prep',
+    href: '/underlayment/',
+    image: 'https://davidallen.com/wp-content/uploads/2025/07/DSCF3364.jpg',
+    desc: 'Self-leveling cementitious underlayments, moisture mitigation, acoustic mats, and subfloor rehabilitation ensuring flat, durable commercial finish installations.',
+  },
+  {
+    title: 'Carpet & Resilient Flooring',
+    href: '/carpet-resilient-flooring/',
+    image: 'https://davidallen.com/wp-content/uploads/2025/02/rex-heart-vascular-1-900-web-1.jpg',
+    desc: 'Commercial carpet tile, LVT, sheet vinyl, rubber, and athletic flooring installed with crisp transitions alongside hard-surface scopes.',
+  },
+  {
+    title: 'Artistic & Creative Services',
+    href: '/terrazzo-samples-gallery/',
+    image: 'https://davidallen.com/wp-content/uploads/2026/05/CLT-Airport.jpg',
+    desc: 'Waterjet-cut divider strips, custom aggregate plaques, intricate public art collaborations, and bespoke architectural floor graphics.',
+  },
+];
+---
+
+<BaseLayout
+  title={seo?.title || 'Commercial Flooring Services | David Allen Company'}
+  description={seo?.description || 'Explore David Allen Company specialty flooring services: terrazzo, commercial tile, natural stone, polished concrete, underlayment, and carpet & resilient.'}
+  canonicalPath="/our-work/"
+  preloadImage="https://davidallen.com/wp-content/uploads/2026/05/CLT-Airport.jpg"
+  breadcrumbs={[
+    { name: 'Home', url: '/' },
+    { name: 'Our Services', url: '/our-work/' },
+  ]}
+>
+  <PageHero
+    eyebrow="Showcasing Our Signature Projects"
+    title="Excellence in Tile, Stone, and Terrazzo Craftsmanship"
+    lead="Since 1920, David Allen Company has led the nation in commercial terrazzo, marble, tile, stone, polished concrete, underlayment, and resilient flooring."
+    backgroundImage="https://davidallen.com/wp-content/uploads/2026/05/CLT-Airport.jpg"
+    breadcrumbs={[
+      { name: 'Home', url: '/' },
+      { name: 'Our Services', url: '/our-work/' },
+    ]}
+  />
+
+  <section class="section">
+    <div class="container work-intro">
+      <div>
+        <h2 class="dac-heading">Our Award-Winning Work</h2>
+        <p>
+          Since 1920, David Allen Company has been a leader in the installation of terrazzo, marble, tile, and other specialty flooring solutions. Our dedication to integrity, superior craftsmanship, and customer satisfaction has earned us national recognition and 75% more NTMA Honor Awards than all other Southeast terrazzo contractors combined.
+        </p>
+        <p>
+          Explore our portfolio of distinguished projects, reflecting over a century of commitment to quality, innovation, and craftsmanship across commercial, institutional, aviation, healthcare, and hospitality spaces.
+        </p>
+        <a href="/projects/" class="btn btn--red" style="margin-top:0.5rem;">Browse Full Project Gallery</a>
+      </div>
+
+      {featured && (
+        <div>
+          <h2 class="dac-heading">New &amp; Noteworthy</h2>
+          <article class="card">
+            <div class="card__body" style="padding-bottom:0.75rem;">
+              <h3 class="card__title" style="color:var(--dac-blue);margin-bottom:0.2rem;">
+                <a href={featured.path}>{featured.title}</a>
+              </h3>
+              <p class="card__meta" style="color:var(--dac-ink-muted);text-transform:none;letter-spacing:0;">
+                Project Type: {featured.categories.map((c) => c.name).join(', ')}{featured.location ? ` • ${featured.location}` : ''}
+              </p>
+            </div>
+            <a href={featured.path} class="card__media" tabindex="-1" aria-hidden="true">
+              <DriveImage
+                src={featured.heroImage}
+                alt={featured.title}
+                width={720}
+                height={440}
+                widths={[480, 720]}
+                sizes="(max-width: 900px) 100vw, 560px"
+                loading="lazy"
+              />
+            </a>
+            <div class="card__body">
+              <p class="card__excerpt" style="color:var(--dac-ink-body);">
+                {featured.paragraphs[0]}
+              </p>
+              <a href={featured.path} class="card__link">See Project Details &rarr;</a>
+            </div>
+          </article>
+        </div>
+      )}
+    </div>
+  </section>
+
+  <section class="section section--blue">
+    <div class="container">
+      <h2 class="dac-heading dac-heading--white">Our Expertise</h2>
+      <p style="color:rgba(255,255,255,0.9);max-width:64ch;margin-bottom:2.25rem;">
+        Single-source accountability across every major architectural flooring discipline—delivered by employee-owned craftspeople across the United States.
+      </p>
+
+      <div class="grid grid--3">
+        {services.map((svc) => (
+          <article class="svc-card">
+            <a href={svc.href} class="svc-card__media" tabindex="-1" aria-hidden="true">
+              <DriveImage
+                src={svc.image}
+                alt={svc.title}
+                width={640}
+                height={400}
+                widths={[400, 640]}
+                sizes="(max-width: 768px) 100vw, 380px"
+                loading="lazy"
+              />
+            </a>
+            <div class="svc-card__body">
+              <h3 class="font-serif"><a href={svc.href}>{svc.title}</a></h3>
+              <p>{svc.desc}</p>
+              <a href={svc.href} class="svc-card__cta">Explore {svc.title.split(' ')[0]} &rarr;</a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>
+
+<style>
+  .work-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(2rem, 4vw, 3.5rem);
+    align-items: start;
+  }
+
+  .svc-card {
+    background: var(--dac-white);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.16);
+  }
+
+  .svc-card__media {
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+  }
+
+  .svc-card__media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 320ms ease;
+  }
+
+  .svc-card:hover .svc-card__media img {
+    transform: scale(1.04);
+  }
+
+  .svc-card__body {
+    padding: 1.4rem 1.5rem 1.6rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    color: var(--dac-ink-body);
+  }
+
+  .svc-card__body h3 {
+    color: var(--dac-blue);
+    font-size: 1.3rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .svc-card__body h3 a {
+    color: inherit;
+  }
+
+  .svc-card__body p {
+    color: var(--dac-ink-body);
+    font-size: 0.9375rem;
+    margin: 0 0 1.15rem;
+    flex: 1;
+  }
+
+  .svc-card__cta {
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--dac-red);
+  }
+
+  @media (max-width: 900px) {
+    .work-intro { grid-template-columns: 1fr; }
+  }
+</style>

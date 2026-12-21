@@ -1,0 +1,149 @@
+import rawSiteData from '@/data/site-data.json';
+
+export interface MediaItem {
+  url: string;
+  alt?: string;
+  width?: number | null;
+  height?: number | null;
+}
+
+export interface TaxRef {
+  slug: string;
+  name: string;
+}
+
+export interface ProjectItem {
+  slug: string;
+  path: string;
+  title: string;
+  seoTitle: string;
+  metaDescription: string;
+  location: string;
+  date?: string;
+  heroImage: string;
+  gallery: MediaItem[];
+  paragraphs: string[];
+  lists: string[][];
+  categories: TaxRef[];
+  industries: TaxRef[];
+  states: TaxRef[];
+  relatedAwards: Array<{ slug: string; name: string; href: string }>;
+}
+
+export interface AwardItem {
+  slug: string;
+  path: string;
+  title: string;
+  seoTitle: string;
+  metaDescription: string;
+  year: string;
+  heroImage: string;
+  gallery: MediaItem[];
+  paragraphs: string[];
+  relatedProjects: Array<{ slug: string; name: string; href: string }>;
+}
+
+export interface TestimonialItem {
+  slug: string;
+  path: string;
+  title: string;
+  author: string;
+  seoTitle: string;
+  metaDescription: string;
+  paragraphs: string[];
+  relatedProjects: Array<{ slug: string; name: string; href: string }>;
+}
+
+export interface SampleItem {
+  slug: string;
+  path: string;
+  title: string;
+  seoTitle: string;
+  metaDescription: string;
+  heroImage: string;
+  gallery: MediaItem[];
+  paragraphs: string[];
+}
+
+export interface TaxonomyRoute {
+  kind: 'category' | 'industry' | 'state' | 'author';
+  slug: string;
+  pageNum: number;
+  path: string;
+  title: string;
+  seoTitle: string;
+  metaDescription: string;
+  robots: string;
+  linkedPaths: string[];
+}
+
+export interface CorePageSection {
+  headings: string[];
+  paragraphs: string[];
+  lists: string[][];
+  buttons: Array<{ text: string; href: string }>;
+}
+
+export interface CorePageData {
+  path: string;
+  pageType: string;
+  title: string;
+  seoTitle: string;
+  metaDescription: string;
+  robots: string;
+  canonicalPath: string;
+  heroImage: string;
+  images: MediaItem[];
+  sections: CorePageSection[];
+  links: Array<{ text: string; href: string }>;
+}
+
+interface SiteDataSchema {
+  generatedAt: string;
+  totalCrawledUrls: number;
+  projects: ProjectItem[];
+  awards: AwardItem[];
+  testimonials: TestimonialItem[];
+  samples: SampleItem[];
+  taxonomyRoutes: TaxonomyRoute[];
+  corePages: Record<string, CorePageData>;
+}
+
+const data = rawSiteData as unknown as SiteDataSchema;
+
+export function getProjects(): ProjectItem[] {
+  return data.projects || [];
+}
+
+export function getAwards(): AwardItem[] {
+  return data.awards || [];
+}
+
+export function getTestimonials(): TestimonialItem[] {
+  return data.testimonials || [];
+}
+
+export function getSamples(): SampleItem[] {
+  return data.samples || [];
+}
+
+export function getTaxonomyRoutes(): TaxonomyRoute[] {
+  return data.taxonomyRoutes || [];
+}
+
+export function getCorePage(pagePath: string): CorePageData | undefined {
+  const key = pagePath.toLowerCase();
+  return data.corePages?.[key];
+}
+
+export function getAllCorePages(): Record<string, CorePageData> {
+  return data.corePages || {};
+}
+
+export function trimExcerpt(text: string | undefined, maxLen = 145): string | undefined {
+  if (!text) return undefined;
+  const clean = text.replace(/\s+/g, ' ').trim();
+  if (clean.length <= maxLen) return clean;
+  const cut = clean.slice(0, maxLen).replace(/\s+\S*$/, '').replace(/[,;:\-–—\s]+$/, '');
+  return `${cut}…`;
+}

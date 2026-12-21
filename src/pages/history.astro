@@ -1,0 +1,131 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { getSeoForPath } from '@/lib/content';
+
+const seo = getSeoForPath('/history/');
+
+const milestones = [
+  {
+    year: '1920',
+    title: 'Founded in Raleigh, North Carolina',
+    desc: 'David G. Allen establishes David Allen Company in Raleigh, NC, building a reputation for enduring craftsmanship in architectural marble, tile, and terrazzo.',
+  },
+  {
+    year: '1940s–1960s',
+    title: 'Regional Commercial Expansion',
+    desc: 'As institutional, civic, healthcare, and university construction expands across the Southeast and Mid-Atlantic, David Allen Company grows its skilled craft workforce and technical capabilities.',
+  },
+  {
+    year: '1967',
+    title: 'New Generation of Leadership',
+    desc: 'Longtime leadership advances the company into one of the premier specialty flooring trade contractors in the United States, expanding regional estimating and field operations.',
+  },
+  {
+    year: 'Employee Ownership (ESOP)',
+    title: '100% Committed Employee-Owners',
+    desc: 'Transitioning to an Employee Stock Ownership Plan (ESOP) aligns every estimator, project manager, superintendent, and craftsperson directly with client quality and long-term excellence.',
+  },
+  {
+    year: '2000s–2020',
+    title: 'A Century of Craftsmanship & 280M+ Sq Ft Installed',
+    desc: 'Crossing our 100-year milestone with over 80 million square feet of terrazzo, 194 million square feet of tile and stone, and 12 million square feet of polished concrete installed across 20+ states.',
+  },
+  {
+    year: 'Today',
+    title: 'National NTMA Award Leadership',
+    desc: 'Having earned 75% more NTMA Honor Awards than all other Southeast terrazzo contractors combined—including recent NTMA Job of the Year honors—David Allen Company continues setting the national benchmark.',
+  },
+];
+---
+
+<BaseLayout
+  title={seo?.title || 'Our History Since 1920 | David Allen Company'}
+  description={seo?.description || 'Explore over 100 years of David Allen Company history—from our 1920 founding in Raleigh, NC to employee ownership (ESOP) and national NTMA leadership.'}
+  canonicalPath="/history/"
+  breadcrumbs={[
+    { name: 'Home', url: '/' },
+    { name: 'About Us', url: '/about-us/' },
+    { name: 'History', url: '/history/' },
+  ]}
+>
+  <PageHero
+    eyebrow="Over a Century of Excellence"
+    title={seo?.h1 || 'A History of Craftsmanship Since 1920'}
+    lead="More than 100 years of terrazzo, tile, natural stone, and commercial specialty flooring leadership."
+    backgroundImage="https://davidallen.com/wp-content/uploads/2026/06/WillRogersAirport1.jpg"
+    breadcrumbs={[
+      { name: 'Home', url: '/' },
+      { name: 'About Us', url: '/about-us/' },
+      { name: 'History', url: '/history/' },
+    ]}
+  />
+
+  <section class="section">
+    <div class="container container--narrow">
+      <h2 class="dac-heading">Our Century-Long Heritage</h2>
+      <p style="margin-bottom:2.5rem;">
+        Founded in 1920 by David G. Allen in Raleigh, North Carolina, David Allen Company has grown from a regional marble and tile craft shop into the nation&rsquo;s premier employee-owned specialty flooring trade contractor.
+      </p>
+
+      <ol class="timeline">
+        {milestones.map((m) => (
+          <li class="timeline__item">
+            <div class="timeline__year">{m.year}</div>
+            <div class="timeline__content">
+              <h3 class="font-serif">{m.title}</h3>
+              <p>{m.desc}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>
+
+<style>
+  .timeline {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-left: 3px solid var(--dac-blue);
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .timeline__item {
+    position: relative;
+    padding-left: 2rem;
+  }
+  .timeline__item::before {
+    content: '';
+    position: absolute;
+    left: -9px;
+    top: 0.35rem;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: var(--dac-red);
+    border: 3px solid var(--dac-white);
+    box-shadow: 0 0 0 2px var(--dac-blue);
+  }
+  .timeline__year {
+    font-size: 0.85rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--dac-red);
+    margin-bottom: 0.25rem;
+  }
+  .timeline__content h3 {
+    color: var(--dac-blue);
+    font-size: 1.35rem;
+    margin-bottom: 0.4rem;
+  }
+  .timeline__content p {
+    margin: 0;
+  }
+</style>

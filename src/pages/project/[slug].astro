@@ -1,0 +1,305 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import DriveImage from '@/components/DriveImage.astro';
+import ProjectCard from '@/components/ProjectCard.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { getProjects, type ProjectItem } from '@/lib/siteData';
+
+export function getStaticPaths() {
+  return getProjects().map((project) => ({
+    params: { slug: project.slug },
+    props: { project },
+  }));
+}
+
+interface Props {
+  project: ProjectItem;
+}
+
+const { project } = Astro.props;
+const allProjects = getProjects();
+const related = allProjects
+  .filter((p) => p.slug !== project.slug)
+  .sort((a, b) => {
+    const aMatch = a.categories.some((c) => project.categories.some((pc) => pc.slug === c.slug)) ? 1 : 0;
+    const bMatch = b.categories.some((c) => project.categories.some((pc) => pc.slug === c.slug)) ? 1 : 0;
+    return bMatch - aMatch;
+  })
+  .slice(0, 3);
+
+const galleryImages = project.gallery.length > 0 ? project.gallery : [{ url: project.heroImage, alt: project.title }];
+---
+
+<BaseLayout
+  title={project.seoTitle}
+  description={project.metaDescription}
+  canonicalPath={project.path}
+  ogImage={project.heroImage}
+  preloadImage={project.heroImage}
+  breadcrumbs={[
+    { name: 'Home', url: '/' },
+    { name: 'Projects', url: '/projects/' },
+    { name: project.title, url: project.path },
+  ]}
+>
+  <PageHero
+    eyebrow="Featured Project"
+    title={project.title}
+    lead={project.location || project.states.map((s) => s.name).join(', ')}
+    backgroundImage={project.heroImage}
+    breadcrumbs={[
+      { name: 'Home', url: '/' },
+      { name: 'Projects', url: '/projects/' },
+      { name: project.title, url: project.path },
+    ]}
+  />
+
+  <section class="section">
+    <div class="container project-layout">
+      <div class="project-main">
+        {galleryImages[0] && (
+          <figure class="project-hero-img">
+            <DriveImage
+              src={galleryImages[0].url}
+              alt={galleryImages[0].alt || `${project.title} commercial flooring installation by David Allen Company`}
+              width={1200}
+              height={760}
+              widths={[640, 1024, 1400]}
+              sizes="(max-width: 960px) 100vw, 760px"
+              loading="eager"
+              fetchpriority="high"
+            />
+          </figure>
+        )}
+
+        <div class="prose">
+          {project.paragraphs.length > 0 ? (
+            project.paragraphs.map((p) => <p>{p}</p>)
+          ) : (
+            <p>
+              David Allen Company delivered precision commercial flooring craftsmanship for {project.title}
+              {project.location ? ` in ${project.location}` : ''}, combining durable materials with architectural execution.
+            </p>
+          )}
+
+          {project.lists.map((lst) => (
+            <ul>
+              {lst.map((item) => <li>{item}</li>)}
+            </ul>
+          ))}
+        </div>
+
+        {galleryImages.length > 1 && (
+          <div class="project-gallery">
+            <h2 class="font-serif">Installation Gallery</h2>
+            <div class="project-gallery__grid">
+              {galleryImages.slice(1, 13).map((img, i) => (
+                <figure class="project-gallery__item">
+                  <DriveImage
+                    src={img.url}
+                    alt={img.alt || `${project.title} installation photo ${i + 2}`}
+                    width={800}
+                    height={560}
+                    widths={[400, 800]}
+                    sizes="(max-width: 768px) 100vw, 400px"
+                    loading="lazy"
+                  />
+                </figure>
+              ))}
+            </div>
+          </div>
+        )}
+      </div>
+
+      <aside class="project-sidebar">
+        <div class="project-facts">
+          <h2>Project Details</h2>
+          <dl>
+            {project.location && (
+              <>
+                <dt>Location</dt>
+                <dd>{project.location}</dd>
+              </>
+            )}
+            {project.categories.length > 0 && (
+              <>
+                <dt>Services Provided</dt>
+                <dd class="tag-list">
+                  {project.categories.map((c) => (
+                    <a href={`/category/${c.slug}/`} class="tag-chip">{c.name}</a>
+                  ))}
+                </dd>
+              </>
+            )}
+            {project.industries.length > 0 && (
+              <>
+                <dt>Industry</dt>
+                <dd class="tag-list">
+                  {project.industries.map((ind) => (
+                    <a href={`/industry/${ind.slug}/`} class="tag-chip">{ind.name}</a>
+                  ))}
+                </dd>
+              </>
+            )}
+            {project.states.length > 0 && (
+              <>
+                <dt>State</dt>
+                <dd class="tag-list">
+                  {project.states.map((st) => (
+                    <a href={`/state/${st.slug}/`} class="tag-chip">{st.name}</a>
+                  ))}
+                </dd>
+              </>
+            )}
+            {project.relatedAwards.length > 0 && (
+              <>
+                <dt>Award Recognition</dt>
+                <dd>
+                  {project.relatedAwards.map((aw) => (
+                    <div><a href={aw.href}>{aw.name}</a></div>
+                  ))}
+                </dd>
+              </>
+            )}
+          </dl>
+
+          <a href="/estimates-bidding/" class="btn btn--red" style="width:100%;">Discuss a Similar Project</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  {related.length > 0 && (
+    <section class="section section--light">
+      <div class="container">
+        <h2 class="font-serif" style="color:var(--dac-blue);margin-bottom:1.75rem;">Related Commercial Projects</h2>
+        <div class="grid grid--3">
+          {related.map((rel) => (
+            <ProjectCard
+              title={rel.title}
+              href={rel.path}
+              image={rel.heroImage}
+              category={rel.categories[0]?.name}
+              location={rel.location || rel.states[0]?.name}
+            />
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <CtaBand />
+</BaseLayout>
+
+<style>
+  .project-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 330px;
+    gap: clamp(2rem, 4vw, 3.5rem);
+    align-items: start;
+  }
+
+  .project-hero-img {
+    margin: 0 0 2rem;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .project-hero-img img {
+    width: 100%;
+    height: auto;
+    max-height: 560px;
+    object-fit: cover;
+  }
+
+  .project-gallery {
+    margin-top: 2.75rem;
+  }
+
+  .project-gallery h2 {
+    color: var(--dac-blue);
+    margin-bottom: 1.25rem;
+  }
+
+  .project-gallery__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+  }
+
+  .project-gallery__item {
+    margin: 0;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    border: 1px solid var(--dac-border);
+    aspect-ratio: 4 / 3;
+  }
+
+  .project-gallery__item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .project-facts {
+    background: var(--dac-bg-light);
+    border: 1px solid var(--dac-border);
+    border-top: 4px solid var(--dac-blue);
+    border-radius: var(--radius-sm);
+    padding: 1.5rem;
+  }
+
+  .project-facts h2 {
+    font-size: 1.2rem;
+    color: var(--dac-blue);
+    margin-bottom: 1rem;
+  }
+
+  .project-facts dl {
+    margin: 0 0 1.5rem;
+  }
+
+  .project-facts dt {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--dac-ink-muted);
+    margin-top: 0.9rem;
+  }
+
+  .project-facts dd {
+    margin: 0.3rem 0 0;
+  }
+
+  .tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .tag-chip {
+    display: inline-block;
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 0.25rem 0.65rem;
+    background: var(--dac-white);
+    border: 1px solid var(--dac-border-strong);
+    border-radius: 999px;
+    color: var(--dac-blue);
+  }
+
+  .tag-chip:hover {
+    background: var(--dac-blue);
+    color: var(--dac-white);
+    border-color: var(--dac-blue);
+  }
+
+  @media (max-width: 960px) {
+    .project-layout {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

@@ -1,0 +1,446 @@
+---
+import DriveImage from '@/components/DriveImage.astro';
+
+const menuColumns = [
+  {
+    heading: 'Our Company',
+    links: [
+      { label: 'About Us', href: '/about-us/' },
+      { label: 'Leadership', href: '/leadership/' },
+      { label: 'Awards', href: '/awards/' },
+      { label: 'Testimonials', href: '/testimonials/' },
+      { label: 'Compliance Data', href: '/compliance-data/' },
+      { label: 'History', href: '/history/' },
+    ],
+  },
+  {
+    heading: 'Our Services',
+    links: [
+      { label: 'Our Services', href: '/our-work/' },
+      { label: 'Terrazzo', href: '/terrazzo/' },
+      { label: 'Tile', href: '/tile/' },
+      { label: 'Stone', href: '/stone/' },
+      { label: 'Underlayment', href: '/underlayment/' },
+      { label: 'Carpet & Resilient Flooring', href: '/carpet-resilient-flooring/' },
+      { label: 'Polished Concrete', href: '/polished-concrete/' },
+    ],
+  },
+  {
+    heading: 'Project Gallery',
+    links: [
+      { label: 'All Projects', href: '/projects/' },
+      { label: 'Terrazzo', href: '/category/terrazzo/' },
+      { label: 'Tile', href: '/category/tile/' },
+      { label: 'Stone', href: '/category/stone/' },
+      { label: 'Underlayment', href: '/category/underlayment/' },
+      { label: 'Carpet & Resilient Flooring', href: '/category/carpet-resilient-flooring/' },
+      { label: 'Polished Concrete', href: '/category/polished-concrete/' },
+      { label: 'Industries Served', href: '/industries/' },
+      { label: 'Projects by State', href: '/states/' },
+    ],
+  },
+  {
+    heading: 'Contact Us',
+    links: [
+      { label: 'Contact Us', href: '/contact-us/' },
+      { label: 'Office Locations', href: '/office-locations/' },
+      { label: 'Estimates & Bidding', href: '/estimates-bidding/' },
+      { label: 'Careers', href: '/careers/' },
+      { label: 'Resources', href: '/resources/' },
+      { label: 'Blog & Insights', href: '/category/blog/' },
+      { label: 'Company News', href: '/category/company-news/' },
+    ],
+  },
+];
+---
+
+<header class="site-header" id="site-header">
+  <div class="site-header__inner">
+    <a href="/" class="site-header__logo" aria-label="David Allen Company — Home">
+      <DriveImage
+        src="https://davidallen.com/wp-content/uploads/2025/01/DavidAllenCo-FullLogo-White.png"
+        alt="David Allen Company"
+        width={420}
+        height={48}
+        widths={[280, 440, 640]}
+        sizes="(max-width: 600px) 220px, 380px"
+        loading="eager"
+        fetchpriority="high"
+        class="site-header__logo-img"
+      />
+    </a>
+
+    <div class="site-header__actions">
+      <button
+        type="button"
+        class="site-header__icon-btn"
+        id="dac-search-open"
+        aria-label="Open site search"
+        aria-expanded="false"
+        aria-controls="dac-search-overlay"
+      >
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8" />
+          <line x1="21" y1="21" x2="16.65" y2="16.65" />
+        </svg>
+      </button>
+
+      <button
+        type="button"
+        class="site-header__icon-btn"
+        id="dac-menu-open"
+        aria-label="Open site navigation menu"
+        aria-expanded="false"
+        aria-controls="dac-menu-overlay"
+      >
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Search Overlay -->
+<div id="dac-search-overlay" class="search-overlay" hidden role="dialog" aria-modal="true" aria-label="Search David Allen Company">
+  <div class="container search-overlay__inner">
+    <button type="button" class="overlay-close" id="dac-search-close" aria-label="Close search">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18" />
+        <line x1="6" y1="6" x2="18" y2="18" />
+      </svg>
+    </button>
+    <p class="search-overlay__label">Quick Navigation &amp; Search</p>
+    <div class="search-overlay__links">
+      <a href="/terrazzo/">Terrazzo</a>
+      <a href="/tile/">Tile</a>
+      <a href="/stone/">Stone</a>
+      <a href="/polished-concrete/">Polished Concrete</a>
+      <a href="/underlayment/">Underlayment</a>
+      <a href="/carpet-resilient-flooring/">Carpet &amp; Resilient</a>
+      <a href="/projects/">Project Gallery</a>
+      <a href="/careers/">Careers</a>
+      <a href="/category/blog/">Blog</a>
+      <a href="/estimates-bidding/">Estimates &amp; Bidding</a>
+      <a href="/office-locations/">Office Locations</a>
+    </div>
+  </div>
+</div>
+
+<!-- Full-Screen #1357AA 4-Column Overlay Navigation Menu -->
+<div id="dac-menu-overlay" class="menu-overlay" hidden role="dialog" aria-modal="true" aria-label="Site navigation">
+  <div class="menu-overlay__inner container">
+    <div class="menu-overlay__top">
+      <a href="/" class="site-header__logo" aria-label="David Allen Company — Home">
+        <DriveImage
+          src="https://davidallen.com/wp-content/uploads/2025/01/DavidAllenCo-FullLogo-White.png"
+          alt="David Allen Company"
+          width={360}
+          height={41}
+          widths={[280, 440]}
+          sizes="320px"
+          loading="lazy"
+          class="site-header__logo-img"
+        />
+      </a>
+      <button type="button" class="overlay-close" id="dac-menu-close" aria-label="Close navigation menu">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="menu-overlay__grid">
+      {menuColumns.map((col) => (
+        <div class="menu-overlay__col">
+          <h2 class="menu-overlay__heading">{col.heading}</h2>
+          <ul>
+            {col.links.map((link) => (
+              <li><a href={link.href}>{link.label}</a></li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+
+    <div class="menu-overlay__footer">
+      <div>
+        <strong>Corporate Headquarters:</strong> 150 Rush Street, Raleigh, NC 27603
+      </div>
+      <div class="menu-overlay__contact">
+        <a href="tel:9198217100">(919) 821-7100</a>
+        <span aria-hidden="true">&bull;</span>
+        <a href="mailto:info@davidallen.com">info@davidallen.com</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 200;
+    background: linear-gradient(180deg, rgba(10, 28, 56, 0.55) 0%, rgba(10, 28, 56, 0) 100%);
+    height: var(--header-height);
+    display: flex;
+    align-items: center;
+    transition: background-color 220ms ease, box-shadow 220ms ease;
+  }
+
+  .site-header.is-scrolled {
+    background: rgba(19, 87, 170, 0.97);
+    box-shadow: 0 2px 14px rgba(0, 0, 0, 0.18);
+  }
+
+  .site-header__inner {
+    width: 100%;
+    padding-inline: clamp(1.25rem, 3.2vw, 2.75rem);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+
+  .site-header__logo {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+  }
+
+  .site-header__logo :global(img.site-header__logo-img) {
+    height: 44px;
+    width: auto;
+    object-fit: contain;
+  }
+
+  .site-header__actions {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+  }
+
+  .site-header__icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    color: var(--dac-white);
+    border: 0;
+    padding: 0.45rem;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: opacity var(--transition), background-color var(--transition);
+  }
+
+  .site-header__icon-btn:hover {
+    background: rgba(255, 255, 255, 0.16);
+  }
+
+  .overlay-close {
+    background: transparent;
+    color: var(--dac-white);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: var(--radius-sm);
+    width: 44px;
+    height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+
+  .overlay-close:hover {
+    background: var(--dac-red);
+    border-color: var(--dac-red);
+  }
+
+  /* Search overlay */
+  .search-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(19, 87, 170, 0.96);
+    color: var(--dac-white);
+    display: flex;
+    align-items: center;
+  }
+
+  .search-overlay[hidden] { display: none; }
+
+  .search-overlay__inner {
+    position: relative;
+    text-align: center;
+    padding-block: 3rem;
+  }
+
+  .search-overlay__inner .overlay-close {
+    position: absolute;
+    top: 0;
+    right: 1.5rem;
+  }
+
+  .search-overlay__label {
+    font-family: var(--font-serif);
+    font-size: 1.75rem;
+    margin: 0 0 1.75rem;
+  }
+
+  .search-overlay__links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    max-width: 760px;
+    margin-inline: auto;
+  }
+
+  .search-overlay__links a {
+    color: var(--dac-white);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    padding: 0.6rem 1.15rem;
+    border-radius: var(--radius-sm);
+    font-weight: 500;
+  }
+
+  .search-overlay__links a:hover {
+    background: var(--dac-red);
+    border-color: var(--dac-red);
+  }
+
+  /* Full-screen #1357AA 4-column overlay matching live davidallen.com */
+  .menu-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(19, 87, 170, 0.98);
+    color: var(--dac-white);
+    overflow-y: auto;
+    padding-block: 1.5rem 3rem;
+  }
+
+  .menu-overlay[hidden] { display: none; }
+
+  .menu-overlay__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+    margin-bottom: 2.75rem;
+  }
+
+  .menu-overlay__grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2.25rem;
+  }
+
+  .menu-overlay__heading {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    font-size: 1.25rem;
+    color: #9AD5F5; /* WCAG AA 5.4:1 on #1357AA matching sky-blue brand accent */
+    margin-bottom: 1.1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid rgba(154, 213, 245, 0.35);
+  }
+
+  .menu-overlay__col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .menu-overlay__col a {
+    color: var(--dac-white);
+    font-size: 1.02rem;
+    font-weight: 400;
+  }
+
+  .menu-overlay__col a:hover {
+    color: #9AD5F5;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  .menu-overlay__footer {
+    margin-top: 3.25rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    font-size: 0.9375rem;
+    color: rgba(255, 255, 255, 0.9);
+  }
+
+  .menu-overlay__contact {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+  }
+
+  .menu-overlay__contact a {
+    color: var(--dac-white);
+    font-weight: 600;
+  }
+
+  @media (max-width: 960px) {
+    .menu-overlay__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 600px) {
+    .menu-overlay__grid {
+      grid-template-columns: 1fr;
+    }
+    .site-header__logo-img {
+      height: 32px;
+    }
+  }
+</style>
+
+<script is:inline>
+  (() => {
+    const header = document.getElementById('site-header');
+    const onScroll = () => {
+      if (!header) return;
+      header.classList.toggle('is-scrolled', window.scrollY > 36);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    const bindOverlay = (openId, closeId, overlayId) => {
+      const openBtn = document.getElementById(openId);
+      const closeBtn = document.getElementById(closeId);
+      const overlay = document.getElementById(overlayId);
+      if (!openBtn || !closeBtn || !overlay) return;
+      const setOpen = (isOpen) => {
+        overlay.hidden = !isOpen;
+        openBtn.setAttribute('aria-expanded', String(isOpen));
+        document.body.style.overflow = isOpen ? 'hidden' : '';
+        if (isOpen) closeBtn.focus();
+        else openBtn.focus();
+      };
+      openBtn.addEventListener('click', () => setOpen(true));
+      closeBtn.addEventListener('click', () => setOpen(false));
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !overlay.hidden) setOpen(false);
+      });
+    };
+
+    bindOverlay('dac-menu-open', 'dac-menu-close', 'dac-menu-overlay');
+    bindOverlay('dac-search-open', 'dac-search-close', 'dac-search-overlay');
+  })();
+</script>

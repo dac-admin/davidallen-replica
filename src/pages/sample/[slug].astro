@@ -1,0 +1,77 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import DriveImage from '@/components/DriveImage.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { getSamples, type SampleItem } from '@/lib/siteData';
+
+export function getStaticPaths() {
+  return getSamples().map((sample) => ({
+    params: { slug: sample.slug },
+    props: { sample },
+  }));
+}
+
+interface Props {
+  sample: SampleItem;
+}
+
+const { sample } = Astro.props;
+---
+
+<BaseLayout
+  title={sample.seoTitle}
+  description={sample.metaDescription}
+  canonicalPath={sample.path}
+  ogImage={sample.heroImage}
+  breadcrumbs={[
+    { name: 'Home', url: '/' },
+    { name: 'Terrazzo Samples', url: '/terrazzo-samples-gallery/' },
+    { name: sample.title, url: sample.path },
+  ]}
+>
+  <PageHero
+    eyebrow="Terrazzo Sample Plaque"
+    title={sample.title}
+    lead="Custom architectural terrazzo blend crafted by David Allen Company's in-house sample shop."
+    breadcrumbs={[
+      { name: 'Home', url: '/' },
+      { name: 'Terrazzo Samples', url: '/terrazzo-samples-gallery/' },
+      { name: sample.title, url: sample.path },
+    ]}
+  />
+
+  <section class="section">
+    <div class="container container--narrow">
+      {sample.heroImage && (
+        <figure style="margin:0 0 2rem;border-radius:var(--radius-sm);overflow:hidden;border:1px solid var(--dac-border);">
+          <DriveImage
+            src={sample.heroImage}
+            alt={`David Allen Company terrazzo sample ${sample.title}`}
+            width={900}
+            height={700}
+            widths={[480, 900]}
+            sizes="(max-width: 920px) 100vw, 860px"
+            loading="eager"
+            fetchpriority="high"
+          />
+        </figure>
+      )}
+      <div class="prose">
+        {sample.paragraphs.length > 0 ? (
+          sample.paragraphs.map((p) => <p>{p}</p>)
+        ) : (
+          <p>
+            Sample <strong>{sample.title}</strong> is part of David Allen Company&rsquo;s curated commercial epoxy terrazzo sample library. Contact our Raleigh sample shop at <a href="tel:9198217100">(919) 821-7100</a> to request physical plaques or custom color-matched aggregate mixes for your specification.
+          </p>
+        )}
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:1rem;margin-top:2rem;">
+        <a href="/estimates-bidding/" class="btn btn--red">Request Physical Sample</a>
+        <a href="/terrazzo-samples-gallery/" class="btn btn--outline-blue">Back to Samples Gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>

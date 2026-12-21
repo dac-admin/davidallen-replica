@@ -1,0 +1,132 @@
+---
+import DriveImage from '@/components/DriveImage.astro';
+import type { BreadcrumbItem } from '@/components/SEOHead.astro';
+
+export interface Props {
+  title: string;
+  eyebrow?: string;
+  lead?: string;
+  backgroundImage?: string;
+  breadcrumbs?: BreadcrumbItem[];
+}
+
+const { title, eyebrow, lead, backgroundImage, breadcrumbs } = Astro.props;
+---
+
+<section class={`page-hero ${backgroundImage ? 'page-hero--photo' : 'page-hero--solid'}`}>
+  {backgroundImage && (
+    <>
+      <DriveImage
+        src={backgroundImage}
+        alt=""
+        decorative={true}
+        width={1600}
+        height={640}
+        widths={[800, 1200, 1600]}
+        sizes="100vw"
+        loading="eager"
+        fetchpriority="high"
+        class="page-hero__bg"
+      />
+      <div class="page-hero__scrim" aria-hidden="true"></div>
+    </>
+  )}
+  <div class="container page-hero__inner">
+    {breadcrumbs && breadcrumbs.length > 0 && (
+      <nav aria-label="Breadcrumb" class="breadcrumbs breadcrumbs--hero">
+        <ol>
+          {breadcrumbs.map((crumb, idx) => (
+            <li>
+              {idx < breadcrumbs.length - 1 ? (
+                <a href={crumb.url}>{crumb.name}</a>
+              ) : (
+                <span aria-current="page">{crumb.name}</span>
+              )}
+            </li>
+          ))}
+        </ol>
+      </nav>
+    )}
+    {eyebrow && <span class="eyebrow eyebrow--hero">{eyebrow}</span>}
+    <h1>{title}</h1>
+    {lead && <p class="page-hero__lead">{lead}</p>}
+    <slot />
+  </div>
+</section>
+
+<style>
+  .page-hero {
+    position: relative;
+    background-color: var(--dac-blue);
+    color: var(--dac-white);
+    padding-top: calc(var(--header-height) + clamp(3rem, 6vw, 4.75rem));
+    padding-bottom: clamp(3rem, 5.5vw, 4.5rem);
+    overflow: hidden;
+  }
+
+  .page-hero :global(img.page-hero__bg) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 1;
+    z-index: 0;
+  }
+
+  .page-hero__scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(95deg, rgba(10, 24, 48, 0.78) 0%, rgba(10, 24, 48, 0.5) 55%, rgba(10, 24, 48, 0.28) 100%);
+    z-index: 1;
+  }
+
+  .page-hero__inner {
+    position: relative;
+    z-index: 2;
+  }
+
+  .breadcrumbs--hero ol {
+    text-transform: uppercase;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #F5B82E;
+  }
+
+  .breadcrumbs--hero a {
+    color: #F5B82E;
+  }
+
+  .breadcrumbs--hero a:hover {
+    color: var(--dac-white);
+  }
+
+  .breadcrumbs--hero li:not(:last-child)::after {
+    content: '»';
+    color: rgba(255, 255, 255, 0.75);
+    opacity: 1;
+  }
+
+  .eyebrow--hero {
+    color: #FF7A85;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+  }
+
+  .page-hero h1 {
+    color: var(--dac-white);
+    font-family: var(--font-serif);
+    font-weight: 400;
+    font-size: clamp(2.1rem, 3.6vw, 3rem);
+    line-height: 1.15;
+    margin-bottom: 0.85rem;
+    max-width: 24ch;
+  }
+
+  .page-hero__lead {
+    color: rgba(255, 255, 255, 0.92);
+    font-size: clamp(1.02rem, 1.35vw, 1.15rem);
+    max-width: 64ch;
+    margin: 0;
+  }
+</style>

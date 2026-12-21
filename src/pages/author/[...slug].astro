@@ -1,0 +1,69 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import BlogCard from '@/components/BlogCard.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { getTaxonomyRoutes, type TaxonomyRoute } from '@/lib/siteData';
+import { getBlogPosts } from '@/lib/content';
+
+export function getStaticPaths() {
+  const routes = getTaxonomyRoutes().filter((r) => r.kind === 'author');
+  return routes.map((route) => ({
+    params: { slug: route.pageNum > 1 ? `${route.slug}/page/${route.pageNum}` : route.slug },
+    props: { route },
+  }));
+}
+
+interface Props {
+  route: TaxonomyRoute;
+}
+
+const { route } = Astro.props;
+const posts = getBlogPosts();
+const perPage = 10;
+const startIdx = (route.pageNum - 1) * perPage;
+const items = posts.slice(startIdx, startIdx + perPage).length ? posts.slice(startIdx, startIdx + perPage) : posts.slice(0, perPage);
+---
+
+<BaseLayout
+  title={route.seoTitle}
+  description={route.metaDescription}
+  canonicalPath={route.path}
+  noindex={true}
+  breadcrumbs={[
+    { name: 'Home', url: '/' },
+    { name: 'Blog', url: '/category/blog/' },
+    { name: 'David Allen Company Editorial', url: route.path },
+  ]}
+>
+  <PageHero
+    eyebrow="Editorial Archive"
+    title="Articles by David Allen Company"
+    lead="Technical commercial flooring guides, specifications, and project updates authored by our specialty flooring specialists."
+    breadcrumbs={[
+      { name: 'Home', url: '/' },
+      { name: 'Blog', url: '/category/blog/' },
+      { name: 'Editorial Archive', url: route.path },
+    ]}
+  />
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid--3">
+        {items.map((post) => (
+          <BlogCard
+            title={post.title}
+            href={`/${post.slug}/`}
+            image={post.featuredImage || 'https://davidallen.com/wp-content/uploads/2026/06/WillRogersAirport1.jpg'}
+            categories={post.categories}
+            date={post.publishDate}
+            readTime={post.readingTimeMinutes ? `${post.readingTimeMinutes} min read` : undefined}
+            excerpt={post.excerpt}
+          />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>

@@ -1,0 +1,82 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { getTestimonials } from '@/lib/siteData';
+import { getSeoForPath } from '@/lib/content';
+
+const testimonials = getTestimonials();
+const seo = getSeoForPath('/testimonials/');
+---
+
+<BaseLayout
+  title={seo?.title || 'Client Testimonials | David Allen Company'}
+  description={seo?.description || 'Read what architects, general contractors, and facility owners say about partnering with David Allen Company for commercial terrazzo, tile, and stone.'}
+  canonicalPath="/testimonials/"
+  breadcrumbs={[
+    { name: 'Home', url: '/' },
+    { name: 'Testimonials', url: '/testimonials/' },
+  ]}
+>
+  <PageHero
+    eyebrow="Client Trust"
+    title={seo?.h1 || 'Client Testimonials'}
+    lead="Hear from the architects, general contractors, and institutional owners who rely on David Allen Company for landmark commercial installations."
+    breadcrumbs={[
+      { name: 'Home', url: '/' },
+      { name: 'Testimonials', url: '/testimonials/' },
+    ]}
+  />
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid--2">
+        {testimonials.map((t) => (
+          <article class="testimonial-card">
+            <blockquote class="testimonial-card__quote">
+              &ldquo;{t.paragraphs[0] || ''}&rdquo;
+            </blockquote>
+            <div class="testimonial-card__footer">
+              <div>
+                <h2 class="testimonial-card__title"><a href={t.path}>{t.title}</a></h2>
+                {t.author && t.author !== t.title && <p class="testimonial-card__author">{t.author}</p>}
+              </div>
+              <a href={t.path} class="card__link">Read Full Endorsement &rarr;</a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>
+
+<style>
+  .testimonial-card {
+    background: var(--dac-white);
+    border: 1px solid var(--dac-border);
+    border-top: 4px solid var(--dac-blue);
+    border-radius: var(--radius-sm);
+    padding: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.25rem;
+    box-shadow: var(--shadow-sm);
+  }
+  .testimonial-card__quote {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: var(--dac-ink-dark);
+  }
+  .testimonial-card__title {
+    font-size: 1.1rem;
+    margin: 0 0 0.25rem;
+  }
+  .testimonial-card__title a { color: var(--dac-blue); }
+  .testimonial-card__author { margin: 0 0 0.6rem; font-size: 0.9rem; color: var(--dac-ink-muted); }
+</style>

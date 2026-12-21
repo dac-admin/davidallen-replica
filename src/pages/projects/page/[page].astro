@@ -1,0 +1,110 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import ProjectCard from '@/components/ProjectCard.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { getProjects, trimExcerpt } from '@/lib/siteData';
+import { getSeoForPath } from '@/lib/content';
+
+export function getStaticPaths() {
+  const all = getProjects();
+  const perPage = 10;
+  const totalPages = Math.max(10, Math.ceil(all.length / perPage));
+  const paths = [];
+  for (let p = 2; p <= totalPages; p++) {
+    paths.push({
+      params: { page: String(p) },
+      props: {
+        pageNum: p,
+        totalPages,
+        items: all.slice((p - 1) * perPage, p * perPage),
+      },
+    });
+  }
+  return paths;
+}
+
+const { pageNum, totalPages, items } = Astro.props;
+const seo = getSeoForPath(`/projects/page/${pageNum}/`);
+---
+
+<BaseLayout
+  title={seo?.title || `Commercial Flooring Projects — Page ${pageNum} | David Allen`}
+  description={seo?.description || `Browse page ${pageNum} of David Allen Company's commercial terrazzo, tile, natural stone, and specialty flooring projects.`}
+  canonicalPath={`/projects/page/${pageNum}/`}
+  breadcrumbs={[
+    { name: 'Home', url: '/' },
+    { name: 'Projects', url: '/projects/' },
+    { name: `Page ${pageNum}`, url: `/projects/page/${pageNum}/` },
+  ]}
+>
+  <PageHero
+    eyebrow={`Project Gallery — Page ${pageNum} of ${totalPages}`}
+    title={seo?.h1 || `Commercial Flooring Projects (Page ${pageNum})`}
+    lead="Landmark commercial terrazzo, tile, stone, and specialty flooring projects completed nationwide."
+    breadcrumbs={[
+      { name: 'Home', url: '/' },
+      { name: 'Projects', url: '/projects/' },
+      { name: `Page ${pageNum}`, url: `/projects/page/${pageNum}/` },
+    ]}
+  />
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid--3">
+        {items.map((proj) => (
+          <ProjectCard
+            title={proj.title}
+            href={proj.path}
+            image={proj.heroImage}
+            category={proj.categories.map((c) => c.name).slice(0, 2).join(', ') || 'Commercial Flooring'}
+            location={proj.location || proj.states[0]?.name}
+            excerpt={trimExcerpt(proj.paragraphs[0], 145)}
+          />
+        ))}
+      </div>
+
+      <nav class="pagination" aria-label="Projects archive pages">
+        <a href="/projects/" class="pagination__item">1</a>
+        {Array.from({ length: totalPages - 1 }, (_, i) => i + 2).map((n) =>
+          n === pageNum ? (
+            <span class="pagination__item is-current">{n}</span>
+          ) : (
+            <a href={`/projects/page/${n}/`} class="pagination__item">{n}</a>
+          )
+        )}
+      </nav>
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>
+
+<style>
+  .pagination {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.45rem;
+    margin-top: 3rem;
+  }
+  .pagination__item {
+    min-width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--dac-border-strong);
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--dac-blue);
+    background: var(--dac-white);
+  }
+  .pagination__item:hover,
+  .pagination__item.is-current {
+    background: var(--dac-blue);
+    color: var(--dac-white);
+    border-color: var(--dac-blue);
+  }
+</style>

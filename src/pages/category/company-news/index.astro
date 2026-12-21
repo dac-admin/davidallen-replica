@@ -1,0 +1,61 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import BlogCard from '@/components/BlogCard.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { getBlogPosts, getSeoForPath } from '@/lib/content';
+
+const allPosts = getBlogPosts();
+const newsPosts = allPosts.filter((p) =>
+  p.categories.some((c) => /news/i.test(c))
+);
+const displayPosts = newsPosts.length > 0 ? newsPosts : allPosts;
+const seo = getSeoForPath('/category/company-news/');
+
+const title = seo?.seoTitle || seo?.title || 'Company News & Updates | David Allen Company';
+const description =
+  seo?.metaDescription ||
+  seo?.description ||
+  'Latest news, project spotlights, technical articles, and industry recognition from David Allen Company.';
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath="/category/company-news/"
+  breadcrumbs={[
+    { name: 'Home', url: '/' },
+    { name: 'Company News', url: '/category/company-news/' },
+  ]}
+>
+  <PageHero
+    eyebrow="News & Insights"
+    title="Company News"
+    lead="Updates, project announcements, and commercial flooring insights from David Allen Company."
+    backgroundImage="https://davidallen.com/wp-content/uploads/2026/06/WillRogersAirport1.jpg"
+    breadcrumbs={[
+      { name: 'Home', url: '/' },
+      { name: 'Company News', url: '/category/company-news/' },
+    ]}
+  />
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid--3">
+        {displayPosts.map((post) => (
+          <BlogCard
+            title={post.title}
+            href={`/${post.slug}/`}
+            image={post.featuredImage || 'https://davidallen.com/wp-content/uploads/2026/06/WillRogersAirport1.jpg'}
+            category={post.primaryTopic}
+            date={post.publishDate}
+            readTime={post.readingTimeMinutes ? `${post.readingTimeMinutes} min read` : undefined}
+            excerpt={post.excerpt}
+          />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>

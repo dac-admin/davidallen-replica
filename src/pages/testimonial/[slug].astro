@@ -1,0 +1,58 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { getTestimonials, type TestimonialItem } from '@/lib/siteData';
+
+export function getStaticPaths() {
+  return getTestimonials().map((testimonial) => ({
+    params: { slug: testimonial.slug },
+    props: { testimonial },
+  }));
+}
+
+interface Props {
+  testimonial: TestimonialItem;
+}
+
+const { testimonial } = Astro.props;
+---
+
+<BaseLayout
+  title={testimonial.seoTitle}
+  description={testimonial.metaDescription}
+  canonicalPath={testimonial.path}
+  breadcrumbs={[
+    { name: 'Home', url: '/' },
+    { name: 'Testimonials', url: '/testimonials/' },
+    { name: testimonial.title, url: testimonial.path },
+  ]}
+>
+  <PageHero
+    eyebrow="Client Testimonial"
+    title={testimonial.title}
+    lead={testimonial.author !== testimonial.title ? testimonial.author : undefined}
+    breadcrumbs={[
+      { name: 'Home', url: '/' },
+      { name: 'Testimonials', url: '/testimonials/' },
+      { name: testimonial.title, url: testimonial.path },
+    ]}
+  />
+
+  <section class="section">
+    <div class="container container--narrow">
+      <div class="prose">
+        {testimonial.paragraphs.map((p) => <blockquote><p>{p}</p></blockquote>)}
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:1rem;margin-top:2rem;">
+        {testimonial.relatedProjects.map((rp) => (
+          <a href={rp.href} class="btn btn--primary">View Related Project: {rp.name}</a>
+        ))}
+        <a href="/testimonials/" class="btn btn--outline-blue">All Testimonials</a>
+      </div>
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>

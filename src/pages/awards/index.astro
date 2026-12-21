@@ -1,0 +1,87 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import ProjectCard from '@/components/ProjectCard.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { getAwards, trimExcerpt } from '@/lib/siteData';
+import { getSeoForPath } from '@/lib/content';
+
+const awards = getAwards().map((aw) => ({
+  ...aw,
+  summary: trimExcerpt(aw.paragraphs.find((p) => !/^David Allen Company Awards$|^\d{4}$/i.test(p)), 140),
+}));
+const seo = getSeoForPath('/awards/');
+const totalPages = Math.max(3, Math.ceil(awards.length / 10));
+---
+
+<BaseLayout
+  title={seo?.title || 'Industry Awards & NTMA Honor Recognition | David Allen'}
+  description={seo?.description || 'David Allen Company has earned 75% more NTMA Honor Awards than all other Southeast terrazzo contractors combined. Browse our award-winning installations.'}
+  canonicalPath="/awards/"
+  breadcrumbs={[
+    { name: 'Home', url: '/' },
+    { name: 'Awards', url: '/awards/' },
+  ]}
+>
+  <PageHero
+    eyebrow="Recognized Excellence"
+    title={seo?.h1 || 'David Allen Company Awards'}
+    lead="National Terrazzo & Mosaic Association (NTMA) Job of the Year and Honor Awards recognizing generations of flooring craftsmanship."
+    backgroundImage="https://davidallen.com/wp-content/uploads/2026/06/WillRogersAirport1.jpg"
+    breadcrumbs={[
+      { name: 'Home', url: '/' },
+      { name: 'Awards', url: '/awards/' },
+    ]}
+  />
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid--3">
+        {awards.map((aw) => (
+          <ProjectCard
+            title={aw.title}
+            href={aw.path}
+            image={aw.heroImage}
+            category={aw.year ? `Award • ${aw.year}` : 'Industry Award'}
+            excerpt={aw.summary}
+          />
+        ))}
+      </div>
+
+      <nav class="pagination" aria-label="Awards archive pages">
+        <span class="pagination__item is-current">1</span>
+        {Array.from({ length: totalPages - 1 }, (_, i) => i + 2).map((n) => (
+          <a href={`/awards/page/${n}/`} class="pagination__item">{n}</a>
+        ))}
+      </nav>
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>
+
+<style>
+  .pagination {
+    display: flex;
+    justify-content: center;
+    gap: 0.45rem;
+    margin-top: 3rem;
+  }
+  .pagination__item {
+    min-width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--dac-border-strong);
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    color: var(--dac-blue);
+  }
+  .pagination__item.is-current,
+  .pagination__item:hover {
+    background: var(--dac-blue);
+    color: var(--dac-white);
+    border-color: var(--dac-blue);
+  }
+</style>

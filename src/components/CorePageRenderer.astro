@@ -1,0 +1,265 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import DriveImage from '@/components/DriveImage.astro';
+import ProjectCard from '@/components/ProjectCard.astro';
+import BlogCard from '@/components/BlogCard.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { getProjects, trimExcerpt, type CorePageData } from '@/lib/siteData';
+import { getBlogPosts } from '@/lib/content';
+
+export interface Props {
+  page: CorePageData;
+  slug: string;
+}
+
+const { page, slug } = Astro.props;
+
+const serviceSlugs = new Set([
+  'terrazzo',
+  'tile',
+  'stone',
+  'underlayment',
+  'carpet-resilient-flooring',
+  'polished-concrete',
+]);
+
+const isService = serviceSlugs.has(slug);
+const isStub = ['terrazo', 'sample-page', 'job-dashboard', 'post-a-job', 'thank-you'].includes(slug);
+
+const relatedProjects = isService
+  ? getProjects()
+      .filter((p) => p.categories.some((c) => c.slug === slug))
+      .slice(0, 6)
+  : [];
+
+const relatedBlogs = isService
+  ? getBlogPosts()
+      .filter((b) =>
+        slug === 'terrazzo'
+          ? /terrazzo/i.test(b.primaryTopic + b.title)
+          : slug === 'polished-concrete'
+            ? /polished concrete/i.test(b.primaryTopic + b.title)
+            : slug === 'tile'
+              ? /tile|dcof|commercial flooring/i.test(b.primaryTopic + b.title)
+              : /commercial flooring/i.test(b.primaryTopic + b.title)
+      )
+      .slice(0, 3)
+  : [];
+
+const defaultHeroBySlug: Record<string, string> = {
+  terrazzo: 'Will-Rogers-Airport.jpg',
+  tile: 'slideshow-1-tile-1920-web-2.jpg',
+  stone: 'CaesarsLobby.jpg',
+  'polished-concrete': 'DSC_0642.jpg',
+  underlayment: 'DSCF3364.jpg',
+  'carpet-resilient-flooring': 'rex-heart-vascular-1-900-web-1.jpg',
+  'about-us': 'CLT-Airport.jpg',
+  leadership: 'DSCF3364.jpg',
+};
+
+const heroBg = defaultHeroBySlug[slug] || page.heroImage || '';
+const isNoIndex = page.robots.includes('noindex') || ['terrazo', 'sample-page', 'job-dashboard', 'post-a-job', 'thank-you'].includes(slug);
+const canonicalPath = slug === 'terrazo' ? '/terrazzo/' : page.canonicalPath || `/${slug}/`;
+
+const filteredSections = page.sections.filter((sec) => {
+  const onlyHeroHeading = sec.headings.length === 1 && sec.paragraphs.length === 0 && sec.lists.length === 0 && sec.headings[0].toLowerCase() === page.title.toLowerCase();
+  return !onlyHeroHeading;
+});
+
+const galleryImgs = page.images
+  .filter((img) => img.url && !/noun-|icon|logo/i.test(img.url))
+  .slice(0, 6);
+---
+
+<BaseLayout
+  title={page.seoTitle}
+  description={page.metaDescription || `${page.title} — David Allen Company commercial specialty flooring contractor since 1920.`}
+  canonicalPath={canonicalPath}
+  noindex={isNoIndex}
+  ogImage={heroBg || undefined}
+  preloadImage={heroBg || undefined}
+  breadcrumbs={[
+    { name: 'Home', url: '/' },
+    ...(isService ? [{ name: 'Our Services', url: '/our-work/' }] : []),
+    { name: page.title, url: `/${slug}/` },
+  ]}
+>
+  <PageHero
+    eyebrow={isService ? 'Specialty Flooring Services' : 'David Allen Company'}
+    title={page.title}
+    lead={page.metaDescription}
+    backgroundImage={heroBg || undefined}
+    breadcrumbs={[
+      { name: 'Home', url: '/' },
+      ...(isService ? [{ name: 'Our Services', url: '/our-work/' }] : []),
+      { name: page.title, url: `/${slug}/` },
+    ]}
+  />
+
+  <section class="section">
+    <div class="container container--narrow">
+      {slug === 'terrazo' ? (
+        <div class="notice-card">
+          <h2 class="dac-heading">Commercial Terrazzo Flooring</h2>
+          <p>
+            Looking for David Allen Company&rsquo;s commercial terrazzo capabilities? Visit our main <a href="/terrazzo/"><strong>Commercial Terrazzo Flooring</strong></a> page for technical details, NTMA award-winning projects, and sample options.
+          </p>
+          <a href="/terrazzo/" class="btn btn--primary">Go to Commercial Terrazzo</a>
+        </div>
+      ) : slug === 'job-dashboard' || slug === 'post-a-job' ? (
+        <div class="notice-card">
+          <h2 class="dac-heading">Careers &amp; Open Positions</h2>
+          <p>
+            Employer job listing management is handled internally by David Allen Company Human Resources. Explore our current commercial flooring openings and submit your application on our Careers page.
+          </p>
+          <a href="/careers/" class="btn btn--red">View Current Openings</a>
+        </div>
+      ) : slug === 'sample-page' ? (
+        <div class="notice-card">
+          <h2 class="dac-heading">Explore David Allen Company</h2>
+          <p>
+            Since 1920, David Allen Company has been a national leader in commercial terrazzo, tile, natural stone, underlayment, carpet &amp; resilient flooring, and polished concrete.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.85rem;margin-top:1.25rem;">
+            <a href="/our-work/" class="btn btn--primary">Our Services</a>
+            <a href="/projects/" class="btn btn--outline-blue">Project Gallery</a>
+            <a href="/careers/" class="btn btn--outline-blue">Careers</a>
+            <a href="/estimates-bidding/" class="btn btn--red">Request Estimate</a>
+          </div>
+        </div>
+      ) : slug === 'thank-you' ? (
+        <div class="notice-card">
+          <h2 class="dac-heading">Thank You for Reaching Out</h2>
+          <p>
+            We have received your message and a member of the David Allen Company team will follow up promptly. For urgent project inquiries, call Corporate Headquarters at <a href="tel:9198217100">(919) 821-7100</a>.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.85rem;margin-top:1.25rem;">
+            <a href="/" class="btn btn--primary">Return Home</a>
+            <a href="/projects/" class="btn btn--outline-blue">Explore Projects</a>
+          </div>
+        </div>
+      ) : (
+        <div class="core-sections">
+          {filteredSections.map((sec, idx) => (
+            <div class="core-sec prose">
+              {sec.headings.map((h, hIdx) =>
+                hIdx === 0 ? (
+                  <h2 class={idx === 0 ? 'dac-heading' : ''}>{h}</h2>
+                ) : (
+                  <h3>{h}</h3>
+                )
+              )}
+              {sec.paragraphs.map((p) => (
+                <p>{p}</p>
+              ))}
+              {sec.lists.map((lst) => (
+                <ul>
+                  {lst.map((item) => (
+                    <li>{item}</li>
+                  ))}
+                </ul>
+              ))}
+            </div>
+          ))}
+
+          {galleryImgs.length > 0 && (
+            <div class="core-gallery">
+              <h2 class="dac-heading">Featured Work &amp; Details</h2>
+              <div class="grid grid--3">
+                {galleryImgs.map((img, i) => (
+                  <figure class="core-gallery__item">
+                    <DriveImage
+                      src={img.url}
+                      alt={img.alt || `${page.title} photo ${i + 1}`}
+                      width={640}
+                      height={420}
+                      widths={[400, 640]}
+                      loading="lazy"
+                    />
+                  </figure>
+                ))}
+              </div>
+            </div>
+          )}
+        </div>
+      )}
+    </div>
+  </section>
+
+  {relatedProjects.length > 0 && (
+    <section class="section section--light">
+      <div class="container">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1rem;margin-bottom:2rem;">
+          <h2 class="dac-heading" style="margin-bottom:0;">Featured {page.title} Projects</h2>
+          <a href={`/category/${slug}/`} class="btn btn--outline-blue">See All {page.title} Projects</a>
+        </div>
+        <div class="grid grid--3">
+          {relatedProjects.map((proj) => (
+            <ProjectCard
+              title={proj.title}
+              href={proj.path}
+              image={proj.heroImage}
+              category={proj.categories[0]?.name}
+              location={proj.location || proj.states[0]?.name}
+              excerpt={trimExcerpt(proj.paragraphs[0], 130)}
+            />
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  {relatedBlogs.length > 0 && (
+    <section class="section">
+      <div class="container">
+        <h2 class="dac-heading">Technical Guides &amp; Resources</h2>
+        <div class="grid grid--3">
+          {relatedBlogs.map((post) => (
+            <BlogCard
+              title={post.title}
+              href={`/${post.slug}/`}
+              image={post.featuredImage || 'https://davidallen.com/wp-content/uploads/2026/06/WillRogersAirport1.jpg'}
+              categories={post.categories}
+              date={post.publishDate}
+              readTime={post.readingTimeMinutes ? `${post.readingTimeMinutes} min read` : undefined}
+              excerpt={post.excerpt}
+            />
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  {!isStub && <CtaBand />}
+</BaseLayout>
+
+<style>
+  .core-sections {
+    display: flex;
+    flex-direction: column;
+    gap: 2.25rem;
+  }
+  .notice-card {
+    background: var(--dac-bg-light);
+    border: 1px solid var(--dac-border);
+    border-top: 4px solid var(--dac-blue);
+    border-radius: var(--radius-sm);
+    padding: 2rem;
+  }
+  .core-gallery {
+    margin-top: 1.5rem;
+  }
+  .core-gallery__item {
+    margin: 0;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    border: 1px solid var(--dac-border);
+    aspect-ratio: 16 / 10;
+  }
+  .core-gallery__item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+</style>

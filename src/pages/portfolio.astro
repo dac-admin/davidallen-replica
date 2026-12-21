@@ -1,0 +1,56 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import ProjectCard from '@/components/ProjectCard.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { getProjects, trimExcerpt } from '@/lib/siteData';
+import { getSeoForPath } from '@/lib/content';
+
+const seo = getSeoForPath('/portfolio/');
+const featured = getProjects().slice(0, 12);
+---
+
+<BaseLayout
+  title={seo?.title || 'Commercial Flooring Portfolio | David Allen Company'}
+  description={seo?.description || 'Explore featured terrazzo, tile, natural stone, and polished concrete installations in the David Allen Company commercial flooring portfolio.'}
+  canonicalPath="/portfolio/"
+  breadcrumbs={[
+    { name: 'Home', url: '/' },
+    { name: 'Portfolio', url: '/portfolio/' },
+  ]}
+>
+  <PageHero
+    eyebrow="Signature Installations"
+    title={seo?.h1 || 'Commercial Flooring Portfolio'}
+    lead="Featured terrazzo, tile, natural stone, and specialty flooring projects delivered for iconic commercial and institutional spaces."
+    backgroundImage="https://davidallen.com/wp-content/uploads/2026/06/CaesarsLobby.jpg"
+    breadcrumbs={[
+      { name: 'Home', url: '/' },
+      { name: 'Portfolio', url: '/portfolio/' },
+    ]}
+  />
+
+  <section class="section">
+    <div class="container">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1rem;margin-bottom:2rem;">
+        <h2 class="dac-heading" style="margin-bottom:0;">Featured Portfolio Highlights</h2>
+        <a href="/projects/" class="btn btn--primary">Explore All 99 Projects</a>
+      </div>
+
+      <div class="grid grid--3">
+        {featured.map((proj) => (
+          <ProjectCard
+            title={proj.title}
+            href={proj.path}
+            image={proj.heroImage}
+            category={proj.categories[0]?.name || 'Commercial Flooring'}
+            location={proj.location || proj.states[0]?.name}
+            excerpt={trimExcerpt(proj.paragraphs[0], 140)}
+          />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>

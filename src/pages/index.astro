@@ -1,0 +1,1031 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import DriveImage from '@/components/DriveImage.astro';
+import CtaBand from '@/components/CtaBand.astro';
+
+const heroSlides = [
+  {
+    src: 'Will-Rogers-Airport.jpg',
+    alt: 'Custom terrazzo flooring medallion installation at Will Rogers World Airport terminal',
+  },
+  {
+    src: 'CLT-Airport.jpg',
+    alt: 'Large-scale commercial terrazzo floor at Charlotte Douglas International Airport',
+  },
+  {
+    src: 'CaesarsLobby.jpg',
+    alt: 'Natural stone and luxury tile lobby installation at Caesars Virginia',
+  },
+];
+
+const stats = [
+  { value: '80', unit: 'million sq ft', label: 'of terrazzo installed' },
+  { value: '194', unit: 'million sq ft', label: 'of tile & stone installed' },
+  { value: '12', unit: 'million sq ft', label: 'of polished concrete installed' },
+];
+
+const pillars = [
+  {
+    title: 'Unrivaled Craftsmanship.',
+    desc: 'Generations of skilled artisans delivering precision terrazzo, marble, tile, stone, and specialty flooring installations.',
+  },
+  {
+    title: 'Proven Performance.',
+    desc: 'Decades of on-schedule, on-budget delivery on complex commercial, aviation, healthcare, and institutional builds.',
+  },
+  {
+    title: 'Industry Leadership.',
+    desc: 'Employee-owned since 1920, setting national benchmarks across NTMA, NTCA, and architectural flooring standards.',
+  },
+];
+
+const industries = [
+  {
+    title: 'Commercial',
+    subtitle: 'Durable, high-performance flooring for modern commercial offices.',
+    href: '/industry/commercial/',
+  },
+  {
+    title: 'Healthcare',
+    subtitle: 'Hygienic, slip-resistant flooring for hospitals and medical facilities.',
+    href: '/industry/hospital/',
+  },
+  {
+    title: 'Hotels & Resorts',
+    subtitle: 'Stylish, functional flooring for hotels & dining spaces.',
+    href: '/industry/hotel-resort/',
+  },
+  {
+    title: 'Government',
+    subtitle: 'Reliable, large-scale flooring installations and renovations.',
+    href: '/industry/courthouse/',
+  },
+  {
+    title: 'Education',
+    subtitle: 'Safe, long-lasting flooring systems for schools, colleges, & universities.',
+    href: '/industry/school/',
+  },
+  {
+    title: 'Airports',
+    subtitle: 'High-traffic terrazzo & tile installations for airport environments.',
+    href: '/industry/airport/',
+  },
+];
+
+const noteworthyProjects = [
+  {
+    title: 'Will Rogers Airport',
+    href: '/project/will-rogers-airport/',
+    image: 'https://davidallen.com/wp-content/uploads/2025/05/DSC_0642.jpg',
+    category: 'Terrazzo • Aviation',
+  },
+  {
+    title: 'SunTrust Park Atlanta Braves Stadium',
+    href: '/project/suntrust-park-atlanta-braves-stadium/',
+    image: 'https://davidallen.com/wp-content/uploads/2025/05/Braves2.jpg',
+    category: 'Tile & Specialty Flooring',
+  },
+  {
+    title: 'REX Heart & Vascular Hospital',
+    href: '/project/rex-heart-vascular-hospital/',
+    image: 'https://davidallen.com/wp-content/uploads/2025/02/rex-heart-vascular-1-900-web-1.jpg',
+    category: 'Terrazzo & Tile • Healthcare',
+  },
+];
+
+const featuredStates = [
+  { name: 'North Carolina', code: 'NC', count: 35, href: '/state/north-carolina/' },
+  { name: 'Florida', code: 'FL', count: 25, href: '/state/florida/' },
+  { name: 'South Carolina', code: 'SC', count: 12, href: '/state/south-carolina/' },
+  { name: 'Virginia', code: 'VA', count: 12, href: '/state/virginia/' },
+  { name: 'Georgia', code: 'GA', count: 6, href: '/state/georgia/' },
+  { name: 'Maryland', code: 'MD', count: 2, href: '/state/maryland/' },
+  { name: 'Alabama', code: 'AL', count: 1, href: '/state/alabama/' },
+  { name: 'Kentucky', code: 'KY', count: 1, href: '/state/kentucky/' },
+  { name: 'Oklahoma', code: 'OK', count: 1, href: '/state/oklahoma/' },
+];
+---
+
+<BaseLayout
+  title="Specialty Flooring Contractor Since 1920 | David Allen"
+  description="David Allen Company is the nation's premier commercial terrazzo, tile, stone, underlayment, carpet & resilient flooring, and polished concrete contractor since 1920."
+  canonicalPath="/"
+  preloadImage={heroSlides[0].src}
+  ogImage={heroSlides[0].src}
+>
+  <!-- 1. FULL-BLEED HERO SECTION -->
+  <section class="home-hero">
+    <div class="home-hero__media">
+      <DriveImage
+        src={heroSlides[0].src}
+        alt={heroSlides[0].alt}
+        width={1920}
+        height={1080}
+        widths={[640, 1024, 1600, 1920]}
+        sizes="100vw"
+        loading="eager"
+        fetchpriority="high"
+        class="home-hero__img"
+      />
+      <div class="home-hero__scrim" aria-hidden="true"></div>
+      <div class="home-hero__chevron" aria-hidden="true">
+        <DriveImage
+          src="https://davidallen.com/wp-content/uploads/2025/01/DavidAllenCo-BlueRIGHT-Wide.png"
+          alt=""
+          decorative={true}
+          width={640}
+          height={360}
+          widths={[400, 640]}
+          sizes="420px"
+          loading="eager"
+        />
+      </div>
+    </div>
+
+    <div class="container home-hero__content">
+      <div class="home-hero__card">
+        <span class="eyebrow home-hero__eyebrow">Since 1920</span>
+        <h1 class="font-serif">Crafting Excellence in Tile, Terrazzo, and Specialty Flooring</h1>
+        <div class="home-hero__actions">
+          <a href="/about-us/" class="btn btn--red home-hero__cta">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+    <a href="#century-of-expertise" class="home-hero__scroll" aria-label="Scroll to overview">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="6 9 12 15 18 9" />
+      </svg>
+    </a>
+  </section>
+
+  <!-- 2. A CENTURY OF EXPERTISE & METRICS -->
+  <section id="century-of-expertise" class="section home-expertise">
+    <div class="container">
+      <div class="home-expertise__grid">
+        <div class="home-expertise__intro">
+          <h2 class="dac-heading">A century of expertise</h2>
+          <p class="home-expertise__sub">David Allen Company is the nation&rsquo;s premier specialty flooring trade contractor.</p>
+          <p>
+            For over a century, David Allen Company has been setting the standard in terrazzo, marble, tile, and specialty flooring. From iconic commercial spaces to cutting-edge architectural designs, our work is built to last, combining craftsmanship with the latest industry innovations.
+          </p>
+        </div>
+
+        <div class="home-pillars">
+          {pillars.map((pillar) => (
+            <div class="home-pillar">
+              <h3>{pillar.title}</h3>
+              <p>{pillar.desc}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div class="home-stats" aria-label="Company installation milestones">
+        {stats.map((stat) => (
+          <div class="home-stat">
+            <div class="home-stat__number">
+              <span class="home-stat__val">{stat.value}</span>
+              <span class="home-stat__unit">{stat.unit}</span>
+            </div>
+            <p class="home-stat__label">{stat.label}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. BUILT TO ENDURE. DESIGNED TO INSPIRE. -->
+  <section class="home-banner">
+    <DriveImage
+      src="https://davidallen.com/wp-content/uploads/2026/05/Caesars-Lobby.jpg"
+      alt="Architectural natural stone and tile lobby installed by David Allen Company"
+      width={1600}
+      height={900}
+      widths={[640, 1200, 1600]}
+      sizes="100vw"
+      loading="lazy"
+      class="home-banner__bg"
+    />
+    <div class="home-banner__overlay" aria-hidden="true"></div>
+    <div class="container home-banner__inner">
+      <div class="home-banner__copy">
+        <span class="eyebrow eyebrow--white">Built to Endure. Designed to Inspire.</span>
+        <h2 class="font-serif">Transforming Commercial Spaces Across the Nation</h2>
+        <p>
+          David Allen Company partners with architects, contractors, and developers to transform spaces with exceptional flooring solutions. Whether you&rsquo;re creating a stunning lobby, a durable institutional space, or a visionary terrazzo design, we bring precision and passion to every project.
+        </p>
+        <ul class="home-banner__list">
+          <li>Over 100 Years of Experience</li>
+          <li>Millions of Square Feet Installed</li>
+          <li>Projects Completed Across 20+ States</li>
+          <li>Award-Winning Installations</li>
+        </ul>
+        <a href="/about-us/" class="btn btn--red">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. OUR COMMITMENT TO INNOVATION (FACADE VIDEO) -->
+  <section class="section home-innovation">
+    <div class="container home-innovation__grid">
+      <div class="home-innovation__media">
+        <div class="video-facade" data-video-id="Mz7XX7RQtPc">
+          <DriveImage
+            src="https://davidallen.com/wp-content/uploads/2025/01/David-Allen-Company-Installers.png"
+            alt="David Allen Company flooring artisans installing commercial terrazzo and tile"
+            width={800}
+            height={520}
+            widths={[480, 800]}
+            sizes="(max-width: 900px) 100vw, 50vw"
+            loading="lazy"
+            class="video-facade__poster"
+          />
+          <button type="button" class="video-facade__play" aria-label="Play David Allen Company overview video">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <polygon points="6,4 20,12 6,20" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="home-innovation__copy">
+        <span class="eyebrow">Our Commitment to Innovation</span>
+        <h2 class="font-serif">Modern Craftsmanship, Proven on Every Jobsite</h2>
+        <p>
+          At David Allen Company, we invest in cutting-edge techniques, sustainable materials, and skilled craftsmanship to deliver projects on time and on budget. From custom terrazzo artistry to advanced resinous and polished concrete flooring, our team pushes the boundaries of what&rsquo;s possible.
+        </p>
+        <div class="home-innovation__links">
+          <a href="/our-work/" class="btn btn--primary">Explore Our Services</a>
+          <a href="/resources/" class="btn btn--outline-blue">Technical Resources</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. INDUSTRIES WE SERVE -->
+  <section class="section home-industries">
+    <DriveImage
+      src="https://davidallen.com/wp-content/uploads/2025/07/DSCF3364.jpg"
+      alt=""
+      decorative={true}
+      width={1600}
+      height={900}
+      widths={[800, 1400]}
+      sizes="100vw"
+      loading="lazy"
+      class="home-industries__bg"
+    />
+    <div class="home-industries__scrim" aria-hidden="true"></div>
+    <div class="container home-industries__inner">
+      <div class="home-industries__header">
+        <div>
+          <span class="eyebrow eyebrow--white">Industries Served</span>
+          <h2 class="font-serif">We don&rsquo;t just build flooring solutions</h2>
+          <p>
+            At David Allen Company, we don&rsquo;t just provide expert flooring solutions&mdash;we build trust, relationships, and a reputation for excellence across every industry we serve.
+          </p>
+        </div>
+        <a href="/industries/" class="btn btn--outline-white">See All Industries</a>
+      </div>
+
+      <div class="grid grid--3 home-industries__grid">
+        {industries.map((ind) => (
+          <a href={ind.href} class="industry-tile">
+            <h3>{ind.title}</h3>
+            <p>{ind.subtitle}</p>
+            <span class="industry-tile__cta">See Projects &rarr;</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. FEATURED PROJECT -->
+  <section class="section home-featured">
+    <div class="container">
+      <div class="home-featured__top">
+        <div>
+          <span class="eyebrow">Featured Project</span>
+          <h2 class="font-serif">Our Work Speaks for Itself</h2>
+          <p>See our gallery of new and recent projects completed across the United States.</p>
+        </div>
+        <a href="/projects/" class="btn btn--outline-blue">See All Projects</a>
+      </div>
+
+      <article class="featured-card">
+        <div class="featured-card__media">
+          <DriveImage
+            src="https://davidallen.com/wp-content/uploads/2026/06/CaesarsLobby.jpg"
+            alt="Caesars Virginia grand lobby stone and tile installation"
+            width={960}
+            height={640}
+            widths={[480, 800, 1200]}
+            sizes="(max-width: 900px) 100vw, 55vw"
+            loading="lazy"
+          />
+        </div>
+        <div class="featured-card__body">
+          <span class="card__meta">Stone &bull; Tile &bull; Hospitality</span>
+          <h3 class="font-serif"><a href="/project/caesars-virginia/">Caesars Virginia</a></h3>
+          <p>
+            Caesars Virginia stands out as one of our most ambitious and successful projects&mdash;over 100,000 square feet of tile, stone, and brick brought together with precision, speed, and craftsmanship across a landmark hospitality destination.
+          </p>
+          <a href="/project/caesars-virginia/" class="btn btn--primary">See Project</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 7. NOTEWORTHY PROJECTS (SIGNATURE BLUE BAND) -->
+  <section class="section section--blue home-noteworthy">
+    <div class="container">
+      <div class="home-noteworthy__header">
+        <span class="eyebrow eyebrow--white">Portfolio Highlights</span>
+        <h2 class="font-serif">Noteworthy Projects</h2>
+      </div>
+
+      <div class="grid grid--3">
+        {noteworthyProjects.map((proj) => (
+          <article class="noteworthy-card">
+            <a href={proj.href} class="noteworthy-card__media" tabindex="-1" aria-hidden="true">
+              <DriveImage
+                src={proj.image}
+                alt={proj.title}
+                width={640}
+                height={420}
+                widths={[400, 640, 960]}
+                sizes="(max-width: 768px) 100vw, 380px"
+                loading="lazy"
+              />
+            </a>
+            <div class="noteworthy-card__body">
+              <span class="noteworthy-card__cat">{proj.category}</span>
+              <h3><a href={proj.href}>{proj.title}</a></h3>
+              <a href={proj.href} class="noteworthy-card__link">View Project &rarr;</a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. SEARCH PROJECTS BY LOCATION -->
+  <section class="section section--light home-locations">
+    <div class="container">
+      <div class="home-locations__grid">
+        <div class="home-locations__map">
+          <span class="eyebrow">National Footprint</span>
+          <h2 class="font-serif">Search Projects by Location</h2>
+          <p>See what David Allen Company has completed in your state and across the Southeast, Mid-Atlantic, and nationwide.</p>
+          <div class="home-locations__map-frame">
+            <DriveImage
+              src="https://davidallen.com/wp-content/uploads/2025/03/DAC-Map.jpg"
+              alt="Map of states where David Allen Company has completed commercial flooring projects"
+              width={900}
+              height={580}
+              widths={[480, 800, 1000]}
+              sizes="(max-width: 900px) 100vw, 55vw"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div class="home-locations__states">
+          <h3>Select a State</h3>
+          <p class="home-locations__sub">Explore featured commercial terrazzo, tile, stone, and flooring installations by state.</p>
+          <ul class="state-list">
+            {featuredStates.map((st) => (
+              <li>
+                <a href={st.href} class="state-pill">
+                  <span class="state-pill__name">{st.name}</span>
+                  <span class="state-pill__count">{st.count} {st.count === 1 ? 'Project' : 'Projects'}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <a href="/states/" class="btn btn--outline-blue" style="margin-top:1.25rem;">View All States</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>
+
+<style>
+  /* Hero */
+  .home-hero {
+    position: relative;
+    min-height: clamp(640px, 92vh, 880px);
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background-color: var(--dac-blue-dark);
+  }
+
+  .home-hero__media {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+  }
+
+  .home-hero__media :global(img.home-hero__img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .home-hero__scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(95deg, rgba(10, 24, 48, 0.62) 0%, rgba(10, 24, 48, 0.28) 52%, rgba(0, 0, 0, 0.08) 100%);
+  }
+
+  .home-hero__chevron {
+    position: absolute;
+    right: -40px;
+    bottom: -24px;
+    width: clamp(240px, 28vw, 440px);
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.96;
+  }
+
+  .home-hero__content {
+    position: relative;
+    z-index: 2;
+    padding-top: calc(var(--header-height) + 2rem);
+    padding-bottom: 4rem;
+  }
+
+  .home-hero__card {
+    max-width: 660px;
+    color: var(--dac-white);
+  }
+
+  .home-hero__eyebrow {
+    color: #FF6B76;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.45);
+    font-size: 0.875rem;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.5rem;
+  }
+
+  .home-hero__card h1 {
+    color: var(--dac-white);
+    font-weight: 400;
+    font-size: clamp(2.15rem, 3.6vw, 3.1rem);
+    line-height: 1.14;
+    margin-bottom: 1.85rem;
+    text-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+  }
+
+  .home-hero__cta {
+    padding: 0.9rem 2.25rem;
+    border-radius: 4px;
+  }
+
+  .home-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .home-hero__scroll {
+    position: absolute;
+    bottom: 1.25rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    color: var(--dac-white);
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.9;
+  }
+
+  .home-expertise__sub {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--dac-ink-dark);
+    margin: 0 0 1rem;
+  }
+
+  /* Century of Expertise */
+  .home-expertise__grid {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: clamp(2rem, 4vw, 4rem);
+    align-items: start;
+  }
+
+  .home-expertise__intro h2 {
+    color: var(--dac-blue);
+    margin-bottom: 1rem;
+  }
+
+  .home-expertise__intro p {
+    font-size: 1.08rem;
+    color: var(--dac-ink-body);
+  }
+
+  .home-pillars {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .home-pillar {
+    padding: 1.25rem 1.5rem;
+    border-left: 4px solid var(--dac-blue);
+    background: var(--dac-bg-light);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  }
+
+  .home-pillar h3 {
+    font-size: 1.15rem;
+    color: var(--dac-blue);
+    margin-bottom: 0.35rem;
+  }
+
+  .home-pillar p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--dac-ink-body);
+  }
+
+  .home-stats {
+    margin-top: 3.25rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid var(--dac-border);
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    text-align: center;
+  }
+
+  .home-stat__number {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .home-stat__val {
+    font-family: var(--font-serif);
+    font-size: clamp(2.5rem, 4.5vw, 3.75rem);
+    font-weight: 700;
+    color: var(--dac-blue);
+    line-height: 1.05;
+  }
+
+  .home-stat__unit {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--dac-red);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-top: 0.25rem;
+  }
+
+  .home-stat__label {
+    margin: 0.35rem 0 0;
+    color: var(--dac-ink-muted);
+    font-size: 0.975rem;
+  }
+
+  /* Built to Endure Banner */
+  .home-banner {
+    position: relative;
+    padding-block: clamp(4.5rem, 8vw, 6.5rem);
+    overflow: hidden;
+    background: #142236;
+  }
+
+  .home-banner :global(img.home-banner__bg) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .home-banner__overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(12, 28, 52, 0.72);
+  }
+
+  .home-banner__inner {
+    position: relative;
+    z-index: 1;
+  }
+
+  .home-banner__copy {
+    max-width: 680px;
+    color: var(--dac-white);
+  }
+
+  .home-banner__copy h2 {
+    color: var(--dac-white);
+    margin-bottom: 1rem;
+  }
+
+  .home-banner__copy p {
+    color: rgba(255, 255, 255, 0.92);
+    font-size: 1.0625rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .home-banner__list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 0.65rem 1.25rem;
+    font-weight: 600;
+  }
+
+  .home-banner__list li::before {
+    content: '✓ ';
+    color: var(--dac-red);
+    font-weight: 800;
+  }
+
+  /* Innovation + Video Facade */
+  .home-innovation__grid {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: clamp(2rem, 4vw, 3.75rem);
+    align-items: center;
+  }
+
+  .video-facade {
+    position: relative;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    aspect-ratio: 16 / 10;
+    background: #0e2440;
+  }
+
+  .video-facade :global(img.video-facade__poster) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .video-facade__play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    border: 3px solid var(--dac-white);
+    background: rgba(230, 57, 71, 0.92);
+    color: var(--dac-white);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform var(--transition), background-color var(--transition);
+  }
+
+  .video-facade__play:hover {
+    transform: translate(-50%, -50%) scale(1.08);
+    background: var(--dac-red-hover);
+  }
+
+  .home-innovation__copy h2 {
+    color: var(--dac-blue);
+    margin-bottom: 1rem;
+  }
+
+  .home-innovation__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.5rem;
+  }
+
+  /* Industries */
+  .home-industries {
+    position: relative;
+    overflow: hidden;
+    background: #102a4c;
+    color: var(--dac-white);
+  }
+
+  .home-industries :global(img.home-industries__bg) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.3;
+  }
+
+  .home-industries__scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(14, 43, 84, 0.84) 0%, rgba(19, 87, 170, 0.88) 100%);
+  }
+
+  .home-industries__inner {
+    position: relative;
+    z-index: 1;
+  }
+
+  .home-industries__header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .home-industries__header h2 {
+    color: var(--dac-white);
+    margin-bottom: 0.6rem;
+  }
+
+  .home-industries__header p {
+    margin: 0;
+    max-width: 620px;
+    color: rgba(255, 255, 255, 0.9);
+  }
+
+  .industry-tile {
+    display: flex;
+    flex-direction: column;
+    padding: 1.65rem;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: var(--radius-sm);
+    color: var(--dac-white);
+    backdrop-filter: blur(4px);
+    transition: background-color var(--transition), transform var(--transition);
+  }
+
+  .industry-tile:hover {
+    background: rgba(255, 255, 255, 0.18);
+    color: var(--dac-white);
+    transform: translateY(-3px);
+  }
+
+  .industry-tile h3 {
+    color: var(--dac-white);
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .industry-tile p {
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 0.9375rem;
+    margin: 0 0 1.1rem;
+    flex: 1;
+  }
+
+  .industry-tile__cta {
+    font-size: 0.875rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--dac-white);
+  }
+
+  /* Featured Project */
+  .home-featured__top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+  }
+
+  .home-featured__top h2 {
+    color: var(--dac-blue);
+    margin-bottom: 0.4rem;
+  }
+
+  .home-featured__top p {
+    margin: 0;
+    color: var(--dac-ink-muted);
+  }
+
+  .featured-card {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    border: 1px solid var(--dac-border);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    background: var(--dac-white);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .featured-card__media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    min-height: 320px;
+  }
+
+  .featured-card__body {
+    padding: clamp(1.75rem, 3vw, 2.75rem);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+  }
+
+  .featured-card__body h3 {
+    font-size: 1.75rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .featured-card__body h3 a {
+    color: var(--dac-ink-dark);
+  }
+
+  .featured-card__body h3 a:hover {
+    color: var(--dac-blue);
+  }
+
+  .featured-card__body p {
+    margin: 0 0 1.5rem;
+    color: var(--dac-ink-body);
+  }
+
+  /* Noteworthy Projects */
+  .home-noteworthy__header {
+    margin-bottom: 2rem;
+  }
+
+  .noteworthy-card {
+    background: var(--dac-white);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  }
+
+  .noteworthy-card__media {
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+  }
+
+  .noteworthy-card__media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 350ms ease;
+  }
+
+  .noteworthy-card:hover .noteworthy-card__media img {
+    transform: scale(1.04);
+  }
+
+  .noteworthy-card__body {
+    padding: 1.35rem 1.5rem;
+    color: var(--dac-ink-dark);
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  .noteworthy-card__cat {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--dac-blue);
+    margin-bottom: 0.35rem;
+  }
+
+  .noteworthy-card__body h3 {
+    color: var(--dac-ink-dark);
+    font-size: 1.2rem;
+    margin-bottom: 0.85rem;
+    flex: 1;
+  }
+
+  .noteworthy-card__body h3 a {
+    color: inherit;
+  }
+
+  .noteworthy-card__link {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--dac-blue);
+  }
+
+  /* Locations */
+  .home-locations__grid {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: clamp(2rem, 4vw, 3.5rem);
+    align-items: start;
+  }
+
+  .home-locations__map h2 {
+    color: var(--dac-blue);
+    margin-bottom: 0.65rem;
+  }
+
+  .home-locations__map-frame {
+    margin-top: 1.25rem;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    border: 1px solid var(--dac-border);
+    background: var(--dac-white);
+  }
+
+  .home-locations__states h3 {
+    color: var(--dac-blue);
+    margin-bottom: 0.4rem;
+  }
+
+  .home-locations__sub {
+    color: var(--dac-ink-muted);
+    margin: 0 0 1.25rem;
+    font-size: 0.95rem;
+  }
+
+  .state-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
+    gap: 0.65rem;
+  }
+
+  .state-pill {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 1rem;
+    background: var(--dac-white);
+    border: 1px solid var(--dac-border);
+    border-radius: var(--radius-sm);
+    color: var(--dac-ink-dark);
+    font-weight: 600;
+    font-size: 0.92rem;
+    transition: border-color var(--transition), background-color var(--transition);
+  }
+
+  .state-pill:hover {
+    border-color: var(--dac-blue);
+    background: var(--dac-blue-tint);
+    color: var(--dac-blue);
+  }
+
+  .state-pill__count {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--dac-blue);
+    background: var(--dac-blue-tint);
+    padding: 0.15rem 0.5rem;
+    border-radius: 999px;
+  }
+
+  @media (max-width: 960px) {
+    .home-expertise__grid,
+    .home-innovation__grid,
+    .featured-card,
+    .home-locations__grid {
+      grid-template-columns: 1fr;
+    }
+    .home-stats {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<script is:inline>
+  document.querySelectorAll('.video-facade').forEach((el) => {
+    const btn = el.querySelector('.video-facade__play');
+    const id = el.getAttribute('data-video-id');
+    if (!btn || !id) return;
+    btn.addEventListener('click', () => {
+      const iframe = document.createElement('iframe');
+      iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+      iframe.title = 'David Allen Company Overview Video';
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+      iframe.allowFullscreen = true;
+      iframe.style.width = '100%';
+      iframe.style.height = '100%';
+      iframe.style.border = '0';
+      el.innerHTML = '';
+      el.appendChild(iframe);
+    });
+  });
+</script>
