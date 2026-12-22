@@ -120,6 +120,7 @@ const related = post
           <div class="grid grid--3">
             {related.map((rel) => (
               <BlogCard
+                headingLevel={3}
                 title={rel.title}
                 href={`/${rel.slug}/`}
                 image={rel.featuredImage || 'https://davidallen.com/wp-content/uploads/2026/06/WillRogersAirport1.jpg'}

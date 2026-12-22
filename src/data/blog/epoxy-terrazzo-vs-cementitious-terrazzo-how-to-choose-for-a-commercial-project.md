@@ -83,7 +83,7 @@ It dominates modern commercial interiors for four technical reasons:
 
 For detailed system parameters, review the [NTMA's epoxy terrazzo specification](https://ntma.com/tech-specs/types-systems/epoxy-terrazzo/).
 
-![Aquatic and recreational facility featuring durable architectural terrazzo flooring built for high-moisture public traffic](https://davidallen.com/wp-content/uploads/2025/07/imgi_2_aquatic-web-1.jpg)
+![Blue terrazzo floor with several ripple patterns near the seating area](https://davidallen.com/wp-content/uploads/2025/07/imgi_2_aquatic-web-1.jpg)
 
 ## What Is Cementitious Terrazzo?
 
@@ -117,7 +117,7 @@ Hospitals, research laboratories, and food-service venues benefit directly from 
 ### 5. How Many Stories Is the Building?
 In multi-story commercial and institutional construction where structural floor loading matters, **epoxy terrazzo's** thin, lightweight profile delivers a clear engineering advantage.
 
-![Institutional commercial interior showcasing crisp multi-tone terrazzo flooring with precision divider strips](https://davidallen.com/wp-content/uploads/2025/08/imgi_9_rockycreek-web-9-9.jpg)
+![Cafeteria floor in white terrazzo with blue and gray diamonds](https://davidallen.com/wp-content/uploads/2025/08/imgi_9_rockycreek-web-9-9.jpg)
 
 ## Why the Installer Matters as Much as the System
 
@@ -149,4 +149,4 @@ Yes. Epoxy terrazzo is widely specified in hospitals and laboratories because it
 
 ## Get Expert System Guidance for Your Commercial Project
 
-Weighing epoxy against cementitious terrazzo for an upcoming build? Engage David Allen Company's estimators during design to review slab depths, structural requirements, and accurate project pricing. [Request an estimate](/estimates-bidding/), [contact our team](/contact-us/), or call **(919) 821-7100**.
+Weighing epoxy against cementitious terrazzo for an upcoming build? Engage David Allen Company's estimators during design to review slab depths, structural requirements, and accurate project pricing. [Request an estimate](/estimates-bidding/), [contact our team](/contact-us/), or call [**(919) 821-7100**](tel:9198217100).

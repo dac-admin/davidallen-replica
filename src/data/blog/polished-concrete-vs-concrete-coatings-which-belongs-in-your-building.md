@@ -155,4 +155,4 @@ Polished concrete typically delivers the lowest total cost of ownership because 
 
 Choosing between polished concrete, coatings, terrazzo, or commercial tile starts with evaluating your slab and operational demands before bid day. Founded in 1920, employee-owned David Allen Company delivers multi-scope commercial flooring across the Southeast, Mid-Atlantic, and nationwide.
 
-[Request a Commercial Flooring Estimate](/estimates-bidding/) or call our corporate office at **(919) 821-7100** to speak with an estimating specialist.
+[Request a Commercial Flooring Estimate](/estimates-bidding/) or call our corporate office at [**(919) 821-7100**](tel:9198217100) to speak with an estimating specialist.

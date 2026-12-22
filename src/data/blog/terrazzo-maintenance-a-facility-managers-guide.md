@@ -56,7 +56,7 @@ An effective terrazzo maintenance program operates on three clear layers: **dail
 
 Terrazzo is often casually called "maintenance free," which sets the wrong expectation. It offers exceptional *ease* of maintenance, not zero maintenance. Floors receiving consistent basic care look sharp for the full life of the building; floors neglected or mopped with the wrong chemicals develop avoidable dullness and etching that cost far more to fix than routine care ever would.
 
-![Maintained commercial terrazzo floor in a high-traffic public building](https://davidallen.com/wp-content/uploads/2025/02/jax-web-8.jpg)
+![Blue terrazzo octopus set in the floor beside airport escalators](https://davidallen.com/wp-content/uploads/2025/02/jax-web-8.jpg)
 
 ## The Three-Layer Terrazzo Maintenance Schedule
 
@@ -84,7 +84,7 @@ Use this framework—aligned with the National Terrazzo and Mosaic Association's
 
 Protective sealers inevitably wear first at entrances, elevator lobbies, and main corridors. When sealer wears through, exposed terrazzo dulls rapidly. Periodic resealing—and eventually mechanical refinishing—restores both gloss and chemical protection on a traffic-driven schedule rather than an arbitrary calendar date. An airport concourse and an administrative wing in the same complex will never share the same resealing cycle.
 
-![Commercial terrazzo hallway kept clean and reflective with daily dust mopping and neutral cleaners](https://davidallen.com/wp-content/uploads/2025/05/DSC_0658a.jpg)
+![Terrazzo figure of a rider on a black-headed horse between bands of red terrazzo](https://davidallen.com/wp-content/uploads/2025/05/DSC_0658a.jpg)
 
 ## Critical Care: The First Three Months After Installation
 
@@ -109,7 +109,7 @@ Avoid these five missteps that account for the vast majority of premature terraz
 4. **Waiting until the floor looks visibly worn to plan refinishing:** Once obvious dull lanes appear, the sealer has already been gone for months. Planned resealing costs far less than reactive [terrazzo restoration](/terrazzo-restoration-bringing-neglected-floors-back/).
 5. **Applying one cleaning cadence across the entire building:** Entrances, elevator lobbies, and back hallways experience completely different abrasion loads and need tiered frequencies.
 
-![Commercial lobby terrazzo maintained without surface wax buildup for lasting architectural clarity](https://davidallen.com/wp-content/uploads/2025/08/imgi_2_fourpoints-web-1.jpg)
+![Bright terrazzo rays in orange, green and blue fanning out from the entry doors](https://davidallen.com/wp-content/uploads/2025/08/imgi_2_fourpoints-web-1.jpg)
 
 ## Writing Terrazzo Into Your Janitorial Specification
 
@@ -147,4 +147,4 @@ In the vast majority of cases, yes. Because terrazzo is solid composite material
 
 ## Partner With David Allen Company on Terrazzo Lifecycle Care
 
-Managing existing terrazzo across a campus, airport, healthcare system, or commercial portfolio—or preparing closeout care standards for a new installation? David Allen Company brings over 100 years of specialty flooring expertise and more than 50 million square feet of terrazzo installed nationwide. [Request an estimate](/estimates-bidding/), [contact our team](/contact-us/), or call **(919) 821-7100** to discuss maintenance specs, refinishing, or restoration.
+Managing existing terrazzo across a campus, airport, healthcare system, or commercial portfolio—or preparing closeout care standards for a new installation? David Allen Company brings over 100 years of specialty flooring expertise and more than 50 million square feet of [terrazzo installed nationwide](/terrazzo/). [Request an estimate](/estimates-bidding/), [contact our team](/contact-us/), or call [**(919) 821-7100**](tel:9198217100) to discuss maintenance specs, refinishing, or restoration.

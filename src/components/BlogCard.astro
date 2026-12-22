@@ -10,9 +10,12 @@ export interface Props {
   date?: string;
   readTime?: string;
   excerpt?: string;
+  /** h2 when the cards sit directly under the page title, h3 inside a titled section */
+  headingLevel?: 2 | 3;
 }
 
-const { title, href, image, category, categories } = Astro.props;
+const { title, href, image, category, categories, headingLevel = 2 } = Astro.props;
+const Heading = headingLevel === 3 ? 'h3' : 'h2';
 const badges = categories && categories.length > 0 ? categories.slice(0, 2) : [category || 'Blog'];
 ---
 
@@ -32,7 +35,7 @@ const badges = categories && categories.length > 0 ? categories.slice(0, 2) : [c
   )}
   <div class="blog-card__body">
     <div class="blog-card__badges">{badges.map((b) => <span class="badge">{b}</span>)}</div>
-    <h3><a href={href}>{title}</a></h3>
+    <Heading class="blog-card__title"><a href={href}>{title}</a></Heading>
     <a href={href} class="blog-card__btn" aria-label={`See story: ${title}`}>See Story</a>
   </div>
 </article>
@@ -60,17 +63,17 @@ const badges = categories && categories.length > 0 ? categories.slice(0, 2) : [c
     flex-wrap: wrap;
     gap: 4px;
   }
-  .blog-card h3 {
+  .blog-card__title {
     font-family: var(--font-serif);
     font-size: 26px;
     font-weight: 400;
     line-height: 1.4;
     margin: 18px 0 10px;
   }
-  .blog-card h3 a {
+  .blog-card__title a {
     color: #333;
   }
-  .blog-card h3 a:hover {
+  .blog-card__title a:hover {
     color: var(--dac-blue);
   }
   .blog-card__btn {

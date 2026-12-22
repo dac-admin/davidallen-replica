@@ -126,4 +126,4 @@ Yes. In most cases, light in-place re-polishing with fine diamond pads restores 
 
 Whether you are specifying new [polished concrete](/polished-concrete/), comparing it against [commercial terrazzo](/terrazzo/), or coordinating multi-scope flooring across an institutional facility, David Allen Company brings over a century of commercial flooring craftsmanship to every project.
 
-[Request an Estimate](/estimates-bidding/) or call **(919) 821-7100** to connect with our commercial flooring specialists.
+[Request an Estimate](/estimates-bidding/) or call [**(919) 821-7100**](tel:9198217100) to connect with our commercial flooring specialists.

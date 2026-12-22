@@ -157,4 +157,4 @@ Hard-wearing architectural surfaces—terrazzo, commercial tile, natural stone, 
 
 ## Get Single-Source Commercial Flooring Guidance
 
-Comparing flooring systems for a new construction project or multi-phase renovation? [Request an estimate](/estimates-bidding/), [contact David Allen Company](/contact-us/), or call **(919) 821-7100** to review specifications and lifecycle options with our estimating team.
+Comparing flooring systems for a new construction project or multi-phase renovation? [Request an estimate](/estimates-bidding/), [contact David Allen Company](/contact-us/), or call [**(919) 821-7100**](tel:9198217100) to review specifications and lifecycle options with our estimating team.

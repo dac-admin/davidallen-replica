@@ -74,6 +74,64 @@ const galleryImgs = page.images
   .slice(0, 6);
 const SHORT: Record<string, string> = { terrazzo: 'Terrazzo', tile: 'Tile', stone: 'Stone', underlayment: 'Underlayment', 'polished-concrete': 'Polished Concrete', 'carpet-resilient-flooring': 'Carpet & Resilient Flooring' };
 const shortName = SHORT[slug] || page.title;
+
+// Service pages: an estimate button under the opening text and the phone number in a closing row
+const rows = live && isService ? structuredClone(live.rows) : live?.rows;
+if (live && isService) {
+  rows[0].groups[0][0].kids.push({ t: 'button', href: '/estimates-bidding/', label: 'Request an Estimate' });
+  rows.push({
+    bg: 'blue',
+    groups: [[{
+      w: 1100,
+      kids: [
+        { t: 'heading', html: 'Talk to us about your project', size: 35, center: true },
+        { t: 'text', html: '<p>Call <a href="tel:9198217100" class="service-phone">(919) 821-7100</a></p>', size: 24, center: true },
+      ],
+    }]],
+  });
+}
+
+// Search data for service pages, taken only from text shown on the page
+const plain = (html: string) =>
+  html
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&#8217;|&rsquo;/g, '’')
+    .replace(/\s+/g, ' ')
+    .replace(/\s+([.,;:!?])/g, '$1')
+    .trim();
+const collect = (blocks: any[], type: string): any[] =>
+  blocks.flatMap((b) => (b.cols ? b.cols.flatMap((c: any) => collect(c.kids, type)) : b.t === type ? [b] : []));
+const blocks = live && isService ? live.rows.flatMap((row: any) => row.groups.map((cols: any) => ({ cols }))) : [];
+const intro = collect(blocks, 'text')[0]?.html.match(/<p>.*?<\/p>/s)?.[0];
+const questions = collect(blocks, 'accordion').flatMap((b) => b.items);
+const serviceUrl = `https://davidallen.com/${slug}/`;
+const serviceJsonLd = live && isService
+  ? {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Service',
+          '@id': `${serviceUrl}#service`,
+          name: plain(live.hero.title),
+          serviceType: shortName,
+          description: plain(intro || ''),
+          url: serviceUrl,
+          provider: { '@id': 'https://davidallen.com/#organization' },
+        },
+        {
+          '@type': 'FAQPage',
+          '@id': `${serviceUrl}#faq`,
+          mainEntity: questions.map((i) => ({
+            '@type': 'Question',
+            name: plain(i.q),
+            acceptedAnswer: { '@type': 'Answer', text: plain(i.a) },
+          })),
+        },
+      ],
+    }
+  : undefined;
 ---
 
 <BaseLayout
@@ -101,7 +159,8 @@ const shortName = SHORT[slug] || page.title;
     ]}
   />
 
-  {live ? <LiveRows rows={live.rows} /> : (
+  {serviceJsonLd && <script type="application/ld+json" is:inline set:html={JSON.stringify(serviceJsonLd).replace(/</g, '\\u003c')} />}
+  {live ? <LiveRows rows={rows} /> : (
   <Fragment>
 
   <section class="section">
@@ -204,6 +263,7 @@ const shortName = SHORT[slug] || page.title;
         <div class="grid grid--3">
           {relatedProjects.map((proj) => (
             <ProjectCard
+              headingLevel={3}
               title={proj.title}
               href={proj.path}
               image={proj.heroImage}
@@ -224,6 +284,7 @@ const shortName = SHORT[slug] || page.title;
         <div class="grid grid--3">
           {relatedBlogs.map((post) => (
             <BlogCard
+              headingLevel={3}
               title={post.title}
               href={`/${post.slug}/`}
               image={post.featuredImage || 'https://davidallen.com/wp-content/uploads/2026/06/WillRogersAirport1.jpg'}
@@ -243,6 +304,11 @@ const shortName = SHORT[slug] || page.title;
 </BaseLayout>
 
 <style>
+  :global(a.service-phone) {
+    color: #fff;
+    font-weight: 700;
+    text-decoration: underline;
+  }
   .core-sections {
     display: flex;
     flex-direction: column;

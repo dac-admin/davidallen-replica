@@ -50,7 +50,7 @@ Custom terrazzo logos, school emblems, and inlaid medallions represent one of th
 
 At David Allen Company, that precision is made possible by a **fully integrated in-house workflow** connecting CAD Designer and Fabrication Specialist **Brooke Hirsch** directly with Terrazzo Division Managers **Josh Roberson** and **John Wingo**. By unifying design translation, waterjet fabrication, templating, and field craftsmanship under one roof, design intent stays intact from initial concept to final polish.
 
-![Finished custom architectural terrazzo medallion and logo installed by David Allen Company](https://davidallen.com/wp-content/uploads/2025/12/1764862976726.png)
+![Round terrazzo medallion with blue, green and orange swirls, with grinding machines nearby](https://davidallen.com/wp-content/uploads/2025/12/1764862976726.png)
 
 ## Step 1: Translating Artwork into CAD Shop Drawings
 
@@ -129,4 +129,4 @@ A prime example is the **Greenville–Spartanburg International Airport (GSP)** 
 
 Custom terrazzo inlays transform high-traffic lobbies, concourses, and campus centers into permanent storytelling surfaces that reinforce institutional identity while enduring decades of heavy foot traffic. As John Wingo emphasizes, **waterjet terrazzo inlays are timeless**—designed and built to be admired for generations.
 
-Ready to bring a custom terrazzo logo, medallion, or wayfinding program to your next project? Explore our [Terrazzo Services](/terrazzo/), preview aggregate blends in our [Terrazzo Samples Gallery](/terrazzo-samples-gallery/), or [request a commercial estimate](/estimates-bidding/) (or call **(919) 821-7100**).
+Ready to bring a custom terrazzo logo, medallion, or wayfinding program to your next project? Explore our [Terrazzo Services](/terrazzo/), preview aggregate blends in our [Terrazzo Samples Gallery](/terrazzo-samples-gallery/), or [request a commercial estimate](/estimates-bidding/) (or call [**(919) 821-7100**](tel:9198217100)).

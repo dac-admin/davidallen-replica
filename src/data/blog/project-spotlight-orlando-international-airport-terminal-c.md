@@ -76,7 +76,7 @@ Positioned beneath a soaring skylight in International Arrivals, **"The Springs"
 - **Over 600 Waterjet-Cut Marble Fish:** Swimming across the floor alongside sculpted turtles, largemouth bass, and a longnose gar.
 - **Botanical & Precast Detailing:** Lifelike palms and cypress trees add visual depth, while custom leaf-motif terrazzo grates surround interior trees in circulation zones. Smaller intricate elements were precast offsite to accelerate installation, followed by meticulous hand-detailing after grinding.
 
-![Detail of The Springs terrazzo artwork featuring waterjet-cut marble fish and five shaded tones of Florida spring water](https://davidallen.com/wp-content/uploads/2025/12/1759762407944.png)
+![Wide staircase with dark non-slip strips leading down to the Terminal C hall](https://davidallen.com/wp-content/uploads/2025/12/1759762407944.png)
 
 ## Award-Winning Craftsmanship at Massive Scale
 
@@ -86,7 +86,7 @@ The **NTMA Job of the Year** honors extraordinary complexity, design integrity, 
 - **Phased & Off-Peak Coordination:** Working staggered shifts alongside dozens of simultaneous trades to protect aggressive aviation milestones.
 - **Performance Meets Wayfinding:** Giving architects a seamless canvas that guides passenger flow intuitively while withstanding 50 million annual travelers for decades without replacement.
 
-![Crafted terrazzo tree grates and precision divider-strip transitions in Orlando International Airport Terminal C](https://davidallen.com/wp-content/uploads/2025/12/1759762820204.png)
+![Terminal C floor in white and tan terrazzo with blue and green rings around the palm trees](https://davidallen.com/wp-content/uploads/2025/12/1759762820204.png)
 
 ## Collaboration That Brought Central Florida to Life
 
@@ -105,4 +105,4 @@ Terminal C succeeded through extraordinary teamwork across design, aviation, gen
 
 Paired with its glass-and-steel entrance and 1,000-foot skylight atrium, Terminal C's terrazzo floors deliver a sustainable, unmistakable sense of place that will welcome travelers for generations.
 
-Explore more of our [Florida Projects](/state/florida/), browse our [Terrazzo Capabilities](/terrazzo/), or [request a commercial estimate](/estimates-bidding/) (or call **(919) 821-7100**).
+Explore more of our [Florida Projects](/state/florida/), browse our [Terrazzo Capabilities](/terrazzo/), or [request a commercial estimate](/estimates-bidding/) (or call [**(919) 821-7100**](tel:9198217100)).

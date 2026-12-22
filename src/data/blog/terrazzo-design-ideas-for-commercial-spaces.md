@@ -80,7 +80,7 @@ While divider strips perform an essential structural role over slab control join
 - **Define crisp color zones:** Separate contrasting matrix fields, frame perimeter borders, and outline crisp geometric or freeform curves.
 - **Choose strips that complement the palette:** Available in metals such as zinc and brass as well as colored plastic, the strip material itself becomes an integral visual accent. Thoughtful divider-strip geometry often elevates a simple floor into a signature space.
 
-![Sweeping curved terrazzo design patterns inlaid across a large public terminal floor](https://davidallen.com/wp-content/uploads/2025/02/jax-web-6.jpg)
+![Close view of blue terrazzo with shell-like, black and tan chips](https://davidallen.com/wp-content/uploads/2025/02/jax-web-6.jpg)
 
 ## Custom Logos, Medallions, and Integrated Wayfinding
 
@@ -136,4 +136,4 @@ No. Matrix colors, aggregate selections, and custom patterns change visual appea
 
 ## Collaborate on Your Commercial Terrazzo Design
 
-Developing a color palette, aggregate sample, or custom floor pattern for an upcoming commercial project? Connect with David Allen Company's terrazzo specialists for technical input, sample support, and project pricing. [Request an estimate](/estimates-bidding/), [contact our team](/contact-us/), or call **(919) 821-7100**.
+Developing a color palette, aggregate sample, or custom floor pattern for an upcoming commercial project? Connect with David Allen Company's [terrazzo specialists](/terrazzo/) for technical input, sample support, and project pricing. [Request an estimate](/estimates-bidding/), [contact our team](/contact-us/), or call [**(919) 821-7100**](tel:9198217100).

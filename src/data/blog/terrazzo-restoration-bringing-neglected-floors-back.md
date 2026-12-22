@@ -56,7 +56,7 @@ Terrazzo restoration repairs and refinishes floors that have been neglected, cra
 
 Terrazzo wears down slowly and recovers remarkably well—a trait that surprises building owners in both directions. A floor neglected for twenty years can appear completely ruined, yet come back nearly untouched once heavy buildup is stripped and a thin top layer is ground away. Before budgeting to demolish an existing terrazzo floor, evaluate what restoration can recover, because full replacement is rarely the right financial or architectural answer.
 
-![Restored commercial terrazzo flooring with bright sheen and crisp architectural detail](https://davidallen.com/wp-content/uploads/2025/08/imgi_2_panthercreek-web-1.jpg)
+![Cream and green terrazzo commons beside a painted panther mural](https://davidallen.com/wp-content/uploads/2025/08/imgi_2_panthercreek-web-1.jpg)
 
 ## What Commercial Terrazzo Restoration Can Address
 
@@ -88,7 +88,7 @@ Every restoration project follows a disciplined sequence tailored to the conditi
 | **5. Grouting** | Fill microscopic pinholes exposed during grinding with matching grout | Restores a dense, non-porous, continuous architectural surface |
 | **6. Polishing & Sealing** | Polish to specified sheen and seal per NTMA [maintenance and sealer guidance](https://ntma.com/tech-specs/maintenance/) | Protects the freshly exposed floor and sets up low-cost daily maintenance |
 
-![Large-scale commercial terrazzo floor restored to a clean, continuous architectural finish](https://davidallen.com/wp-content/uploads/2025/09/imgi_5_ports-web-8.jpg)
+![Crossing black terrazzo bands on cream terrazzo outside the juvenile court](https://davidallen.com/wp-content/uploads/2025/09/imgi_5_ports-web-8.jpg)
 
 ## Restoring Historic Terrazzo
 
@@ -130,4 +130,4 @@ Matching existing terrazzo requires identifying the original marble or stone agg
 
 ## Schedule a Terrazzo Restoration Assessment
 
-Evaluating an aging, damaged, or covered terrazzo floor in a commercial, institutional, or historic building? Founded in 1920 and recognized with more NTMA Honor Awards than all other terrazzo contractors in the Southeast combined, David Allen Company brings unmatched restoration craft to every project. [Request an estimate](/estimates-bidding/), [contact our team](/contact-us/), or call **(919) 821-7100** to schedule an assessment.
+Evaluating an aging, damaged, or covered [terrazzo floor](/terrazzo/) in a commercial, institutional, or historic building? Founded in 1920 and recognized with more NTMA Honor Awards than all other terrazzo contractors in the Southeast combined, David Allen Company brings unmatched restoration craft to every project. [Request an estimate](/estimates-bidding/), [contact our team](/contact-us/), or call [**(919) 821-7100**](tel:9198217100) to schedule an assessment.

@@ -138,4 +138,4 @@ Terrazzo, tile, and natural stone remain the preferred choices for signature lob
 
 ## Next Steps for Your Commercial Project
 
-Evaluating whether your slab is a strong candidate for polished concrete—or coordinating polished concrete alongside terrazzo, tile, or stone? [Request an estimate](/estimates-bidding/), [explore our project portfolio](/projects/), or [contact our team](/contact-us/) directly at **(919) 821-7100** to review slab conditions and specifications before construction begins.
+Evaluating whether your slab is a strong candidate for polished concrete—or coordinating polished concrete alongside terrazzo, tile, or stone? [Request an estimate](/estimates-bidding/), [explore our project portfolio](/projects/), or [contact our team](/contact-us/) directly at [**(919) 821-7100**](tel:9198217100) to review slab conditions and specifications before construction begins.
