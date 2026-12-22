@@ -1,0 +1,844 @@
+{
+  "offices": [
+    {
+      "id": "raleigh",
+      "label": "Corporate",
+      "name": "David Allen Company, Raleigh",
+      "phone": "(919) 821-7100",
+      "street": "150 Rush St.",
+      "city": "Raleigh",
+      "region": "NC",
+      "zip": "27603",
+      "verified": true,
+      "profile": "https://www.google.com/maps?cid=8835735539216157803",
+      "states": [
+        "north-carolina"
+      ],
+      "cities": [
+        "raleigh-nc",
+        "durham-chapel-hill-nc"
+      ]
+    },
+    {
+      "id": "washington-dc",
+      "label": "Washington, DC",
+      "name": "David Allen Company, Washington, DC",
+      "phone": "(703) 690-4422",
+      "street": "6775 Kennedy Rd #18",
+      "city": "Warrenton",
+      "region": "VA",
+      "zip": "20187",
+      "verified": true,
+      "profile": "https://www.google.com/maps?cid=1269536382413992893",
+      "states": [
+        "dc",
+        "virginia",
+        "maryland"
+      ],
+      "cities": [
+        "washington-dc-northern-virginia"
+      ]
+    },
+    {
+      "id": "charlotte",
+      "label": "Charlotte, NC",
+      "name": "David Allen Company, Charlotte",
+      "phone": "(980) 259-1306",
+      "verified": false,
+      "states": [
+        "north-carolina"
+      ],
+      "cities": [
+        "charlotte-nc"
+      ]
+    },
+    {
+      "id": "south-florida",
+      "label": "South Florida",
+      "name": "David Allen Company, South Florida",
+      "phone": "(954) 315-1749",
+      "street": "2881 E Oakland Park Blvd",
+      "city": "Fort Lauderdale",
+      "region": "FL",
+      "zip": "33306",
+      "verified": true,
+      "states": [
+        "florida"
+      ],
+      "cities": [
+        "south-florida"
+      ]
+    },
+    {
+      "id": "columbia",
+      "label": "Columbia, SC",
+      "name": "David Allen Company, Columbia",
+      "phone": "(803) 926-1040",
+      "street": "108 White Oak Ln",
+      "city": "Lexington",
+      "region": "SC",
+      "zip": "29073",
+      "verified": false,
+      "states": [
+        "south-carolina"
+      ],
+      "cities": [
+        "columbia-sc"
+      ]
+    }
+  ],
+  "states": {
+    "north-carolina": {
+      "offices": [
+        "raleigh",
+        "charlotte"
+      ],
+      "awards": [
+        "2021-ntca-five-star-project-of-the-year-the-grand-bohemian-hotel",
+        "1st-place-eagle-award-rex-heart-and-vascular-hospital",
+        "national-terrazzo-and-mosaic-association-ntma-honor-award-high-point-university",
+        "national-terrazzo-and-mosaic-association-ntma-honor-award-citrix-raleigh-headquarters",
+        "wake-county-justice-center",
+        "special-art-award-corporate-office",
+        "national-terrazzo-and-mosaic-association-ntma-honor-award-raleigh-durham-international-airport"
+      ],
+      "sections": [
+        {
+          "heading": "Our Work in North Carolina",
+          "paragraphs": [
+            "David Allen Company was founded in Raleigh in 1920, and North Carolina is where the largest share of our project gallery sits: 35 projects, from Kure Beach on the coast to Charlotte. <a href=\"/project/david-allen-company-corporate-headquarters/\">Our headquarters</a> at 150 Rush Street is one of them, finished in our own stone, terrazzo and tile.",
+            "Terrazzo and tile lead the list. We installed terrazzo and tile at <a href=\"/project/raleigh-durham-international-airport/\">Raleigh-Durham International Airport</a>, terrazzo at <a href=\"/project/spectrum-center/\">Spectrum Center</a> in Charlotte and the <a href=\"/project/wilmington-convention-center/\">Wilmington Convention Center</a>, and tile for <a href=\"/project/300-south-tryon/\">300 South Tryon</a> and <a href=\"/project/red-hat-inc/\">Red Hat</a>. <a href=\"/project/the-umstead-hotel-and-spa/\">The Umstead Hotel and Spa</a> in Cary is a natural stone project."
+          ]
+        },
+        {
+          "heading": "Schools, Colleges and Labs",
+          "paragraphs": [
+            "Colleges and schools make up a large part of the work: four Duke University projects, <a href=\"/project/unc-carmichael-auditorium/\">UNC’s Carmichael Auditorium</a>, <a href=\"/project/uncc-epic/\">EPIC at UNC Charlotte</a>, and public schools in Cary and Angier. At <a href=\"/project/montgomery-high-school/\">Montgomery High School</a> in Troy, our crew cut nearly an eighth of an inch off the lobby slab to expose the aggregate, dyed it in a two-color checkerboard and polished it to a high shine, giving a concrete floor a finish close to epoxy terrazzo.",
+            "We also work in labs and plants. <a href=\"/project/syngenta-rtp/\">Syngenta’s Advanced Crop Lab</a> has polished concrete floors that earned an NTMA Honor Award, <a href=\"/project/toyota-battery-manufacturing/\">Toyota Battery Manufacturing</a> in Liberty has resinous flooring, and <a href=\"/project/alexandria-equities/\">Alexandria Equities</a> in Durham pairs a decorative polished concrete topping with more than 10,000 square feet of epoxy."
+          ]
+        }
+      ]
+    },
+    "florida": {
+      "offices": [
+        "south-florida"
+      ],
+      "awards": [
+        "associated-builders-and-contractors-carolinas-eic-awards-fis-global-hq",
+        "abc-eic-merit-award-winter-park-library",
+        "2017-abc-of-the-carolinas-excellence-in-construction-award-lake-nona-central-usta-tennis-center",
+        "national-terrazzo-and-mosaic-association-ntma-honor-award-highwoods-properties-landmark-center-two",
+        "gateway-of-the-world-miami-international-airport",
+        "jacksonville-international-airport-terminal-expansion",
+        "national-terrazzo-and-mosaic-association-ntma-honor-award-florida-first-district-court-of-appeal"
+      ],
+      "sections": [
+        {
+          "heading": "Our Work in Florida",
+          "paragraphs": [
+            "Florida is our second-largest state, with 25 projects in the gallery running from Seaside in the Panhandle to Miami. They include airports, hotels, theme parks and convention centers, and 11 of the 25 combine more than one trade.",
+            "Our most recognized Florida floor is at Orlando International Airport Terminal C: 650,000 square feet of epoxy terrazzo in eleven colors, installed across three levels over two years. It was named the 2025 NTMA Job of the Year. <a href=\"/project-spotlight-orlando-international-airport-terminal-c/\">Read the Terminal C project spotlight</a>. We have also installed terrazzo at <a href=\"/project/tampa-international-airport/\">Tampa</a> and <a href=\"/project/jacksonville-international-airport/\">Jacksonville</a> international airports, and polished concrete at <a href=\"/project/cecil-airport/\">Cecil Airport</a>."
+          ]
+        },
+        {
+          "heading": "From Daytona Beach to the Gulf Coast",
+          "paragraphs": [
+            "Outside the big metro areas, we installed terrazzo at the <a href=\"/project/ocean-center-daytona-beach/\">Ocean Center</a> and <a href=\"/project/halifax-health-medical-center/\">Halifax Health Medical Center</a> in Daytona Beach and at the <a href=\"/project/charlotte-harbor-event-and-conference-center/\">Charlotte Harbor Event and Conference Center</a> in Punta Gorda. <a href=\"/project/seaside-lyceum-gateway/\">Seaside Lyceum Gateway</a> is a tile project.",
+            "<a href=\"/project/genesis-health-club/\">Genesis Health Club</a> in Lady Lake was a 32,000 square foot build-out of an existing building. We set more than 10,000 square feet of material there, including large format porcelain, porcelain, metal and glass mosaics, and granite, in the lobby, locker rooms and restrooms."
+          ]
+        }
+      ]
+    },
+    "south-carolina": {
+      "offices": [
+        "columbia"
+      ],
+      "awards": [
+        "2021-nmta-honor-award-winner-boiling-springs-high-school",
+        "national-terrazzo-and-mosaic-association-ntma-honor-award-clover-middle-school",
+        "national-terrazzo-and-mosaic-association-ntma-honor-award",
+        "national-terrazzo-and-mosaic-association-ntma-honor-award-dorman-high-school",
+        "national-terrazzo-and-mosaic-association-ntma-honor-awards-rocky-creek-elementary"
+      ],
+      "sections": [
+        {
+          "heading": "Our Work in South Carolina",
+          "paragraphs": [
+            "Terrazzo for public buildings defines our work in South Carolina. Ten of the 12 projects in our gallery include terrazzo, and most of those are schools, colleges, a hospital, a courthouse and a performing arts center.",
+            "<a href=\"/project/boiling-springs-high-school/\">Boiling Springs High School</a> is the largest school floor of the group: 63,000 square feet in five contrasting colors, with five flights of stairs, poured-in-place landings and school medallions set in the terrazzo. It won a 2021 NTMA Honor Award. Other school and college projects include <a href=\"/project/st-james-high-school/\">St. James High School</a> in Murrells Inlet, <a href=\"/project/doorman-early-college/\">Dorman Early College</a> and <a href=\"/project/university-of-south-carolina-upstate/\">USC Upstate</a> in Spartanburg, and <a href=\"/project/rocky-creek-elementary-school/\">Rocky Creek Elementary</a> in Lexington."
+          ]
+        },
+        {
+          "heading": "Offices, Health Care and Civic Buildings",
+          "paragraphs": [
+            "In Greenville, <a href=\"/project/rewa/\">Renewable Water Resources</a> replaced its old building with a new two-story, 27,700 square foot office on a riverside site, where we installed polished concrete and terrazzo. The first floor opens through a two-story glass atrium toward the Reedy River.",
+            "We also installed terrazzo at <a href=\"/project/mcleod-regional-medical-center/\">McLeod Regional Medical Center</a> in Florence and at the <a href=\"/project/municipal-court/\">Municipal Court</a> in North Myrtle Beach. Along the coast, our Charleston work covers tile, terrazzo and polished concrete."
+          ]
+        }
+      ]
+    },
+    "virginia": {
+      "offices": [
+        "washington-dc"
+      ],
+      "awards": [
+        "national-terrazzo-and-mosaic-association-ntma-honor-award-inova-fairfax-womens-hospital",
+        "national-terrazzo-and-mosaic-association-ntma-honor-award-norfolk-international-airport",
+        "national-terrazzo-and-mosaic-association-ntma-honor-award-bow-creek-recreation-center",
+        "national-terrazzo-and-mosaic-association-ntma-honor-award-virginia-tech-signature-engineering-building",
+        "center-in-the-square"
+      ],
+      "sections": [
+        {
+          "heading": "Our Work in Virginia",
+          "paragraphs": [
+            "Our Virginia projects range from casino resorts on the southern border to schools in the Shenandoah Valley and an airport on the coast. Ten of the 12 include terrazzo.",
+            "The two casino resorts are the largest. At <a href=\"/project/hard-rock-casino/\">Hard Rock Casino</a> in Bristol we installed more than 133,000 square feet of stone, tile and thin brick, 35,000 square feet of quarry tile set with industrial epoxy, and 13,500 square feet of terrazzo with a waterjet-cut wave pattern, all between April and November 2024. <a href=\"/project/caesars-virginia/\">Caesars Virginia</a> in Danville took over 100,000 square feet of tile, stone and brick in a design with no right angles, only curves and radii. The hand-selected Calacatta Gold marble came from Italy and was matched in-house for its veining."
+          ]
+        },
+        {
+          "heading": "Schools, Hospitals and Offices",
+          "paragraphs": [
+            "Terrazzo is the common thread on Virginia’s college and school projects, including <a href=\"/project/the-virginia-tech-college-of-engineering/\">Virginia Tech’s College of Engineering</a> in Blacksburg and <a href=\"/project/clarke-county-high-school/\">Clarke County High School</a> in Berryville. The <a href=\"/project/jmu-college-of-business/\">JMU College of Business</a> in Harrisonburg is a tile project.",
+            "We also installed terrazzo at <a href=\"/project/sentara-rmh-medical-center/\">Sentara RMH Medical Center</a> in Rockingham County and at the <a href=\"/project/geico-insurance-headquarters/\">GEICO Insurance Headquarters</a> in Fredericksburg."
+          ]
+        }
+      ]
+    },
+    "georgia": {
+      "offices": [
+        "raleigh"
+      ],
+      "awards": [
+        "2017-abc-alabama-excellence-in-construction-award-atlanta-braves-stadium",
+        "national-terrazzo-and-mosaic-association-ntma-honor-award-tubman-museum",
+        "national-terrazzo-and-mosaic-association-ntma-honor-award-emmanuel-university"
+      ],
+      "sections": [
+        {
+          "heading": "Our Work in Georgia",
+          "paragraphs": [
+            "Our Georgia projects fall into two groups: large tile and stone jobs in Atlanta, and terrazzo floors for a museum, a university and a restaurant.",
+            "The two largest are both in Atlanta. <a href=\"/project/signia-hotel-georgia-world-congress-center/\">The Signia Hotel at the Georgia World Congress Center</a> used more than 300,000 square feet of about 40 tile materials, and the <a href=\"/project/suntrust-park-atlanta-braves-stadium/\">Atlanta Braves stadium</a> used more than 150,000 square feet in 60 types and sizes."
+          ]
+        },
+        {
+          "heading": "Terrazzo Across the State",
+          "paragraphs": [
+            "In Macon, the <a href=\"/project/tubman-museum/\">Tubman Museum</a> terrazzo won a 2017 NTMA Honor Award. The general contractor was Piedmont Construction Group.",
+            "In Franklin Springs, <a href=\"/project/emmanuel-university-roberson-hall/\">Roberson Hall at Emmanuel University</a> won the same honor in 2012. In Hapeville, the rebuilt <a href=\"/project/chic-fil-a-dwarf-house-hapeville-ga/\">Chick-fil-A Dwarf House</a> has a terrazzo floor of about 5,500 square feet with detailed inlays, precast pieces and custom terrazzo vanities."
+          ]
+        }
+      ]
+    },
+    "dc": {
+      "offices": [
+        "washington-dc"
+      ],
+      "awards": [],
+      "sections": [
+        {
+          "heading": "Our Work in the District of Columbia",
+          "paragraphs": [
+            "Our District of Columbia projects cover an airport, a museum, a hotel and an observation deck, and between them use three of our trades: terrazzo, tile and polished concrete.",
+            "At <a href=\"/project/museum-of-the-bible/\">Museum of the Bible</a> we installed over 37,000 square feet of tile. The project kept the historic 1922 façade and lobby and joined the existing seven-story structure to new construction with a two-story garden, public spaces, a performance hall, a ballroom and a restaurant.",
+            "<a href=\"/project/arlo-dc/\">Arlo DC</a> has 465 all-tile guest rooms, with tile, stone, thin brick and terrazzo tile in custom-cut patterns and barrel ceilings faced in thin brick. Our crews worked there seven days a week from February to November 2024, a total of 284 days on site."
+          ]
+        },
+        {
+          "heading": "Terrazzo and Polished Concrete",
+          "paragraphs": [
+            "We poured the terrazzo at <a href=\"/project/ronald-reagan-national-airport/\">Ronald Reagan National Airport</a>. Mark Shoemaker of Pelli Clarke Pelli Architects wrote that the firm was “very pleased with the overall craftsmanship and quality of the poured terrazzo floors.” <a href=\"/testimonial/mark-shoemaker/\">Read the full testimonial</a>.",
+            "<a href=\"/project/rosslyn-observatory/\">Rosslyn Observatory</a> is a polished concrete project."
+          ]
+        }
+      ]
+    },
+    "maryland": {
+      "offices": [
+        "washington-dc"
+      ],
+      "awards": [],
+      "sections": [
+        {
+          "heading": "Our Work in Maryland",
+          "paragraphs": [
+            "Both Maryland projects in our gallery are in Montgomery County, close to Washington, DC.",
+            "<a href=\"/project/7900-wisconsin/\">7900 Wisconsin</a> is a 420,000 square foot mixed-use building in the heart of Bethesda. We installed the stone and tile, including an uninterrupted herringbone tile pattern in its 564 apartments.",
+            "<a href=\"/project/paint-branch-high-school/\">Paint Branch High School</a> in Burtonsville is a terrazzo project. Our <a href=\"/school-flooring-choosing-for-decades-not-years/\">guide to school flooring</a> compares terrazzo with other floors for schools."
+          ]
+        },
+        {
+          "heading": "Nearby Projects",
+          "paragraphs": [
+            "Across the line in Washington, DC and Northern Virginia, our work includes <a href=\"/project/museum-of-the-bible/\">Museum of the Bible</a>, <a href=\"/project/arlo-dc/\">Arlo DC</a> and <a href=\"/project/reston-station/\">Reston Station</a>."
+          ]
+        }
+      ]
+    },
+    "alabama": {
+      "offices": [
+        "raleigh"
+      ],
+      "awards": [
+        "2017-abc-alabama-excellence-in-construction-award-atlanta-braves-stadium"
+      ],
+      "sections": [
+        {
+          "heading": "Our Work in Alabama",
+          "paragraphs": [
+            "<a href=\"/project/red-mountain-theatre/\">Red Mountain Theatre</a> in Birmingham has 25,000 square feet of our polished concrete, finished in a multi-color dye pattern. The general contractor won the 2021 ABC Alabama Excellence in Construction award for the project in the Historical Restoration category.",
+            "Our <a href=\"/polished-concrete-finish-levels-aggregate-exposure-and-gloss-explained/\">guide to polished concrete finishes</a> explains the choices of aggregate exposure and gloss for a floor like this one."
+          ]
+        },
+        {
+          "heading": "Other Alabama Connections",
+          "paragraphs": [
+            "ABC Alabama also recognized our tile work at the <a href=\"/project/suntrust-park-atlanta-braves-stadium/\">Atlanta Braves stadium</a>, with first place in 2017 for interiors over $2 million. And when supply problems held up the original stone for the <a href=\"/project/fis-global-hq/\">FIS Global headquarters</a> in Jacksonville, Florida, our team replaced it with marble from Alabama."
+          ]
+        }
+      ]
+    },
+    "kentucky": {
+      "offices": [
+        "raleigh"
+      ],
+      "awards": [],
+      "sections": [
+        {
+          "heading": "Our Work in Kentucky",
+          "paragraphs": [
+            "Our Kentucky project is the <a href=\"/project/kentucky-exposition-center/\">Kentucky Exposition Center</a> in Louisville, where we installed terrazzo.",
+            "It is one of several convention and event centers where we have installed terrazzo. Others include the <a href=\"/project/wilmington-convention-center/\">Wilmington Convention Center</a> in North Carolina and the <a href=\"/project/ocean-center-daytona-beach/\">Ocean Center</a> in Daytona Beach, Florida. See more <a href=\"/industry/convention-center/\">convention center projects</a>, or read our <a href=\"/terrazzo-maintenance-a-facility-managers-guide/\">terrazzo maintenance guide for facility managers</a>."
+          ]
+        }
+      ]
+    },
+    "oklahoma": {
+      "offices": [
+        "raleigh"
+      ],
+      "awards": [
+        "national-terrazzo-and-mosaic-association-ntma-honor-award-will-rogers-airpor"
+      ],
+      "sections": [
+        {
+          "heading": "Our Work in Oklahoma",
+          "paragraphs": [
+            "At <a href=\"/project/will-rogers-airport/\">Will Rogers International Airport</a> in Oklahoma City we installed more than 45,000 square feet of terrazzo on two levels of the terminal. Nearly 12,000 square feet of it is artwork: eight large medallions called “OKConnected,” designed by Oklahoma artist Matt Goad to represent the state’s history, people and industries.",
+            "The floor uses 32 custom colors and 22 aggregates, including marble, glass, porcelain, mirror chips and mother of pearl. Some medallions hold as many as 11 colors. The hand-bent and waterjet-cut metal strips that separate them were made in our own metal shop."
+          ]
+        },
+        {
+          "heading": "Working Inside an Active Airport",
+          "paragraphs": [
+            "Installation took five months while the airport stayed open, with many night and weekend shifts. We also built poured-in-place benches, curbs and caps, nearly 800 linear feet of cove base, and two terrazzo countertops. The benches were first specified as precast. Pouring them in place simplified the installation.",
+            "The project was completed for the Oklahoma City Airport Trust with FSB Architects and Timberlake Construction, and it won a 2023 NTMA Honor Award. <a href=\"/project-spotlight-will-rogers-international-airport-okc/\">Read the project spotlight</a>."
+          ]
+        }
+      ]
+    }
+  },
+  "cities": [
+    {
+      "slug": "raleigh-nc",
+      "name": "Raleigh",
+      "state": "north-carolina",
+      "offices": [
+        "raleigh"
+      ],
+      "seoTitle": "Raleigh Terrazzo, Tile & Stone Contractor | David Allen",
+      "metaDescription": "David Allen Company is headquartered at 150 Rush Street in Raleigh. See our terrazzo, tile, stone and polished concrete work in and around the city.",
+      "h1": "Commercial Flooring in Raleigh, NC",
+      "heroProject": "raleigh-union-station",
+      "projects": [
+        "raleigh-union-station",
+        "rex-heart-vascular-hospital",
+        "raleigh-durham-international-airport",
+        "david-allen-company-corporate-headquarters",
+        "core-laboratories",
+        "state-crime-lab-ncdoj",
+        "red-hat-inc",
+        "charter-square",
+        "glenworth-financial",
+        "north-carolina-state-university-alumni-center",
+        "holy-name-of-jesus-cathedral",
+        "st-luke-the-evangelist-catholic-church",
+        "st-timothys-school",
+        "panther-creek-high-school",
+        "mcgees-crossroads-elementary-school",
+        "the-umstead-hotel-and-spa",
+        "johnson-lexus-raleigh"
+      ],
+      "awards": [
+        "1st-place-eagle-award-rex-heart-and-vascular-hospital",
+        "national-terrazzo-and-mosaic-association-ntma-honor-award-citrix-raleigh-headquarters",
+        "wake-county-justice-center",
+        "special-art-award-corporate-office",
+        "national-terrazzo-and-mosaic-association-ntma-honor-award-raleigh-durham-international-airport"
+      ],
+      "sections": [
+        {
+          "heading": "Our Home City",
+          "paragraphs": [
+            "David Allen Company has been based in Raleigh since 1920. <a href=\"/project/david-allen-company-corporate-headquarters/\">Our headquarters</a> at 150 Rush Street doubles as a showroom: the entry rotunda has a Venetian-pattern medallion cut from Spanish stone, and marble baseboards run through the building. Architects, contractors and owners are welcome to visit. <a href=\"/inside-dac-hq-crafting-a-legacy-in-stone/\">Take a look inside</a>."
+          ]
+        },
+        {
+          "heading": "Downtown Landmarks and Public Buildings",
+          "paragraphs": [
+            "<a href=\"/project/raleigh-union-station/\">Raleigh Union Station</a> has our polished concrete floors. <a href=\"/project/holy-name-of-jesus-cathedral/\">Holy Name of Jesus Cathedral</a> is a tile project, and the <a href=\"/project/state-crime-lab-ncdoj/\">State Crime Lab</a> is stone and underlayment. Our work at the Wake County Justice Center was recognized in 2014.",
+            "At <a href=\"/project/raleigh-durham-international-airport/\">Raleigh-Durham International Airport</a> we installed terrazzo and tile. The renovation and expansion won a 2012 NTMA Honor Award."
+          ]
+        },
+        {
+          "heading": "Health Care, Offices and Schools",
+          "paragraphs": [
+            "<a href=\"/project/rex-heart-vascular-hospital/\">REX Heart & Vascular Hospital</a> brought together stone, tile and underlayment, and took a first place Eagle Award from ABC of the Carolinas in 2018. Office work includes tile for <a href=\"/project/red-hat-inc/\">Red Hat</a>, stone for <a href=\"/project/glenworth-financial/\">Glenworth Financial</a>, and terrazzo for <a href=\"/project/charter-square/\">Charter Square</a> and <a href=\"/project/core-laboratories/\">Core Laboratories</a>, an NTMA Honor Award winner.",
+            "School terrazzo includes <a href=\"/project/st-timothys-school/\">St. Timothy’s School</a> in Raleigh, <a href=\"/project/panther-creek-high-school/\">Panther Creek High School</a> in Cary and <a href=\"/project/mcgees-crossroads-elementary-school/\">McGee’s Crossroads Elementary</a> in Angier."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "durham-chapel-hill-nc",
+      "name": "Durham and Chapel Hill",
+      "state": "north-carolina",
+      "offices": [
+        "raleigh"
+      ],
+      "seoTitle": "Durham & Chapel Hill Flooring Projects | David Allen",
+      "metaDescription": "Terrazzo, tile, stone and polished concrete by David Allen Company in Durham and Chapel Hill, including four Duke University projects and two labs.",
+      "h1": "Commercial Flooring in Durham and Chapel Hill, NC",
+      "heroProject": "duke-university-pratt-school-of-engineering",
+      "projects": [
+        "duke-university-pratt-school-of-engineering",
+        "cameron-stadium-duke-university",
+        "perkins-library-duke-university",
+        "r-david-thomas-executive-conference-center",
+        "the-forest-at-duke",
+        "syngenta-rtp",
+        "alexandria-equities",
+        "johnson-lexus-durham",
+        "unc-carmichael-auditorium",
+        "homestead-aquatic-center"
+      ],
+      "awards": [],
+      "sections": [
+        {
+          "heading": "Campus Work at Duke and UNC",
+          "paragraphs": [
+            "University buildings are the core of our Durham and Chapel Hill work. At Duke we have installed stone and underlayment at the <a href=\"/project/duke-university-pratt-school-of-engineering/\">Pratt School of Engineering</a>, terrazzo at <a href=\"/project/cameron-stadium-duke-university/\">Cameron Stadium</a>, and tile at <a href=\"/project/perkins-library-duke-university/\">Perkins Library</a> and the <a href=\"/project/r-david-thomas-executive-conference-center/\">R. David Thomas Executive Conference Center</a>. In Chapel Hill we installed terrazzo at <a href=\"/project/unc-carmichael-auditorium/\">Carmichael Auditorium</a> and the <a href=\"/project/homestead-aquatic-center/\">Homestead Aquatic Center</a>.",
+            "After the West Campus Union renovation, Duke wrote that our crews “demonstrated understanding of the many unique rules, regulations, and procedures” of working on its campus. <a href=\"/testimonial/duke-university/\">Read Duke’s letter</a>."
+          ]
+        },
+        {
+          "heading": "Labs in Durham and Research Triangle Park",
+          "paragraphs": [
+            "<a href=\"/project/syngenta-rtp/\">Syngenta’s Advanced Crop Lab</a> earned an NTMA Honor Award for its polished concrete floors. For <a href=\"/project/alexandria-equities/\">Alexandria Equities</a>, a pharmaceutical company’s regional office, we placed a decorative polished concrete topping with triangle shapes, two colors and seeded aggregate in the lobby and cafeteria, then installed over 10,000 square feet of epoxy flooring for the basement labs."
+          ]
+        },
+        {
+          "heading": "Senior Living at The Forest at Duke",
+          "paragraphs": [
+            "<a href=\"/project/the-forest-at-duke/\">The Forest at Duke</a> added 72 senior living units with around 40,000 square feet of tile in bathrooms, kitchenettes, laundry rooms and balconies. Residents chose from three finish schemes plus upgrades, so our warehouse sorted and labeled every pallet by unit. The contract called for 10 finished units a week, and 30 to 40 installers kept that pace."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "charlotte-nc",
+      "name": "Charlotte",
+      "state": "north-carolina",
+      "offices": [
+        "charlotte"
+      ],
+      "seoTitle": "Charlotte Tile, Stone & Terrazzo Projects | David Allen",
+      "metaDescription": "See David Allen Company tile, stone and terrazzo in Charlotte: Spectrum Center, 300 South Tryon, UNC Charlotte and the award-winning Grand Bohemian Hotel.",
+      "h1": "Commercial Flooring in Charlotte, NC",
+      "heroProject": "kimpton-tyron-park-hotel",
+      "projects": [
+        "kimpton-tyron-park-hotel",
+        "spectrum-center",
+        "300-south-tryon",
+        "uncc-epic"
+      ],
+      "awards": [
+        "2021-ntca-five-star-project-of-the-year-the-grand-bohemian-hotel"
+      ],
+      "sections": [
+        {
+          "heading": "Uptown Hotels",
+          "paragraphs": [
+            "Hotels stand out in our Charlotte work. The Grand Bohemian Hotel was the 2021 NTCA Five-Star Project of the Year, taking first place as the Commercial Elite grand prize winner. <a href=\"/award/2021-ntca-five-star-project-of-the-year-the-grand-bohemian-hotel/\">See the award</a>.",
+            "We also installed the stone and tile at the <a href=\"/project/kimpton-tyron-park-hotel/\">Kimpton Tryon Park Hotel</a> in Uptown. It has 217 rooms, from 350 square feet up to a presidential suite of nearly 1,300 square feet."
+          ]
+        },
+        {
+          "heading": "Arena, Office and Campus Projects",
+          "paragraphs": [
+            "<a href=\"/project/spectrum-center/\">Spectrum Center</a> is a terrazzo project. <a href=\"/project/300-south-tryon/\">300 South Tryon</a>, an office building, and <a href=\"/project/uncc-epic/\">EPIC at UNC Charlotte</a> are both tile."
+          ]
+        },
+        {
+          "heading": "Working with Charlotte Architects",
+          "paragraphs": [
+            "Tim Brixey of Little &amp; Associates in Charlotte says our team has “the technical knowledge and skill to do the difficult jobs.” <a href=\"/testimonial/tim-brixey/\">Read the testimonial</a>."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "washington-dc-northern-virginia",
+      "name": "Washington, DC and Northern Virginia",
+      "state": "dc",
+      "offices": [
+        "washington-dc"
+      ],
+      "seoTitle": "Washington, DC & Northern Virginia Flooring | David Allen",
+      "metaDescription": "Terrazzo, tile, stone and polished concrete across metro Washington, from Reagan National Airport to Bethesda and Reston. Office in Warrenton, VA.",
+      "h1": "Commercial Flooring in Washington, DC and Northern Virginia",
+      "heroProject": "arlo-dc",
+      "projects": [
+        "ronald-reagan-national-airport",
+        "museum-of-the-bible",
+        "arlo-dc",
+        "rosslyn-observatory",
+        "reston-station",
+        "7900-wisconsin",
+        "paint-branch-high-school"
+      ],
+      "awards": [
+        "national-terrazzo-and-mosaic-association-ntma-honor-award-inova-fairfax-womens-hospital"
+      ],
+      "sections": [
+        {
+          "heading": "One Metro Area, Three Jurisdictions",
+          "paragraphs": [
+            "Our Washington work crosses the District, Virginia and Maryland, and our Washington, DC office is in Warrenton, Virginia. The seven projects below include an airport, a museum, a hotel, an observatory, a transit-area development, a mixed-use apartment building and a high school."
+          ]
+        },
+        {
+          "heading": "Hotels, Apartments and Mixed Use",
+          "paragraphs": [
+            "Three of these are large tile jobs with very different layouts. <a href=\"/project/arlo-dc/\">Arlo DC</a> has 465 all-tile guest rooms, and our crews were on site for 284 days in 2024. <a href=\"/project/7900-wisconsin/\">7900 Wisconsin</a> in Bethesda repeats one herringbone pattern through 564 apartments. At <a href=\"/project/reston-station/\">Reston Station</a> the tile is part of the building’s outside wall: the façade combines curtain wall and metal panels with a Hycomb tile system and tile on a mud lath system."
+          ]
+        },
+        {
+          "heading": "Airport and Hospital Terrazzo",
+          "paragraphs": [
+            "The terrazzo at <a href=\"/project/ronald-reagan-national-airport/\">Ronald Reagan National Airport</a> covers an extensive area in a complex pattern, in the words of its design architect, Pelli Clarke Pelli. In Falls Church, our terrazzo at Inova Fairfax Women’s Hospital won a 2017 NTMA Honor Award. The contractor was Clark Construction Group."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "columbia-sc",
+      "name": "Columbia and Lexington",
+      "state": "south-carolina",
+      "offices": [
+        "columbia"
+      ],
+      "seoTitle": "Columbia & Lexington, SC Terrazzo | David Allen Company",
+      "metaDescription": "David Allen Company terrazzo in the Columbia, SC area: Russell House University Union in Columbia and award-winning Rocky Creek Elementary in Lexington.",
+      "h1": "Commercial Flooring in Columbia and Lexington, SC",
+      "heroProject": "rocky-creek-elementary-school",
+      "projects": [
+        "russell-house-university-union",
+        "rocky-creek-elementary-school"
+      ],
+      "awards": [
+        "national-terrazzo-and-mosaic-association-ntma-honor-awards-rocky-creek-elementary"
+      ],
+      "sections": [
+        {
+          "heading": "Terrazzo for Education",
+          "paragraphs": [
+            "Both of our featured projects in the Columbia area are terrazzo floors for education. <a href=\"/project/russell-house-university-union/\">Russell House University Union</a> is a college project in Columbia. <a href=\"/project/rocky-creek-elementary-school/\">Rocky Creek Elementary School</a> is in Lexington.",
+            "Rocky Creek won a 2012 NTMA Honor Award. The contractor was Contract Construction of Ballentine."
+          ]
+        },
+        {
+          "heading": "More School Terrazzo in South Carolina",
+          "paragraphs": [
+            "For a larger example, see <a href=\"/project/boiling-springs-high-school/\">Boiling Springs High School</a> in the Upstate, designed by Jumper Carter Sease of West Columbia. Its 63,000 square feet of terrazzo use five colors, and three curved cafeteria steps were poured in place and ground by hand. Our <a href=\"/school-flooring-choosing-for-decades-not-years/\">school flooring guide</a> covers how to compare materials for a new building or renovation."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "charleston-sc",
+      "name": "Charleston",
+      "state": "south-carolina",
+      "offices": [
+        "columbia"
+      ],
+      "seoTitle": "Charleston, SC Terrazzo & Tile Projects | David Allen",
+      "metaDescription": "David Allen Company projects in Charleston, SC: award-winning terrazzo at the Gaillard Center, tile at Hotel Bennett and a polished concrete gym floor.",
+      "h1": "Commercial Flooring in Charleston, SC",
+      "heroProject": "hotel-bennett",
+      "projects": [
+        "gaillard-center",
+        "hotel-bennett",
+        "danny-jones-gym"
+      ],
+      "awards": [
+        "national-terrazzo-and-mosaic-association-ntma-honor-award"
+      ],
+      "sections": [
+        {
+          "heading": "The Gaillard Center",
+          "paragraphs": [
+            "The <a href=\"/project/gaillard-center/\">Gaillard Center</a> opened in 1968 as Charleston’s municipal auditorium and exhibition hall. We installed the terrazzo in the renovation that turned it into an 1,800-seat opera house style theater with a 35,000 square foot banquet and conference facility and new city offices. The floor won a 2016 NTMA Honor Award. The contractor was a joint venture of Skanska and Trident."
+          ]
+        },
+        {
+          "heading": "Hospitality and Recreation",
+          "paragraphs": [
+            "At <a href=\"/project/hotel-bennett/\">Hotel Bennett</a> our tile appears throughout the property, with photos of the reception area, dining room, bar, spa and guest bathrooms on the project page. <a href=\"/project/danny-jones-gym/\">Danny Jones Gym</a> in North Charleston is a polished concrete floor, so the three projects here use three different materials."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "south-florida",
+      "name": "South Florida",
+      "state": "florida",
+      "offices": [
+        "south-florida"
+      ],
+      "seoTitle": "South Florida Tile, Stone & Terrazzo | David Allen Company",
+      "metaDescription": "Stone, tile, terrazzo and polished concrete by David Allen Company in Miami, Weston and West Palm Beach. Local office in Fort Lauderdale: (954) 315-1749.",
+      "h1": "Commercial Flooring in South Florida",
+      "heroProject": "hilton-miami",
+      "projects": [
+        "hilton-miami",
+        "carillon-canyon-ranch-wellness-resort",
+        "american-airlines-admirals-club",
+        "miami-performing-arts-center",
+        "jade-beach-condos",
+        "stryker-robotics",
+        "four-points-office"
+      ],
+      "awards": [
+        "gateway-of-the-world-miami-international-airport"
+      ],
+      "sections": [
+        {
+          "heading": "Miami Hotels and Resorts",
+          "paragraphs": [
+            "<a href=\"/project/hilton-miami/\">Hilton Miami Dadeland</a> is an eight-level, 169,000 square foot hotel and conference center on an active medical campus. We installed the stone and tile in its public spaces and 184 guest rooms, working under general contractor Hensel Phelps. The architect, CallisonRTKL, praised the work in <a href=\"/testimonial/hilton-miami-dadeland/\">a letter of recommendation</a>.",
+            "At the <a href=\"/project/carillon-canyon-ranch-wellness-resort/\">Carillon Canyon Ranch Wellness Resort</a> we handled the tile and the underlayment beneath it. <a href=\"/project/jade-beach-condos/\">Jade Beach Condos</a> is a natural stone project."
+          ]
+        },
+        {
+          "heading": "Airport and Performing Arts",
+          "paragraphs": [
+            "Our work at Miami International Airport, “Gateway of the World,” was recognized in 2013. In the same city we installed stone and tile for the <a href=\"/project/american-airlines-admirals-club/\">American Airlines Admirals Club</a> and terrazzo at the <a href=\"/project/miami-performing-arts-center/\">Miami Performing Arts Center</a>."
+          ]
+        },
+        {
+          "heading": "Broward and Palm Beach Counties",
+          "paragraphs": [
+            "<a href=\"/project/stryker-robotics/\">Stryker Robotics</a> in Weston has 23,660 square feet of polished concrete and 8,500 square feet of epoxy flooring. <a href=\"/project/four-points-office/\">Four Points Office</a> in West Palm Beach is a terrazzo project."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "orlando-fl",
+      "name": "Orlando",
+      "state": "florida",
+      "offices": [
+        "south-florida"
+      ],
+      "seoTitle": "Orlando Terrazzo & Tile Projects | David Allen Company",
+      "metaDescription": "David Allen Company in Orlando: 650,000 sq ft of terrazzo at Airport Terminal C, three Universal Studios venues, USTA Lake Nona and Winter Park Library.",
+      "h1": "Commercial Flooring in Orlando, FL",
+      "heroProject": "winter-park-library-events-center",
+      "projects": [
+        "atlantic-restaurant-at-universal-studios",
+        "oak-and-star-tavern-at-universal-studios",
+        "other-worlds-mercantile-at-universal-studios",
+        "lake-nona-central-usta",
+        "the-vue-hotel",
+        "winter-park-library-events-center"
+      ],
+      "awards": [
+        "abc-eic-merit-award-winter-park-library",
+        "2017-abc-of-the-carolinas-excellence-in-construction-award-lake-nona-central-usta-tennis-center",
+        "national-terrazzo-and-mosaic-association-ntma-honor-award-highwoods-properties-landmark-center-two"
+      ],
+      "sections": [
+        {
+          "heading": "Orlando International Airport Terminal C",
+          "paragraphs": [
+            "Terminal C holds 650,000 square feet of our epoxy terrazzo on three levels, installed over two years, and was the 2025 NTMA Job of the Year. In international arrivals, Vickie Wilson’s “The Springs” measures 84 by 48 feet, with more than 600 marble fish cut by waterjet. <a href=\"/project-spotlight-orlando-international-airport-terminal-c/\">Read the project spotlight</a>."
+          ]
+        },
+        {
+          "heading": "Universal Studios",
+          "paragraphs": [
+            "We have completed three themed spaces at Universal Studios: terrazzo and tile in the <a href=\"/project/atlantic-restaurant-at-universal-studios/\">Atlantic</a> restaurant and the <a href=\"/project/oak-and-star-tavern-at-universal-studios/\">Oak and Star Tavern</a>, and stone and terrazzo in <a href=\"/project/other-worlds-mercantile-at-universal-studios/\">Other Worlds Mercantile</a>."
+          ]
+        },
+        {
+          "heading": "Lake Nona and Winter Park",
+          "paragraphs": [
+            "At the 63-acre <a href=\"/project/lake-nona-central-usta/\">USTA campus in Lake Nona</a> we set about 6,245 square feet of floor tile and 4,991 square feet of wall tile, plus gauged porcelain panels, each 5 by 10 feet, reaching up to 36 feet high. The project won a first place Eagle Award from ABC of the Carolinas in 2017.",
+            "The <a href=\"/project/winter-park-library-events-center/\">Winter Park Library & Events Center</a> makes concrete the main material inside and out. We polished the floors, and the benches, plinths and stairs are polished concrete too. It earned an ABC Excellence in Construction merit award."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tampa-fl",
+      "name": "Tampa",
+      "state": "florida",
+      "offices": [
+        "south-florida"
+      ],
+      "seoTitle": "Tampa Terrazzo & Polished Concrete | David Allen Company",
+      "metaDescription": "David Allen Company in Tampa: terrazzo at Tampa International Airport, lobby terrazzo at Midtown Tampa and a patterned concrete floor for NY Life.",
+      "h1": "Commercial Flooring in Tampa, FL",
+      "heroProject": "midtown-tampa",
+      "projects": [
+        "ny-life-office",
+        "midtown-tampa",
+        "tampa-international-airport"
+      ],
+      "awards": [],
+      "sections": [
+        {
+          "heading": "A Better Answer Than a Sticker",
+          "paragraphs": [
+            "For the <a href=\"/project/ny-life-office/\">NY Life office</a>, general contractor DPR asked us to help put a sticker on top of a polished concrete floor. We proposed making the design part of the floor instead: a ⅜-inch polishable concrete topping with the pattern dyed in through a custom stencil. We made samples, worked with a manufacturer on the stencil, and ran day and night shifts to finish ahead of schedule so the space could open for a company holiday party."
+          ]
+        },
+        {
+          "heading": "Midtown Tampa and the Airport",
+          "paragraphs": [
+            "At <a href=\"/project/midtown-tampa/\">Midtown Tampa</a> we installed the terrazzo in the main lobby, along with stone, and our specialty concrete department handled large areas of polished concrete elsewhere in the project. <a href=\"/project/tampa-international-airport/\">Tampa International Airport</a> is a terrazzo project."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "jacksonville-fl",
+      "name": "Jacksonville",
+      "state": "florida",
+      "offices": [
+        "south-florida"
+      ],
+      "seoTitle": "Jacksonville Stone, Tile & Terrazzo | David Allen Company",
+      "metaDescription": "David Allen Company in Jacksonville: stone and tile at the FIS Global headquarters, terrazzo at the international airport and the new Four Seasons hotel.",
+      "h1": "Commercial Flooring in Jacksonville, FL",
+      "heroProject": "fis-global-hq",
+      "projects": [
+        "fis-global-hq",
+        "shipyards-four-seasons",
+        "jacksonville-international-airport",
+        "cecil-airport"
+      ],
+      "awards": [
+        "associated-builders-and-contractors-carolinas-eic-awards-fis-global-hq",
+        "jacksonville-international-airport-terminal-expansion"
+      ],
+      "sections": [
+        {
+          "heading": "FIS Global Headquarters",
+          "paragraphs": [
+            "Over eleven months we installed more than 65,000 square feet of tile and 8,000 square feet of natural stone in the 12-story <a href=\"/project/fis-global-hq/\">FIS Global headquarters</a>. The stonework includes book-matched panels, a monumental stair with built-in LED lighting, and a custom-carved, backlit FIS logo. When the original stone was held up by supply problems, we found a marble from Alabama that kept the design intact.",
+            "General contractor Gilbane recommends us based on that job and its long experience with our team. <a href=\"/testimonial/fis-flobal-hq-project/\">Read Gilbane’s letter</a>. The project also won an ABC Carolinas Excellence in Construction award in 2023."
+          ]
+        },
+        {
+          "heading": "Four Seasons on the St. Johns River",
+          "paragraphs": [
+            "The <a href=\"/project/shipyards-four-seasons/\">Four Seasons hotel</a> is in progress across from the Jacksonville Jaguars stadium. It calls for more than 150 stone and tile materials and an intricate terrazzo lobby floor."
+          ]
+        },
+        {
+          "heading": "Two Airports",
+          "paragraphs": [
+            "Our terrazzo in the <a href=\"/project/jacksonville-international-airport/\">Jacksonville International Airport</a> terminal expansion was recognized in 2013. <a href=\"/project/cecil-airport/\">Cecil Airport</a> has polished concrete."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "atlanta-ga",
+      "name": "Atlanta",
+      "state": "georgia",
+      "offices": [
+        "raleigh"
+      ],
+      "seoTitle": "Atlanta Tile, Stone & Terrazzo Projects | David Allen",
+      "metaDescription": "David Allen Company in Atlanta: 300,000 sq ft of tile at the Signia Hotel, the Braves stadium, a Delta Sky Club and the Chick-fil-A Dwarf House.",
+      "h1": "Commercial Flooring in Atlanta, GA",
+      "heroProject": "signia-hotel-georgia-world-congress-center",
+      "projects": [
+        "signia-hotel-georgia-world-congress-center",
+        "suntrust-park-atlanta-braves-stadium",
+        "delta-sky-club-atlanta-airport",
+        "chic-fil-a-dwarf-house-hapeville-ga"
+      ],
+      "awards": [
+        "2017-abc-alabama-excellence-in-construction-award-atlanta-braves-stadium"
+      ],
+      "sections": [
+        {
+          "heading": "Large-Scale Tile on Fixed Deadlines",
+          "paragraphs": [
+            "<a href=\"/project/signia-hotel-georgia-world-congress-center/\">The Signia Hotel at the Georgia World Congress Center</a> was finished in 11 months, with more than 300,000 square feet of about 40 tile materials. Our team aligned the shower joints and fabricated custom shower curb caps.",
+            "At the <a href=\"/project/suntrust-park-atlanta-braves-stadium/\">Atlanta Braves stadium</a>, most of the work fell in a five-month window with crews spread across the whole building. We tiled restrooms, showers, four commercial kitchens, suites, clubs and every concession stand, using 60 types and sizes of tile. Material was stored on site and moved up through the stadium on its only two pedestrian ramps. The job won first place from ABC Alabama in 2017 for interiors over $2 million."
+          ]
+        },
+        {
+          "heading": "Hartsfield-Jackson and Hapeville",
+          "paragraphs": [
+            "The <a href=\"/project/delta-sky-club-atlanta-airport/\">Delta Sky Club at Gate D16</a> took six months. It has more than 20 materials over 23,000 square feet, including gauged porcelain panels, thin brick, a custom glass mosaic of a tree, and precast terrazzo stair treads and landings.",
+            "Near the airport in Hapeville, the <a href=\"/project/chic-fil-a-dwarf-house-hapeville-ga/\">Chick-fil-A Dwarf House</a> stands on the site of the original restaurant. Its terrazzo floor, about 5,500 square feet, has detailed inlays throughout, and the vanities are custom terrazzo too."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hampton-roads-va",
+      "name": "Hampton Roads",
+      "state": "virginia",
+      "offices": [
+        "washington-dc"
+      ],
+      "seoTitle": "Hampton Roads, VA Terrazzo Projects | David Allen Company",
+      "metaDescription": "David Allen Company terrazzo in Norfolk, Hampton, Portsmouth and Virginia Beach, including Norfolk International Airport and Kecoughtan High School.",
+      "h1": "Commercial Flooring in Hampton Roads, VA",
+      "heroProject": "kecoughtan-high-school",
+      "projects": [
+        "norfolk-international-airport",
+        "kecoughtan-high-school",
+        "old-donation-center-kemps-landing-magnet-schools",
+        "portsmouth-general-district-court"
+      ],
+      "awards": [
+        "national-terrazzo-and-mosaic-association-ntma-honor-award-norfolk-international-airport",
+        "national-terrazzo-and-mosaic-association-ntma-honor-award-bow-creek-recreation-center"
+      ],
+      "sections": [
+        {
+          "heading": "A Terrazzo Map of the Region",
+          "paragraphs": [
+            "The floor at <a href=\"/project/kecoughtan-high-school/\">Kecoughtan High School</a> in Hampton is a lesson in local geography. Its centerpiece is a terrazzo map of southeastern Virginia with accurate latitude and longitude lines. Every divider strip was bent by hand to follow the waterways and coastline. The whole floor is about 8,100 square feet of epoxy terrazzo in five colors."
+          ]
+        },
+        {
+          "heading": "Terrazzo in Four Cities",
+          "paragraphs": [
+            "All four of our featured Hampton Roads projects are terrazzo, each in a different city. <a href=\"/project/norfolk-international-airport/\">Norfolk International Airport</a> won a 2017 NTMA Honor Award with contractor Clancy &amp; Theys. In Virginia Beach, the <a href=\"/project/old-donation-center-kemps-landing-magnet-schools/\">Old Donation Center and Kemps Landing Magnet Schools</a> share a new building with an 800-seat community theatre and a black box theatre. The <a href=\"/project/portsmouth-general-district-court/\">Portsmouth General District Court</a> is a courthouse project.",
+            "Virginia Beach is also home to the Bow Creek Recreation Center, which won an NTMA Honor Award in 2016 with McKenzie Construction."
+          ]
+        }
+      ]
+    }
+  ]
+}

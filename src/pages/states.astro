@@ -3,6 +3,8 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
 import tilePhotos from '@/data/tile-photos.json';
 import PhotoTiles from '@/components/PhotoTiles.astro';
+import CityTiles from '@/components/CityTiles.astro';
+import { cities } from '@/lib/locations';
 import { getTaxonomyRoutes, getProjects } from '@/lib/siteData';
 import { getSeoForPath } from '@/lib/content';
 
@@ -40,4 +42,5 @@ const stateRoutes = getTaxonomyRoutes()
   />
 
   <PhotoTiles tiles={stateRoutes.filter((r) => r.count > 0).map((r) => ({ title: shortName(r.title), href: r.path, count: r.count, image: (tilePhotos as Record<string, string>)[`state:${shortName(r.title)}`] || projects.find((p) => p.states.some((x) => x.slug === r.slug))?.heroImage }))} />
+  <CityTiles heading="Projects by City and Metro Area" cities={cities} />
 </BaseLayout>

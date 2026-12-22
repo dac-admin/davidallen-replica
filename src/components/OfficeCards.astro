@@ -1,0 +1,99 @@
+---
+import { cities, cityPath, type Office } from '@/lib/locations';
+import { getTaxonomyRoutes } from '@/lib/siteData';
+
+const { heading, offices, showAreas = false } = Astro.props as { heading: string; offices: Office[]; showAreas?: boolean };
+const stateRoutes = getTaxonomyRoutes().filter((r) => r.kind === 'state' && r.pageNum === 1);
+const areas = (o: Office) => [
+  ...o.cities.map((slug) => cities.find((c) => c.slug === slug)!).map((c) => ({ href: cityPath(c), name: c.name })),
+  ...o.states.map((slug) => stateRoutes.find((r) => r.slug === slug)!).map((r) => ({ href: r.path, name: r.title.replace(/ Commercial.*$/, '') })),
+];
+const directions = (o: Office) =>
+  `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${o.street}, ${o.city}, ${o.region} ${o.zip}`)}`;
+---
+
+<section class="section section--light">
+  <div class="container">
+    <h2 class="dac-heading">{heading}</h2>
+    <div class="offices">
+      {offices.map((o) => (
+        <article class="office" id={showAreas ? o.id : undefined}>
+          <h3>{o.name}</h3>
+          {o.street && <address>{o.street}<br />{o.city}, {o.region} {o.zip}</address>}
+          <p><a href={`tel:${o.phone.replace(/[^0-9]/g, '')}`}>{o.phone}</a><br /><a href="mailto:info@davidallen.com">info@davidallen.com</a></p>
+          {o.verified && (
+            <p class="office__links">
+              <a href={directions(o)} aria-label={`Get directions to ${o.name}`}>Get Directions</a>
+              {o.profile && <a href={o.profile} aria-label={`${o.name} on Google Maps`}>Google Maps</a>}
+            </p>
+          )}
+          {showAreas && (
+            <Fragment>
+              <h4>See Local Projects</h4>
+              <ul>{areas(o).map((a) => <li><a href={a.href}>{a.name}</a></li>)}</ul>
+            </Fragment>
+          )}
+        </article>
+      ))}
+    </div>
+    {!showAreas && (
+      <div class="offices__actions">
+        <a href="/estimates-bidding/" class="btn btn--red">Request an Estimate</a>
+        <a href="/office-locations/" class="btn btn--outline-blue">All Offices</a>
+      </div>
+    )}
+  </div>
+</section>
+
+<style>
+  .offices {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+    gap: 20px;
+  }
+  .office {
+    background: var(--dac-white);
+    padding: 24px 20px;
+    font-size: 18px;
+    line-height: 26px;
+    color: var(--dac-ink);
+    scroll-margin-top: calc(var(--header-height) + 20px);
+  }
+  .office h3 {
+    font-family: var(--font-serif);
+    font-size: 24px;
+    font-weight: 400;
+    color: var(--dac-blue);
+    margin-bottom: 14px;
+  }
+  .office h4 {
+    font-size: 18px;
+    margin: 20px 0 6px;
+  }
+  .office address {
+    font-style: normal;
+    margin-bottom: 10px;
+  }
+  .office p {
+    margin: 0 0 10px;
+  }
+  .office__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 20px;
+  }
+  .office__links a {
+    font-weight: 600;
+    text-decoration: underline;
+  }
+  .office ul {
+    margin: 0;
+    padding-left: 20px;
+  }
+  .offices__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 32px;
+  }
+</style>

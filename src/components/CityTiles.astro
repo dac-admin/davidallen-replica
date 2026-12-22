@@ -1,0 +1,76 @@
+---
+import DriveImage from '@/components/DriveImage.astro';
+import { cityPath, heroOf, type City } from '@/lib/locations';
+
+const { heading, cities } = Astro.props as { heading: string; cities: City[] };
+---
+
+<section class="section">
+  <div class="container container--wide">
+    <h2 class="dac-heading">{heading}</h2>
+    <div class="cities">
+      {cities.map((c) => (
+        <a href={cityPath(c)} class="city">
+          <DriveImage src={heroOf(c)!} alt="" width={870} height={600} widths={[440, 870]} sizes="(max-width: 768px) 100vw, 435px" loading="lazy" />
+          <span class="city__label">
+            <h3>{c.name}</h3>
+            <span>{c.projects.length} Projects</span>
+          </span>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .cities {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 26px;
+  }
+  .city {
+    position: relative;
+    height: 300px;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+    background: var(--dac-bg-muted);
+  }
+  .city :global(img) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 300ms ease;
+  }
+  .city:hover :global(img) {
+    transform: scale(1.04);
+  }
+  .city__label {
+    position: relative;
+    width: 100%;
+    padding: 12px 10px 14px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.78);
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--dac-blue);
+  }
+  .city__label h3 {
+    font-family: var(--font-serif);
+    font-size: 26px;
+    font-weight: 400;
+    line-height: 1.25;
+    text-transform: none;
+    color: #333;
+    margin: 0;
+  }
+  @media (max-width: 768px) {
+    .cities {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

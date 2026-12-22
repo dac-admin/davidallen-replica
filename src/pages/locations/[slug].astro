@@ -1,0 +1,45 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+import LocationText from '@/components/LocationText.astro';
+import LocationProjects from '@/components/LocationProjects.astro';
+import OfficeCards from '@/components/OfficeCards.astro';
+import { cities, cityPath, getAwardsBySlug, getCityProjects, getOffices, heroOf, officeSchema, type City } from '@/lib/locations';
+import { getTaxonomyRoutes } from '@/lib/siteData';
+
+export function getStaticPaths() {
+  return cities.map((city) => ({ params: { slug: city.slug }, props: { city } }));
+}
+
+const { city } = Astro.props as { city: City };
+const state = getTaxonomyRoutes().find((r) => r.kind === 'state' && r.slug === city.state && r.pageNum === 1)!;
+const cityOffices = getOffices(city.offices);
+// Branch data only where the office belongs to this market and its address is confirmed
+const schema = cityOffices.filter((o) => o.verified && o.cities.includes(city.slug)).map(officeSchema);
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'States', url: '/states/' },
+  { name: state.title.replace(/ Commercial.*$/, ''), url: state.path },
+  { name: city.name, url: cityPath(city) },
+];
+---
+
+<BaseLayout
+  title={city.seoTitle}
+  description={city.metaDescription}
+  canonicalPath={cityPath(city)}
+  ogImage={heroOf(city)}
+  preloadImage={heroOf(city)}
+  breadcrumbs={breadcrumbs}
+  jsonLd={schema}
+>
+  <PageHero title={city.h1} backgroundImage={heroOf(city)} breadcrumbs={breadcrumbs} />
+  <LocationText sections={city.sections} />
+  <LocationProjects
+    heading={`Projects in ${city.name}`}
+    projects={getCityProjects(city)}
+    awards={getAwardsBySlug(city.awards)}
+    awardsHeading={`Awards in ${city.name}`}
+  />
+  <OfficeCards heading="Contact Our Office" offices={cityOffices} />
+</BaseLayout>
