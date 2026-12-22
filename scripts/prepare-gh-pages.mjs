@@ -25,8 +25,8 @@ if (!BASE_PATH || BASE_PATH === '/') {
 
 const files = walk(DIST_DIR);
 
-// 1. Verify zero local photos or videos in dist/ (the tab icon and the site's own web fonts are allowed)
-const isAllowedLocal = (f) => path.relative(DIST_DIR, f) === 'favicon.ico' || path.extname(f).toLowerCase() === '.woff2';
+// 1. Verify zero local photos or videos in dist/ (the tab icon, the site's own web fonts and the homepage slideshow are allowed)
+const isAllowedLocal = (f) => path.relative(DIST_DIR, f) === 'favicon.ico' || path.extname(f).toLowerCase() === '.woff2' || path.relative(DIST_DIR, path.dirname(f)) === 'slideshow';
 const localMedia = files.filter((f) => MEDIA_EXTS.has(path.extname(f).toLowerCase()) && !isAllowedLocal(f));
 if (localMedia.length > 0) {
   console.error('ERROR: Local media files found in dist/:', localMedia);

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import DriveImage from '@/components/DriveImage.astro';
+import { resolveAsset, buildFullWidthSrcSet } from '@/lib/assets';
 
 const heroSlides = [
   {
@@ -15,7 +16,32 @@ const heroSlides = [
     src: 'CaesarsLobby.jpg',
     alt: 'Natural stone and luxury tile lobby installation at Caesars Virginia',
   },
+  {
+    src: 'Helios.jpg',
+    alt: 'Lobby with a dark polished floor, curved seating and tall windows',
+  },
+  {
+    src: 'Hyundai-Training-Center-3.jpg',
+    alt: 'Bright lobby with a pale polished floor at the Hyundai Training Center',
+  },
+  {
+    local: 'kecoughtan-high-school',
+    alt: 'Green and blue terrazzo river map at Kecoughtan High School',
+  },
+  {
+    local: 'hotel-bennett',
+    alt: 'The pink Champagne Room at Hotel Bennett',
+  },
 ];
+
+// The first photo is in the page. The script below loads the rest one at a time, after the page is up.
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const laterSlides = heroSlides.slice(1).map((s) => ({
+  alt: s.alt,
+  srcset: s.local
+    ? [750, 1080, 1600, 1920].map((w) => `${base}/slideshow/${s.local}-${w}.webp ${w}w`).join(', ')
+    : buildFullWidthSrcSet(resolveAsset(s.src!).cdnUrl),
+}));
 
 const stats = [
   { value: '80 million', label: 'sq ft of terrazzo installed' },
@@ -94,14 +120,14 @@ const mapStates = [
   title="Specialty Flooring Contractor Since 1920 | David Allen"
   description="David Allen Company is the nation's premier commercial terrazzo, tile, stone, underlayment, carpet & resilient flooring, and polished concrete contractor since 1920."
   canonicalPath="/"
-  preloadImage={heroSlides[0].src}
-  ogImage={heroSlides[0].src}
+  preloadImage={heroSlides[0].src!}
+  ogImage={heroSlides[0].src!}
 >
   <!-- 1. FULL-BLEED HERO SECTION -->
   <section class="home-hero">
-    <div class="home-hero__media">
+    <div class="home-hero__media" data-slides={JSON.stringify(laterSlides)}>
       <DriveImage
-        src={heroSlides[0].src}
+        src={heroSlides[0].src!}
         alt={heroSlides[0].alt}
         width={1920}
         height={1080}
@@ -357,6 +383,84 @@ const mapStates = [
   </section>
 </BaseLayout>
 
+<script>
+  // Same slideshow as davidallen.com: random order, 3 seconds a photo, a quick fade and a slow zoom.
+  const HOLD = 3000;
+  const FADE = 800;
+  const media = document.querySelector<HTMLElement>('.home-hero__media[data-slides]');
+  const first = media?.querySelector('img');
+
+  if (media && first && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    type Slide = { alt: string; srcset: string };
+    const later: Slide[] = JSON.parse(media.dataset.slides || '[]');
+    const all: Slide[] = [{ alt: first.alt, srcset: first.srcset }, ...later];
+    const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
+    const shuffle = (list: Slide[]) => {
+      for (let i = list.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [list[i], list[j]] = [list[j], list[i]];
+      }
+      return list;
+    };
+
+    let zoomIn = true;
+    const zoom = (img: HTMLImageElement) => {
+      const near = { transform: 'scale(1)' };
+      const far = { transform: `scale(1.2) translateX(${zoomIn ? 4 : -4}%)` };
+      img.animate(zoomIn ? [near, far] : [far, near], { duration: 6000, easing: 'linear', fill: 'forwards' });
+      zoomIn = !zoomIn;
+    };
+
+    const run = async () => {
+      let current = first;
+      let queue = shuffle([...later]);
+      zoom(current);
+      for (;;) {
+        const slide = queue.shift()!;
+        if (!queue.length) queue = shuffle(all.filter((s) => s !== slide));
+        const img = new Image();
+        img.className = first.className;
+        img.alt = slide.alt;
+        img.referrerPolicy = 'no-referrer'; // Google's photo host refuses requests that name the page
+        img.sizes = '100vw';
+        img.srcset = slide.srcset;
+        const ready = img.decode().then(() => true, () => false);
+        await wait(HOLD);
+        if (!(await ready)) continue;
+        while (document.hidden) await wait(500);
+        media.append(img);
+        zoom(img);
+        await img.animate([{ opacity: 0 }, { opacity: 1 }], { duration: FADE }).finished;
+        current.remove();
+        current = img;
+      }
+    };
+
+    if (document.readyState === 'complete') run();
+    else addEventListener('load', run, { once: true });
+  }
+
+  // The big numbers count up from zero the first time they scroll into view
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const seen = new IntersectionObserver((entries) => {
+      for (const { isIntersecting, target } of entries) {
+        if (!isIntersecting) continue;
+        seen.unobserve(target);
+        const text = target.textContent || '';
+        const total = parseInt(text, 10);
+        const start = performance.now();
+        const tick = (now: number) => {
+          const done = Math.min(Math.max(now - start, 0) / 1000, 1);
+          target.textContent = done < 1 ? text.replace(/^\d+/, String(Math.round(total * done))) : text;
+          if (done < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+      }
+    });
+    document.querySelectorAll('.home-stat__val').forEach((el) => seen.observe(el));
+  }
+</script>
+
 <style>
   .home-photo h2,
   .home-innovation h2,
@@ -384,6 +488,8 @@ const mapStates = [
   }
 
   .home-hero__media :global(img.home-hero__img) {
+    position: absolute;
+    inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -428,6 +534,17 @@ const mapStates = [
     color: var(--dac-white);
     padding: 6px;
     line-height: 0;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .home-hero__scroll svg {
+      animation: scroll-pulse 2s ease-in-out infinite;
+    }
+  }
+
+  @keyframes scroll-pulse {
+    0%, 100% { transform: scale(0); }
+    50% { transform: scale(1); }
   }
 
   .home-hero__scroll:hover {
