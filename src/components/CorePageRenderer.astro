@@ -1,10 +1,11 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
+import LiveRows from '@/components/LiveRows.astro';
+import coreRows from '@/data/core-rows.json';
 import PageHero from '@/components/PageHero.astro';
 import DriveImage from '@/components/DriveImage.astro';
 import ProjectCard from '@/components/ProjectCard.astro';
 import BlogCard from '@/components/BlogCard.astro';
-import CtaBand from '@/components/CtaBand.astro';
 import { getProjects, trimExcerpt, type CorePageData } from '@/lib/siteData';
 import { getBlogPosts } from '@/lib/content';
 
@@ -58,7 +59,8 @@ const defaultHeroBySlug: Record<string, string> = {
   leadership: 'DSCF3364.jpg',
 };
 
-const heroBg = defaultHeroBySlug[slug] || page.heroImage || '';
+const live = (coreRows as Record<string, any>)[slug];
+const heroBg = live?.hero.img || defaultHeroBySlug[slug] || page.heroImage || '';
 const isNoIndex = page.robots.includes('noindex') || ['terrazo', 'sample-page', 'job-dashboard', 'post-a-job', 'thank-you'].includes(slug);
 const canonicalPath = slug === 'terrazo' ? '/terrazzo/' : page.canonicalPath || `/${slug}/`;
 
@@ -70,6 +72,8 @@ const filteredSections = page.sections.filter((sec) => {
 const galleryImgs = page.images
   .filter((img) => img.url && !/noun-|icon|logo/i.test(img.url))
   .slice(0, 6);
+const SHORT: Record<string, string> = { terrazzo: 'Terrazzo', tile: 'Tile', stone: 'Stone', underlayment: 'Underlayment', 'polished-concrete': 'Polished Concrete', 'carpet-resilient-flooring': 'Carpet & Resilient Flooring' };
+const shortName = SHORT[slug] || page.title;
 ---
 
 <BaseLayout
@@ -87,15 +91,18 @@ const galleryImgs = page.images
 >
   <PageHero
     eyebrow={isService ? 'Specialty Flooring Services' : 'David Allen Company'}
-    title={page.title}
+    kicker={live?.hero.kicker}
+    title={live?.hero.title || page.title}
     lead={page.metaDescription}
     backgroundImage={heroBg || undefined}
     breadcrumbs={[
       { name: 'Home', url: '/' },
-      ...(isService ? [{ name: 'Our Services', url: '/our-work/' }] : []),
-      { name: page.title, url: `/${slug}/` },
+      { name: shortName, url: `/${slug}/` },
     ]}
   />
+
+  {live ? <LiveRows rows={live.rows} /> : (
+  <Fragment>
 
   <section class="section">
     <div class="container container--narrow">
@@ -231,7 +238,8 @@ const galleryImgs = page.images
     </section>
   )}
 
-  {!isStub && <CtaBand />}
+  </Fragment>
+  )}
 </BaseLayout>
 
 <style>

@@ -1,18 +1,18 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
-import ContactForm from '@/components/ContactForm.astro';
+import ContactColumns from '@/components/ContactColumns.astro';
 import { getSeoForPath } from '@/lib/content';
 
 const seo = getSeoForPath('/estimates-bidding/');
 
 const desks = [
-  { label: 'Corporate HQ (Raleigh, NC)', phone: '(919) 821-7100' },
-  { label: 'Washington, DC / Northern VA', phone: '(703) 690-4422' },
-  { label: 'Charlotte, NC / Atlanta & Southeast', phone: '(980) 259-1306' },
-  { label: 'South Florida (Fort Lauderdale)', phone: '(954) 315-1749' },
-  { label: 'Columbia / Lexington, SC', phone: '(803) 926-1040' },
-  { label: 'Birmingham, AL / Mid-South', phone: '(205) 322-9910' },
+  { label: 'Corporate', phone: '(919) 821-7100' },
+  { label: 'Washington, DC', phone: '(703) 690-4422' },
+  { label: 'Atlanta, GA', phone: '(980) 259-1306' },
+  { label: 'South Florida', phone: '(954) 315-1749' },
+  { label: 'Columbia, SC', phone: '(803) 926-1040' },
+  { label: 'Birmingham, AL', phone: '(205) 322-9910' },
 ];
 ---
 
@@ -26,92 +26,15 @@ const desks = [
   ]}
 >
   <PageHero
+    title="Tell us about your project"
+    backgroundImage="https://davidallen.com/wp-content/uploads/2026/05/Helios.jpg"
     eyebrow="Pre-Construction & Bidding"
-    title="Tell Us About Your Project"
     lead="Share your project location, flooring scopes, target bid date, and approximate square footage—our estimating team responds promptly."
-    backgroundImage="https://davidallen.com/wp-content/uploads/2026/06/WillRogersAirport1.jpg"
     breadcrumbs={[
       { name: 'Home', url: '/' },
       { name: 'Estimates & Bidding', url: '/estimates-bidding/' },
     ]}
   />
 
-  <section class="section">
-    <div class="container est-grid">
-      <div>
-        <h2 class="dac-heading">Estimates &amp; Bidding</h2>
-        <p>
-          Share your project location, flooring scopes (terrazzo, tile, stone, polished concrete, underlayment, or resilient), target bid date, and approximate square footage—our estimating team responds promptly with accurate takeoffs and value-engineering insight.
-        </p>
-
-        <div class="desk-list">
-          <h3>Regional Estimating Desks</h3>
-          <ul>
-            {desks.map((d) => (
-              <li>
-                <span>{d.label}</span>
-                <a href={`tel:${d.phone.replace(/[^0-9]/g, '')}`}>{d.phone}</a>
-              </li>
-            ))}
-          </ul>
-          <p style="margin:1rem 0 0;font-size:0.92rem;">
-            Send bid invitations &amp; drawings to <a href="mailto:info@davidallen.com"><strong>info@davidallen.com</strong></a>.
-          </p>
-        </div>
-      </div>
-
-      <div>
-        <ContactForm
-          formTitle="Request a Project Estimate"
-          formSubtitle="Complete the form below to connect directly with our pre-construction & estimating specialists."
-          submitLabel="Submit Bid Inquiry"
-          includeProjectFields={true}
-        />
-      </div>
-    </div>
-  </section>
+  <ContactColumns formTitle="Estimates & Bidding" desks={desks} />
 </BaseLayout>
-
-<style>
-  .est-grid {
-    display: grid;
-    grid-template-columns: 1fr 1.3fr;
-    gap: clamp(2rem, 4vw, 3.5rem);
-    align-items: start;
-  }
-  .desk-list {
-    margin-top: 1.75rem;
-    padding: 1.5rem;
-    background: var(--dac-bg-light);
-    border-left: 4px solid var(--dac-blue);
-    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-  }
-  .desk-list h3 {
-    color: var(--dac-blue);
-    font-size: 1.15rem;
-    margin-bottom: 0.85rem;
-  }
-  .desk-list ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 0.55rem;
-  }
-  .desk-list li {
-    display: flex;
-    justify-content: space-between;
-    gap: 1rem;
-    padding-bottom: 0.45rem;
-    border-bottom: 1px solid var(--dac-border);
-    font-size: 0.9375rem;
-  }
-  .desk-list li a {
-    font-weight: 700;
-    white-space: nowrap;
-  }
-  @media (max-width: 900px) {
-    .est-grid { grid-template-columns: 1fr; }
-  }
-</style>

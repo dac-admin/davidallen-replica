@@ -1,0 +1,49 @@
+---
+const { year, title, href } = Astro.props as { year?: string; title: string; href: string };
+---
+
+<article class="award">
+  {year && <p>{year}</p>}
+  <h2><a href={href}>{title}</a></h2>
+  <a href={href} class="award__btn" aria-label={`Learn more: ${title}`}>Learn More</a>
+</article>
+
+<style>
+  .award {
+    min-height: 319px;
+    padding: 36px 20px 20px;
+    background: #f6f6f6;
+  }
+  .award p {
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0 0 20px;
+  }
+  .award h2 {
+    font-family: var(--font-serif);
+    font-size: 26px;
+    font-weight: 400;
+    line-height: 1.4;
+    margin: 0 0 10px;
+  }
+  .award h2 a {
+    color: #333;
+  }
+  .award h2 a:hover {
+    color: var(--dac-blue);
+  }
+  .award__btn {
+    display: inline-block;
+    padding: 5px 10px;
+    background: var(--dac-red);
+    color: #fff;
+    border-radius: 3px;
+    font-size: 18px;
+    line-height: 21px;
+    font-weight: 400;
+  }
+  .award__btn:hover {
+    background: var(--dac-red-hover);
+    color: #fff;
+  }
+</style>

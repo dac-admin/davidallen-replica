@@ -2,7 +2,6 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
 import BlogCard from '@/components/BlogCard.astro';
-import CtaBand from '@/components/CtaBand.astro';
 import { getBlogPosts, getSeoForPath } from '@/lib/content';
 
 const allPosts = getBlogPosts();
@@ -40,7 +39,7 @@ const description =
   />
 
   <section class="section">
-    <div class="container">
+    <div class="container container--wide">
       <div class="grid grid--3">
         {displayPosts.map((post) => (
           <BlogCard
@@ -56,6 +55,4 @@ const description =
       </div>
     </div>
   </section>
-
-  <CtaBand />
 </BaseLayout>

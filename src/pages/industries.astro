@@ -1,10 +1,12 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
-import CtaBand from '@/components/CtaBand.astro';
+import tilePhotos from '@/data/tile-photos.json';
+import PhotoTiles from '@/components/PhotoTiles.astro';
 import { getTaxonomyRoutes, getProjects } from '@/lib/siteData';
 import { getSeoForPath } from '@/lib/content';
 
+const shortName = (t: string) => t.replace(/( Commercial)?( Flooring)?( Projects)?$/, '');
 const seo = getSeoForPath('/industries/');
 const projects = getProjects();
 const industryRoutes = getTaxonomyRoutes()
@@ -26,61 +28,16 @@ const industryRoutes = getTaxonomyRoutes()
   ]}
 >
   <PageHero
+    lead="At David Allen Company, we don’t just provide expert flooring solutions - we build trust, relationships, and a reputation for excellence across every industry we serve."
+    wide
+    title="David Allen Industries"
+    backgroundImage="https://davidallen.com/wp-content/uploads/2025/07/DSCF2131.jpg"
     eyebrow="Sectors We Serve"
-    title={seo?.h1 || 'Industries Served'}
-    lead="Trusted by architects, general contractors, and facility owners across aviation, healthcare, education, hospitality, government, and commercial markets."
-    backgroundImage="https://davidallen.com/wp-content/uploads/2025/07/DSCF3364.jpg"
     breadcrumbs={[
       { name: 'Home', url: '/' },
       { name: 'Industries Served', url: '/industries/' },
     ]}
   />
 
-  <section class="section">
-    <div class="container">
-      <h2 class="dac-heading">Browse Projects by Industry</h2>
-      <div class="grid grid--4">
-        {industryRoutes.map((ind) => (
-          <a href={ind.path} class="dir-card">
-            <h3 class="font-serif">{ind.title}</h3>
-            <span class="dir-card__count">
-              {ind.count > 0 ? `${ind.count} Project${ind.count === 1 ? '' : 's'}` : 'Explore Sector'} &rarr;
-            </span>
-          </a>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <CtaBand />
+  <PhotoTiles tiles={industryRoutes.filter((r) => r.count > 0).map((r) => ({ title: shortName(r.title), href: r.path, count: r.count, image: (tilePhotos as Record<string, string>)[`industry:${shortName(r.title)}`] || projects.find((p) => p.industries.some((x) => x.slug === r.slug))?.heroImage }))} />
 </BaseLayout>
-
-<style>
-  .dir-card {
-    background: var(--dac-white);
-    border: 1px solid var(--dac-border);
-    border-left: 4px solid var(--dac-blue);
-    border-radius: var(--radius-sm);
-    padding: 1.35rem 1.4rem;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 0.65rem;
-    transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
-  }
-  .dir-card:hover {
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-md);
-    border-left-color: var(--dac-red);
-  }
-  .dir-card h3 {
-    margin: 0;
-    color: var(--dac-blue);
-    font-size: 1.2rem;
-  }
-  .dir-card__count {
-    font-size: 0.85rem;
-    font-weight: 700;
-    color: var(--dac-ink-muted);
-  }
-</style>

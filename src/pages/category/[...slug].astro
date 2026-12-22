@@ -3,7 +3,6 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
 import ProjectCard from '@/components/ProjectCard.astro';
 import BlogCard from '@/components/BlogCard.astro';
-import CtaBand from '@/components/CtaBand.astro';
 import { getTaxonomyRoutes, getProjects, getAwards, trimExcerpt, type TaxonomyRoute } from '@/lib/siteData';
 import { getBlogPosts } from '@/lib/content';
 
@@ -144,8 +143,6 @@ const siblingPages = getTaxonomyRoutes()
       )}
     </div>
   </section>
-
-  <CtaBand />
 </BaseLayout>
 
 <style>

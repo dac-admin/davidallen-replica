@@ -12,7 +12,7 @@ export interface Props {
   excerpt?: string;
 }
 
-const { title, href, image, category, categories, date, readTime, excerpt } = Astro.props;
+const { title, href, image, category, categories } = Astro.props;
 const badges = categories && categories.length > 0 ? categories.slice(0, 2) : [category || 'Blog'];
 ---
 
@@ -31,108 +31,60 @@ const badges = categories && categories.length > 0 ? categories.slice(0, 2) : [c
     </a>
   )}
   <div class="blog-card__body">
-    <div class="blog-card__badges">
-      {badges.map((b) => (
-        <span class="blog-card__badge">{b}</span>
-      ))}
-    </div>
-    <h3 class="blog-card__title font-serif">
-      <a href={href}>{title}</a>
-    </h3>
-    {(date || readTime) && (
-      <div class="blog-card__meta">
-        {[date, readTime].filter(Boolean).join(' • ')}
-      </div>
-    )}
-    {excerpt && <p class="blog-card__excerpt">{excerpt}</p>}
-    <a href={href} class="card__link">
-      Read Article <span aria-hidden="true">&rarr;</span>
-    </a>
+    <div class="blog-card__badges">{badges.map((b) => <span class="badge">{b}</span>)}</div>
+    <h3><a href={href}>{title}</a></h3>
+    <a href={href} class="blog-card__btn" aria-label={`See story: ${title}`}>See Story</a>
   </div>
 </article>
 
 <style>
   .blog-card {
-    background: var(--dac-white);
-    display: flex;
-    flex-direction: column;
-    transition: transform var(--transition);
+    background: #f6f6f6;
+    height: 100%;
   }
-
-  .blog-card:hover {
-    transform: translateY(-2px);
-  }
-
   .blog-card__media {
     display: block;
-    aspect-ratio: 16 / 10;
+    height: 200px;
     overflow: hidden;
-    background: var(--dac-bg-muted);
-    margin-bottom: 1rem;
   }
-
-  .blog-card__media img {
+  .blog-card__media :global(img) {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: transform 350ms ease;
   }
-
-  .blog-card:hover .blog-card__media img {
-    transform: scale(1.03);
-  }
-
   .blog-card__body {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
+    padding: 16px 20px 36px;
   }
-
   .blog-card__badges {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.4rem;
-    margin-bottom: 0.75rem;
+    gap: 4px;
   }
-
-  .blog-card__badge {
-    display: inline-block;
-    background: var(--dac-blue);
-    color: var(--dac-white);
-    font-size: 0.7rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    padding: 0.25rem 0.55rem;
-    border-radius: 2px;
-  }
-
-  .blog-card__title {
+  .blog-card h3 {
+    font-family: var(--font-serif);
+    font-size: 26px;
     font-weight: 400;
-    font-size: 1.3rem;
-    line-height: 1.35;
-    margin: 0 0 0.55rem;
-    color: var(--dac-ink);
+    line-height: 1.4;
+    margin: 18px 0 10px;
   }
-
-  .blog-card__title a {
-    color: inherit;
+  .blog-card h3 a {
+    color: #333;
   }
-
-  .blog-card__title a:hover {
+  .blog-card h3 a:hover {
     color: var(--dac-blue);
   }
-
-  .blog-card__meta {
-    font-size: 0.82rem;
-    color: var(--dac-ink-muted);
-    margin-bottom: 0.6rem;
+  .blog-card__btn {
+    display: inline-block;
+    padding: 5px 10px;
+    background: var(--dac-red);
+    color: #fff;
+    border-radius: 3px;
+    font-size: 18px;
+    line-height: 21px;
+    font-weight: 400;
   }
-
-  .blog-card__excerpt {
-    font-size: 0.9375rem;
-    color: var(--dac-ink-body);
-    margin: 0 0 1rem;
-    flex: 1;
+  .blog-card__btn:hover {
+    background: var(--dac-red-hover);
+    color: #fff;
   }
 </style>

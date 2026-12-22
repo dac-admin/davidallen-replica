@@ -1,54 +1,18 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
-import ContactForm from '@/components/ContactForm.astro';
+import ContactColumns from '@/components/ContactColumns.astro';
 import { getSeoForPath } from '@/lib/content';
 
 const seo = getSeoForPath('/office-locations/');
 
+const email = 'info@davidallen.com';
 const offices = [
-  {
-    name: 'Corporate Headquarters — Raleigh, NC',
-    address: '150 Rush Street, Raleigh, NC 27603',
-    phone: '(919) 821-7100',
-    email: 'info@davidallen.com',
-    region: 'Corporate HQ, Terrazzo Sample Shop & Carolinas Operations',
-  },
-  {
-    name: 'Washington, DC / Northern Virginia',
-    address: '6775 Kennedy Rd #18, Warrenton, VA 20187',
-    phone: '(703) 690-4422',
-    email: 'info@davidallen.com',
-    region: 'Washington, DC Metro, Northern Virginia & Maryland',
-  },
-  {
-    name: 'South Florida Office',
-    address: '2881 E Oakland Park Blvd, Fort Lauderdale, FL 33306',
-    phone: '(954) 315-1749',
-    email: 'info@davidallen.com',
-    region: 'South Florida, Orlando/Tampa & Jacksonville Markets',
-  },
-  {
-    name: 'Columbia / Lexington, SC',
-    address: '108 White Oak Ln, Lexington, SC 29073',
-    phone: '(803) 926-1040',
-    email: 'info@davidallen.com',
-    region: 'Columbia, Charleston & South Carolina Operations',
-  },
-  {
-    name: 'Charlotte, NC / Southeast Desk',
-    address: 'Charlotte, NC Metro Region',
-    phone: '(980) 259-1306',
-    email: 'info@davidallen.com',
-    region: 'Charlotte, Western Carolinas, Atlanta & Regional Projects',
-  },
-  {
-    name: 'Birmingham, AL / Mid-South',
-    address: 'Birmingham, AL & Nashville, TN Markets',
-    phone: '(205) 322-9910',
-    email: 'info@davidallen.com',
-    region: 'Alabama, Tennessee & Gulf/Southeast Corridor',
-  },
+  { label: 'Corporate', phone: '(919) 821-7100', lines: [email, '150 Rush St.', 'Raleigh, NC 27603'] },
+  { label: 'Washington, DC', phone: '(703) 690-4422', lines: [email, '6775 Kennedy Rd #18', 'Warrenton, VA 20187'] },
+  { label: 'Charlotte, NC', phone: '(980) 259-1306', lines: [email] },
+  { label: 'South Florida', phone: '(954) 315-1749', lines: [email, '2881 E Oakland Park Blvd', 'Fort Lauderdale, FL 33306'] },
+  { label: 'Columbia, SC', phone: '(803) 926-1040', lines: [email, '108 White Oak Ln', 'Lexington, SC 29073'] },
 ];
 ---
 
@@ -62,74 +26,20 @@ const offices = [
   ]}
 >
   <PageHero
+    title="Office Locations"
+    backgroundImage="https://davidallen.com/wp-content/uploads/2025/07/DSCF2169-1.jpg"
     eyebrow="Regional Presence"
-    title={seo?.h1 || 'Office Locations'}
     lead="National specialty flooring contractor serving the Southeast, Mid-Atlantic, and South Atlantic."
-    backgroundImage="https://davidallen.com/wp-content/uploads/2025/07/DSCF3364.jpg"
     breadcrumbs={[
       { name: 'Home', url: '/' },
       { name: 'Office Locations', url: '/office-locations/' },
     ]}
   />
 
-  <section class="section">
-    <div class="container">
-      <h2 class="dac-heading">Corporate &amp; Regional Offices</h2>
-      <div class="grid grid--3" style="margin-bottom:3.5rem;">
-        {offices.map((office) => (
-          <article class="office-card">
-            <h3>{office.name}</h3>
-            <p class="office-card__region">{office.region}</p>
-            <p class="office-card__addr">{office.address}</p>
-            <p class="office-card__contact">
-              <a href={`tel:${office.phone.replace(/[^0-9]/g, '')}`}>{office.phone}</a><br />
-              <a href={`mailto:${office.email}`}>{office.email}</a>
-            </p>
-          </article>
-        ))}
-      </div>
-
-      <div class="container--narrow" style="margin-inline:auto;">
-        <ContactForm
-          formTitle="Have a Question? Contact Us"
-          formSubtitle="Reach any David Allen Company office through our central inquiry desk below."
-          submitLabel="Submit Inquiry"
-        />
-      </div>
-    </div>
-  </section>
+  <ContactColumns
+    formTitle="Have a Question?"
+    askLocation={true}
+    intro="National Contractor with concentration in the <strong>Southeast, Mid-Atlantic,</strong> and <strong>South Atlantic</strong>."
+    desks={offices}
+  />
 </BaseLayout>
-
-<style>
-  .office-card {
-    background: var(--dac-white);
-    border: 1px solid var(--dac-border);
-    border-top: 4px solid var(--dac-blue);
-    border-radius: var(--radius-sm);
-    padding: 1.5rem;
-    box-shadow: var(--shadow-sm);
-    display: flex;
-    flex-direction: column;
-    gap: 0.45rem;
-  }
-  .office-card h3 {
-    color: var(--dac-blue);
-    font-size: 1.15rem;
-    margin: 0;
-  }
-  .office-card__region {
-    font-size: 0.85rem;
-    color: var(--dac-ink-muted);
-    margin: 0;
-  }
-  .office-card__addr {
-    font-size: 0.9375rem;
-    color: var(--dac-ink-dark);
-    margin: 0.35rem 0;
-  }
-  .office-card__contact {
-    margin: auto 0 0;
-    font-weight: 600;
-    font-size: 0.95rem;
-  }
-</style>

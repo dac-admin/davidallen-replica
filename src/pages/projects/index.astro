@@ -2,8 +2,7 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
 import ProjectCard from '@/components/ProjectCard.astro';
-import CtaBand from '@/components/CtaBand.astro';
-import { getProjects, trimExcerpt } from '@/lib/siteData';
+import { getProjects } from '@/lib/siteData';
 import { getSeoForPath } from '@/lib/content';
 
 const projects = getProjects();
@@ -11,6 +10,9 @@ const seo = getSeoForPath('/projects/');
 const categories = [...new Set(projects.flatMap((p) => p.categories.map((c) => c.name)))].sort();
 const industries = [...new Set(projects.flatMap((p) => p.industries.map((i) => i.name)))].sort();
 const states = [...new Set(projects.flatMap((p) => p.states.map((s) => s.name)))].sort();
+
+const statusOf = (p: (typeof projects)[number]) => p.paragraphs.find((x) => x.startsWith('Project Status:'))?.split(':')[1].trim() || '';
+const statuses = [...new Set(projects.map(statusOf).filter(Boolean))].sort();
 
 const totalPages = Math.ceil(projects.length / 10);
 ---
@@ -25,191 +27,204 @@ const totalPages = Math.ceil(projects.length / 10);
   ]}
 >
   <PageHero
+    lead="Explore our portfolio of award-winning commercial construction projects, showcasing our expertise in terrazzo, tile, stone, and specialty flooring."
+    wide
+    title="David Allen Projects"
+    backgroundImage="https://davidallen.com/wp-content/uploads/2026/05/Will-Rogers-Airport.jpg"
     eyebrow="Project Gallery"
-    title={seo?.h1 || 'Commercial Flooring Projects'}
-    lead="Explore our portfolio of landmark terrazzo, tile, stone, underlayment, carpet, resilient, and polished concrete installations across the United States."
-    backgroundImage="https://davidallen.com/wp-content/uploads/2026/06/CaesarsLobby.jpg"
     breadcrumbs={[
       { name: 'Home', url: '/' },
       { name: 'Projects', url: '/projects/' },
     ]}
   />
 
-  <section class="section">
-    <div class="container">
-      <div class="filter-bar" aria-label="Filter projects">
-        <div class="filter-group">
-          <label for="proj-cat">Service Scope</label>
-          <select id="proj-cat">
-            <option value="all">All Scopes ({projects.length})</option>
-            {categories.map((c) => <option value={c}>{c}</option>)}
-          </select>
-        </div>
-        <div class="filter-group">
-          <label for="proj-ind">Industry</label>
-          <select id="proj-ind">
-            <option value="all">All Industries</option>
-            {industries.map((i) => <option value={i}>{i}</option>)}
-          </select>
-        </div>
-        <div class="filter-group">
-          <label for="proj-state">State</label>
-          <select id="proj-state">
-            <option value="all">All States</option>
-            {states.map((s) => <option value={s}>{s}</option>)}
-          </select>
-        </div>
-        <div class="filter-count" id="proj-count" aria-live="polite">
-          Showing {projects.length} projects
-        </div>
-      </div>
-
-      <div class="grid grid--3" id="projects-grid">
-        {projects.map((proj) => (
-          <div
-            class="project-item"
-            data-cats={proj.categories.map((c) => c.name).join('|')}
-            data-inds={proj.industries.map((i) => i.name).join('|')}
-            data-states={proj.states.map((s) => s.name).join('|')}
-          >
-            <ProjectCard
-              title={proj.title}
-              href={proj.path}
-              image={proj.heroImage}
-              category={proj.categories.map((c) => c.name).slice(0, 2).join(', ') || 'Commercial Flooring'}
-              location={proj.location || proj.states[0]?.name}
-              excerpt={trimExcerpt(proj.paragraphs[0], 145)}
-            />
-          </div>
-        ))}
-      </div>
-
-      {totalPages > 1 && (
-        <nav class="pagination" aria-label="Projects archive pages">
-          <span class="pagination__item is-current">1</span>
-          {Array.from({ length: totalPages - 1 }, (_, i) => i + 2).map((n) => (
-            <a href={`/projects/page/${n}/`} class="pagination__item">{n}</a>
+  <section class="projects">
+    <div class="container container--wide projects__layout">
+      <form class="filters" id="proj-filters" aria-label="Filter projects">
+        <h2>Search Projects</h2>
+        <input type="search" id="proj-q" aria-label="Search projects" />
+        <fieldset>
+          <legend>Project Type</legend>
+          {categories.map((c) => (
+            <label><input type="checkbox" name="cat" value={c} /> {c} <span>({projects.filter((p) => p.categories.some((x) => x.name === c)).length})</span></label>
           ))}
-        </nav>
-      )}
+        </fieldset>
+        <label class="filters__select">Industry
+          <select id="proj-ind"><option value="">All</option>{industries.map((i) => <option>{i}</option>)}</select>
+        </label>
+        <label class="filters__select">Location
+          <select id="proj-state"><option value="">All</option>{states.map((s) => <option>{s}</option>)}</select>
+        </label>
+        <label class="filters__select">Project Status
+          <select id="proj-status"><option value="">All</option>{statuses.map((s) => <option>{s}</option>)}</select>
+        </label>
+        <button type="reset">Reset</button>
+        <p id="proj-count" class="visually-hidden" aria-live="polite"></p>
+      </form>
+
+      <div>
+        <div class="projects__grid" id="projects-grid">
+          {projects.map((proj) => (
+            <div
+              class="project-item"
+              data-cats={proj.categories.map((c) => c.name).join('|')}
+              data-inds={proj.industries.map((i) => i.name).join('|')}
+              data-states={proj.states.map((s) => s.name).join('|')}
+              data-status={statusOf(proj)}
+              data-text={`${proj.title} ${proj.location}`.toLowerCase()}
+            >
+              <ProjectCard
+                title={proj.title}
+                href={proj.path}
+                image={proj.heroImage}
+                category={proj.categories.map((c) => c.name).join(', ')}
+                location={proj.states[0]?.name || proj.location}
+                status={statusOf(proj)}
+                awards={proj.relatedAwards.map((a) => a.name)}
+              />
+            </div>
+          ))}
+        </div>
+        <button type="button" class="btn btn--red projects__more" id="proj-more">Load More</button>
+        <noscript>
+          <nav aria-label="Projects archive pages">
+            {Array.from({ length: totalPages - 1 }, (_, i) => i + 2).map((n) => <a href={`/projects/page/${n}/`}>Page {n} </a>)}
+          </nav>
+        </noscript>
+      </div>
     </div>
   </section>
-
-  <CtaBand />
 </BaseLayout>
 
 <style>
-  .filter-bar {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: flex-end;
-    gap: 1rem 1.25rem;
-    padding: 1.25rem 1.5rem;
-    background: var(--dac-bg-light);
-    border: 1px solid var(--dac-border);
-    border-radius: var(--radius-sm);
-    margin-bottom: 2.25rem;
+  .projects {
+    padding-block: 100px;
   }
-
-  .filter-group {
-    display: flex;
-    flex-direction: column;
-    gap: 0.3rem;
-    min-width: 190px;
+  .projects__layout {
+    display: grid;
+    grid-template-columns: 268px 1fr;
+    gap: 40px;
+    align-items: start;
   }
-
-  .filter-group label {
-    font-size: 0.78rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: var(--dac-ink-muted);
+  .projects__layout,
+  .filters {
+    padding-inline: 20px;
   }
-
-  .filter-group select {
-    font-family: var(--font-sans);
-    font-size: 0.92rem;
-    padding: 0.55rem 0.75rem;
-    border: 1px solid var(--dac-border-strong);
-    border-radius: var(--radius-sm);
-    background: var(--dac-white);
+  .filters {
+    padding: 0;
+    font-size: 18px;
+    font-weight: 400;
+    color: #3c434a;
   }
-
-  .filter-count {
-    margin-left: auto;
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: var(--dac-blue);
+  .filters h2 {
+    font-family: var(--font-serif);
+    font-size: 30px;
+    font-weight: 400;
+    color: #333;
+    margin-bottom: 36px;
   }
-
-  .pagination {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 0.45rem;
-    margin-top: 3rem;
-  }
-
-  .pagination__item {
-    min-width: 40px;
+  .filters input[type='search'],
+  .filters select,
+  .filters button {
+    display: block;
+    width: 100%;
     height: 40px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    border: 1px solid var(--dac-border-strong);
-    border-radius: var(--radius-sm);
-    font-weight: 600;
-    font-size: 0.9rem;
-    color: var(--dac-blue);
-    background: var(--dac-white);
+    font: inherit;
+    color: inherit;
+    border: 1px solid #bbb;
+    border-radius: 4.5px;
+    background: #fff;
+    padding: 0 10px;
   }
-
-  .pagination__item:hover,
-  .pagination__item.is-current {
-    background: var(--dac-blue);
-    color: var(--dac-white);
-    border-color: var(--dac-blue);
+  .filters fieldset {
+    border: 0;
+    padding: 0;
+    margin: 40px 0 0;
+  }
+  .filters legend {
+    padding: 0;
+    margin-bottom: 12px;
+  }
+  .filters fieldset label {
+    display: block;
+    line-height: 33px;
+  }
+  .filters fieldset input {
+    margin-right: 8px;
+  }
+  .filters__select {
+    display: block;
+    margin-top: 36px;
+  }
+  .filters__select select {
+    margin-top: 6px;
+  }
+  .filters button {
+    margin-top: 40px;
+    cursor: pointer;
+  }
+  .projects__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+  .projects__more {
+    display: block;
+    margin: 40px auto 0;
+  }
+  @media (max-width: 1100px) {
+    .projects__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 768px) {
+    .projects {
+      padding-block: 60px;
+    }
+    .projects__layout,
+    .projects__grid {
+      grid-template-columns: 1fr;
+    }
   }
 </style>
 
 <script is:inline>
   (() => {
-    const catSel = document.getElementById('proj-cat');
-    const indSel = document.getElementById('proj-ind');
-    const stSel = document.getElementById('proj-state');
-    const countEl = document.getElementById('proj-count');
+    const $ = (id) => document.getElementById(id);
+    const form = $('proj-filters');
     const items = [...document.querySelectorAll('#projects-grid .project-item')];
+    let limit = 10;
 
-    // Respect ?_industry= links from footer
-    const params = new URLSearchParams(window.location.search);
-    const qInd = params.get('_industry');
-    if (qInd && indSel) {
-      const opt = [...indSel.options].find((o) => o.value.toLowerCase() === qInd.toLowerCase());
-      if (opt) indSel.value = opt.value;
+    // Links such as /projects/?_industry=Airport preselect a filter
+    const want = new URLSearchParams(location.search).get('_industry');
+    if (want) {
+      const o = [...$('proj-ind').options].find((x) => x.value.toLowerCase() === want.toLowerCase());
+      if (o) $('proj-ind').value = o.value;
     }
 
-    const filter = () => {
-      const c = catSel?.value || 'all';
-      const i = indSel?.value || 'all';
-      const s = stSel?.value || 'all';
-      let shown = 0;
-      items.forEach((el) => {
-        const cats = (el.getAttribute('data-cats') || '').split('|');
-        const inds = (el.getAttribute('data-inds') || '').split('|');
-        const sts = (el.getAttribute('data-states') || '').split('|');
-        const ok =
-          (c === 'all' || cats.includes(c)) &&
-          (i === 'all' || inds.includes(i)) &&
-          (s === 'all' || sts.includes(s));
-        el.style.display = ok ? '' : 'none';
-        if (ok) shown++;
-      });
-      if (countEl) countEl.textContent = `Showing ${shown} project${shown === 1 ? '' : 's'}`;
+    const draw = () => {
+      const q = $('proj-q').value.trim().toLowerCase();
+      const cats = [...form.querySelectorAll('[name=cat]:checked')].map((c) => c.value);
+      const ind = $('proj-ind').value;
+      const st = $('proj-state').value;
+      const status = $('proj-status').value;
+      const has = (el, k, v) => el.dataset[k].split('|').includes(v);
+      const hits = items.filter((el) =>
+        (!q || el.dataset.text.includes(q)) &&
+        (!cats.length || cats.some((c) => has(el, 'cats', c))) &&
+        (!ind || has(el, 'inds', ind)) &&
+        (!st || has(el, 'states', st)) &&
+        (!status || el.dataset.status === status));
+      const show = new Set(hits.slice(0, limit));
+      items.forEach((el) => (el.hidden = !show.has(el)));
+      $('proj-more').hidden = hits.length <= limit;
+      $('proj-count').textContent = `${hits.length} projects found`;
     };
-
-    catSel?.addEventListener('change', filter);
-    indSel?.addEventListener('change', filter);
-    stSel?.addEventListener('change', filter);
-    if (qInd) filter();
+    const again = () => { limit = 10; draw(); };
+    form.addEventListener('input', again);
+    form.addEventListener('submit', (e) => e.preventDefault());
+    form.addEventListener('reset', () => setTimeout(again));
+    $('proj-more').addEventListener('click', () => { limit += 10; draw(); });
+    draw();
   })();
 </script>

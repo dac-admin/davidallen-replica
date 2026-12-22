@@ -2,7 +2,6 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
 import DriveImage from '@/components/DriveImage.astro';
-import CtaBand from '@/components/CtaBand.astro';
 import { getAwards, type AwardItem } from '@/lib/siteData';
 
 export function getStaticPaths() {
@@ -73,8 +72,6 @@ const bodyParagraphs = award.paragraphs.filter((p) => !/^See Project:/i.test(p))
       )}
     </div>
   </section>
-
-  <CtaBand />
 </BaseLayout>
 
 <style>

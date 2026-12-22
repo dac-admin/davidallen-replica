@@ -10,13 +10,11 @@ const menuColumns = [
       { label: 'Awards', href: '/awards/' },
       { label: 'Testimonials', href: '/testimonials/' },
       { label: 'Compliance Data', href: '/compliance-data/' },
-      { label: 'History', href: '/history/' },
     ],
   },
   {
     heading: 'Our Services',
     links: [
-      { label: 'Our Services', href: '/our-work/' },
       { label: 'Terrazzo', href: '/terrazzo/' },
       { label: 'Tile', href: '/tile/' },
       { label: 'Stone', href: '/stone/' },
@@ -28,29 +26,31 @@ const menuColumns = [
   {
     heading: 'Project Gallery',
     links: [
-      { label: 'All Projects', href: '/projects/' },
       { label: 'Terrazzo', href: '/category/terrazzo/' },
       { label: 'Tile', href: '/category/tile/' },
       { label: 'Stone', href: '/category/stone/' },
       { label: 'Underlayment', href: '/category/underlayment/' },
       { label: 'Carpet & Resilient Flooring', href: '/category/carpet-resilient-flooring/' },
       { label: 'Polished Concrete', href: '/category/polished-concrete/' },
-      { label: 'Industries Served', href: '/industries/' },
-      { label: 'Projects by State', href: '/states/' },
     ],
   },
   {
     heading: 'Contact Us',
     links: [
-      { label: 'Contact Us', href: '/contact-us/' },
       { label: 'Office Locations', href: '/office-locations/' },
-      { label: 'Estimates & Bidding', href: '/estimates-bidding/' },
-      { label: 'Careers', href: '/careers/' },
-      { label: 'Resources', href: '/resources/' },
-      { label: 'Blog & Insights', href: '/category/blog/' },
       { label: 'Company News', href: '/category/company-news/' },
+      { label: 'Resources', href: '/resources/' },
+      { label: 'Careers', href: '/careers/' },
+      { label: 'Estimates & Bidding', href: '/estimates-bidding/' },
     ],
   },
+];
+
+const workLinks = [
+  { label: 'Project Gallery', href: '/projects/' },
+  { label: 'Industries Served', href: '/industries/' },
+  { label: 'Projects by State', href: '/states/' },
+  { label: 'See All Services', href: '/our-work/' },
 ];
 ---
 
@@ -79,7 +79,7 @@ const menuColumns = [
         aria-expanded="false"
         aria-controls="dac-search-overlay"
       >
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <svg class="site-header__search-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <circle cx="11" cy="11" r="8" />
           <line x1="21" y1="21" x2="16.65" y2="16.65" />
         </svg>
@@ -93,7 +93,7 @@ const menuColumns = [
         aria-expanded="false"
         aria-controls="dac-menu-overlay"
       >
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true">
           <line x1="3" y1="6" x2="21" y2="6" />
           <line x1="3" y1="12" x2="21" y2="12" />
           <line x1="3" y1="18" x2="21" y2="18" />
@@ -166,15 +166,13 @@ const menuColumns = [
       ))}
     </div>
 
-    <div class="menu-overlay__footer">
-      <div>
-        <strong>Corporate Headquarters:</strong> 150 Rush Street, Raleigh, NC 27603
-      </div>
-      <div class="menu-overlay__contact">
-        <a href="tel:9198217100">(919) 821-7100</a>
-        <span aria-hidden="true">&bull;</span>
-        <a href="mailto:info@davidallen.com">info@davidallen.com</a>
-      </div>
+    <div class="menu-overlay__col menu-overlay__work">
+      <h2 class="menu-overlay__heading">Our Work</h2>
+      <ul>
+        {workLinks.map((link) => (
+          <li><a href={link.href}>{link.label}</a></li>
+        ))}
+      </ul>
     </div>
   </div>
 </div>
@@ -186,7 +184,7 @@ const menuColumns = [
     left: 0;
     right: 0;
     z-index: 200;
-    background: linear-gradient(180deg, rgba(10, 28, 56, 0.55) 0%, rgba(10, 28, 56, 0) 100%);
+    background: transparent;
     height: var(--header-height);
     display: flex;
     align-items: center;
@@ -194,13 +192,12 @@ const menuColumns = [
   }
 
   .site-header.is-scrolled {
-    background: rgba(19, 87, 170, 0.97);
-    box-shadow: 0 2px 14px rgba(0, 0, 0, 0.18);
+    background: var(--dac-blue);
   }
 
   .site-header__inner {
     width: 100%;
-    padding-inline: clamp(1.25rem, 3.2vw, 2.75rem);
+    padding-inline: 20px 48px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -214,15 +211,19 @@ const menuColumns = [
   }
 
   .site-header__logo :global(img.site-header__logo-img) {
-    height: 44px;
-    width: auto;
+    width: 490px;
+    height: auto;
     object-fit: contain;
   }
 
   .site-header__actions {
     display: flex;
     align-items: center;
-    gap: 1.25rem;
+    gap: 58px;
+  }
+
+  .site-header__search-icon {
+    color: var(--dac-blue-light);
   }
 
   .site-header__icon-btn {
@@ -318,84 +319,81 @@ const menuColumns = [
     position: fixed;
     inset: 0;
     z-index: 1000;
-    background: rgba(19, 87, 170, 0.98);
+    background: var(--dac-blue);
     color: var(--dac-white);
     overflow-y: auto;
-    padding-block: 1.5rem 3rem;
+    padding-block: clamp(80px, 21vh, 195px) 3rem;
   }
 
   .menu-overlay[hidden] { display: none; }
 
   .menu-overlay__top {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding-bottom: 2rem;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
-    margin-bottom: 2.75rem;
+    margin-bottom: 40px;
+  }
+
+  .menu-overlay__top .overlay-close {
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    border: 0;
   }
 
   .menu-overlay__grid {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 2.25rem;
+    grid-template-columns: 220px 242px 242px 220px;
   }
 
   .menu-overlay__heading {
     font-family: var(--font-serif);
     font-weight: 400;
-    font-size: 1.25rem;
-    color: #9AD5F5; /* WCAG AA 5.4:1 on #1357AA matching sky-blue brand accent */
-    margin-bottom: 1.1rem;
-    padding-bottom: 0.5rem;
-    border-bottom: 2px solid rgba(154, 213, 245, 0.35);
+    font-size: 20px;
+    line-height: 26px;
+    color: #6fc0ea; /* a step lighter than the original's #43a6d9 so it stays readable on blue */
+    margin: 0 0 20px;
   }
 
   .menu-overlay__col ul {
     list-style: none;
     padding: 0;
     margin: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 0.65rem;
+  }
+
+  .menu-overlay__col li {
+    padding: 14px 24px 14px 4px;
   }
 
   .menu-overlay__col a {
+    display: block;
     color: var(--dac-white);
-    font-size: 1.02rem;
+    font-size: 20px;
+    line-height: 20px;
     font-weight: 400;
   }
 
   .menu-overlay__col a:hover {
-    color: #9AD5F5;
-    text-decoration: underline;
-    text-underline-offset: 4px;
+    color: #6fc0ea;
   }
 
-  .menu-overlay__footer {
-    margin-top: 3.25rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.18);
+  .menu-overlay__work {
+    margin-top: 45px;
+  }
+
+  .menu-overlay__work ul {
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 1rem;
-    font-size: 0.9375rem;
-    color: rgba(255, 255, 255, 0.9);
   }
 
-  .menu-overlay__contact {
-    display: flex;
-    gap: 0.75rem;
-    align-items: center;
-  }
-
-  .menu-overlay__contact a {
-    color: var(--dac-white);
-    font-weight: 600;
+  .menu-overlay__top .site-header__logo :global(img.site-header__logo-img) {
+    width: 500px;
   }
 
   @media (max-width: 960px) {
+    .site-header__logo :global(img.site-header__logo-img) {
+      width: 380px;
+    }
+    .site-header__actions {
+      gap: 1.25rem;
+    }
     .menu-overlay__grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -407,12 +405,14 @@ const menuColumns = [
     }
     .site-header__inner {
       gap: 1rem;
+      padding-inline: 20px;
     }
     .site-header__logo {
       flex: 0 1 278px;
       min-width: 0;
     }
-    .site-header__logo :global(img.site-header__logo-img) {
+    .site-header__logo :global(img.site-header__logo-img),
+    .menu-overlay__top .site-header__logo :global(img.site-header__logo-img) {
       width: 100%;
       height: auto;
     }

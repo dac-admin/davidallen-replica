@@ -1,0 +1,6273 @@
+{
+ "terrazzo": {
+  "hero": {
+   "title": "Commercial Terrazzo Flooring",
+   "img": "https://davidallen.com/wp-content/uploads/2026/05/GOAA.jpg"
+  },
+  "rows": [
+   {
+    "bg": null,
+    "img": "",
+    "chevron": true,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 638,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Industry leader in terrazzo craftsmanship",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>David Allen Company’s Terrazzo Teams have won 75 percent more National Terrazzo and Mosaic Honor Awards for quality installations than all the other terrazzo contractors in the Southeast combined. Our Terrazzo department has installed more than 50 million square feet of terrazzo. We are a turnkey operation of expert technicians and staff.</p> <p>Terrazzo has become one of the most innovative flooring options as well as one of the most cost effective, balancing the initial installation investment with these factors:</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      },
+      {
+       "w": 462,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "New &amp; Noteworthy",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "post",
+         "slug": "caesars-virginia"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/noun-maintenance-cost-4564959.svg",
+         "small": true
+        },
+        {
+         "t": "heading",
+         "html": "Lowest annual maintenance costs",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/noun-durable-5587722.svg",
+         "small": true
+        },
+        {
+         "t": "heading",
+         "html": "Greatest life expectancy",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/noun-low-cost-6772829.svg",
+         "small": true
+        },
+        {
+         "t": "heading",
+         "html": "Lowest cumulative cost",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/noun-unlimited-5164312.svg",
+         "small": true
+        },
+        {
+         "t": "heading",
+         "html": "Unlimited design &amp; color",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/U.S._Green_Building_Council_logo.svg.png",
+         "small": true
+        },
+        {
+         "t": "heading",
+         "html": "U.S. Green Building Council",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 638,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "What is terrazzo flooring?",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Terrazzo is a composite surface rather than a manufactured product. Decorative chips, typically marble, quartz, granite, or recycled glass, are mixed into a binder, poured over a prepared concrete slab, and then ground and polished until the chips are exposed in a smooth, uniform surface.</p> <p>Because it is poured in place, terrazzo has no seams and no grout joints. That single characteristic drives most of its advantages: there is nowhere for dirt to collect, nothing to re-grout, and no tile edges to chip or lift.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      },
+      {
+       "w": 462,
+       "bg": null,
+       "kids": [
+        {
+         "t": "caps",
+         "html": "Benefits of terrazzo flooring"
+        },
+        {
+         "cols": [
+          {
+           "w": 240,
+           "bg": null,
+           "kids": [
+            {
+             "t": "icon",
+             "icon": "check",
+             "html": "Lifespan"
+            },
+            {
+             "t": "icon",
+             "icon": "check",
+             "html": "Low Maintenance"
+            },
+            {
+             "t": "icon",
+             "icon": "check",
+             "html": "Lowest Lifetime Cost"
+            }
+           ]
+          },
+          {
+           "w": 217,
+           "bg": null,
+           "kids": [
+            {
+             "t": "icon",
+             "icon": "check",
+             "html": "Design Range"
+            },
+            {
+             "t": "icon",
+             "icon": "check",
+             "html": "Sustainability"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Types of terrazzo systems",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Terrazzo is not one product. The industry recognizes several systems, and the right one depends on the building.</p>   <table><thead><tr><th>System</th> <th>Binder</th> <th>Typical use</th></tr></thead> <tbody><tr><td>Epoxy terrazzo</td> <td>Epoxy resin</td> <td>Most interior commercial floors</td></tr> <tr><td>Sand cushion</td> <td>Cement</td> <td>Interior floors needing movement isolation</td></tr> <tr><td>Bonded</td> <td>Cement</td> <td>Interior areas with greater recess depth</td></tr> <tr><td>Monolithic</td> <td>Cement</td> <td>Direct application over favorable slabs</td></tr> <tr><td>Polyacrylate</td> <td>Polymer-modified cement</td> <td>Thinner cement-based applications</td></tr> <tr><td>Rustic</td> <td>Cement</td> <td>Exterior, textured non-ground finish</td></tr></tbody></table>   <p><b>Cement-based systems</b> remain the right answer for exterior work and specific structural conditions. Epoxy is sensitive to ultraviolet light and generally unsuitable outdoors, while cement-based rustic terrazzo performs well outside.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "blue",
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Where terrazzo flooring is used",
+         "size": 35.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Terrazzo is specified where floors take heavy traffic for decades:</p>",
+         "size": 20.0,
+         "center": true
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Airports and Transit Hubs",
+             "html": "<p>Where floors carry constant traffic and wheeled luggage across large open spans</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2026/11/noun_Transportation_7860726_43A6D9_@512.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Hospitals and Healthcare Facilities",
+             "html": "<p>Where floors face constant traffic and aggressive cleaning protocols</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2026/11/noun_Hospital_8444057_43A6D9_@512.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Schools, Colleges, and Universities",
+             "html": "<p>Where a floor must outlast generations of students</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2026/11/noun_School_7947478_43A6D9_@512.png"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Courthouses and Government Buildings",
+             "html": "<p>Where long service life justifies the upfront investment</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2026/11/noun_School_8496818_43A6D9_@512.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Museums, Hotels, and Convention Centers",
+             "html": "<p>Where design carries as much weight as durability</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2026/11/noun_Hotel_8388270_43A6D9_@512.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "https://davidallen.com/wp-content/uploads/2025/03/slideshow-1-terrazzo-1920-web-2.jpg",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 539,
+       "bg": null,
+       "kids": []
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "What terrazzo<br>flooring costs",
+         "size": 45.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Terrazzo pricing is project-specific. The main drivers are the system chosen, the total square footage, the complexity of the design, the condition of the concrete substrate, and the logistics of the site. Larger floors generally see a lower cost per square foot, since mobilization spreads across more area. Custom logos, exotic aggregates, and extensive slab preparation add to the figure. Against finishes that require periodic replacement</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "caps",
+         "html": "How terrazzo is installed"
+        },
+        {
+         "t": "text",
+         "html": "<p>A commercial terrazzo installation follows a clear sequence. Each stage sets up the next, which is why installation quality determines how a terrazzo floor performs over its life.</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "cols": [
+          {
+           "w": 275,
+           "bg": null,
+           "kids": [
+            {
+             "t": "text",
+             "html": "<ol><li>Slab preparation</li> <li>Crack treatment</li> <li>Divider strip placement</li> <li>Mixing and pouring</li></ol>",
+             "size": 14.0,
+             "center": false
+            }
+           ]
+          },
+          {
+           "w": 275,
+           "bg": null,
+           "kids": [
+            {
+             "t": "text",
+             "html": "<ol><li>Grinding</li> <li>Grouting</li> <li>Final polishing &amp; sealing</li></ol>",
+             "size": 14.0,
+             "center": false
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 275,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Terrazzo design options",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 825,
+       "bg": null,
+       "kids": [
+        {
+         "t": "text",
+         "html": "<p>Design happens on several layers at once. The matrix can be tinted across a wide range in epoxy systems. The aggregate carries much of the character, with standard chips producing a finer look and larger Venetian chips creating bolder movement. Divider strips in zinc, brass, or colored plastic define fields, borders, and patterns. And because terrazzo is poured in place, logos, medallions, seals, and wayfinding can be built directly into the floor as a permanent part of the surface.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "blue",
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "cols": [
+          {
+           "w": 781,
+           "bg": null,
+           "kids": [
+            {
+             "t": "heading",
+             "html": "Noteworthy Terrazzo Projects",
+             "size": 45.0,
+             "center": false,
+             "red": false,
+             "bar": false
+            }
+           ]
+          },
+          {
+           "w": 308,
+           "bg": null,
+           "kids": [
+            {
+             "t": "button",
+             "href": "/category/terrazzo/",
+             "label": "All Terrazzo Projects"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "text",
+         "html": "<p>As a recognized industry leader in terrazzo craftsmanship, David Allen Company consistently delivers award-winning installations that set the standard for innovation, sustainability, and design excellence. Our expertise ensures your project achieves both stunning aesthetics and enduring quality.</p>",
+         "size": 20.0,
+         "center": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "post",
+             "slug": "will-rogers-airport"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "post",
+             "slug": "atlantic-restaurant-at-universal-studios"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "post",
+             "slug": "oak-and-star-tavern-at-universal-studios"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": false,
+    "wide": true,
+    "groups": [
+     [
+      {
+       "w": 710,
+       "bg": "gray",
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Terrazzo: A Performing Art",
+         "size": 32.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Learn more about and watch our epoxy terrazzo process (shotblasting, filling &amp; sealing cracks, final floor prep, mixing &amp; pouring, grinding, grouting) and see how our awesome crew installed the floor at NC State College of Design Kamphoefner Hall's Allred Gallery in Raleigh, NC.</p>",
+         "size": 18.0,
+         "center": false
+        }
+       ]
+      },
+      {
+       "w": 710,
+       "bg": null,
+       "kids": [
+        {
+         "t": "video",
+         "id": "eJyjjXr8oCY",
+         "img": "https://davidallen.com/wp-content/uploads/2025/01/David-Allen-Company-Installers.png"
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": false,
+    "wide": true,
+    "groups": [
+     [
+      {
+       "w": 710,
+       "bg": "gray",
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Epoxy Terrazzo Installation",
+         "size": 32.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>We go behind the scenes on the design and installation of the terrazzo floor at NC State College of Design Kamphoefner Hall's Allred Gallery in Raleigh, NC.</p>",
+         "size": 18.0,
+         "center": false
+        },
+        {
+         "t": "button",
+         "href": "/projects/",
+         "label": "See the finished project"
+        }
+       ]
+      },
+      {
+       "w": 710,
+       "bg": null,
+       "kids": [
+        {
+         "t": "video",
+         "id": "ax_zm7592Ko",
+         "img": "https://davidallen.com/wp-content/uploads/2025/03/slideshow-1-terrazzo-1920-web-4.jpg"
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "gray",
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Terrazzo Flooring FAQs",
+         "size": 32.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Explore our frequently asked questions about terrazzo flooring, including its composition, benefits, installation process, and why David Allen Company is your trusted choice for exceptional terrazzo craftsmanship.</p>",
+         "size": 18.0,
+         "center": true
+        },
+        {
+         "cols": [
+          {
+           "w": 550,
+           "bg": null,
+           "kids": [
+            {
+             "t": "photo",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/slideshow-1-terrazzo-1920-web-1.jpg",
+             "small": false
+            }
+           ]
+          },
+          {
+           "w": 550,
+           "bg": null,
+           "kids": [
+            {
+             "t": "accordion",
+             "items": [
+              {
+               "q": "What is terrazzo?",
+               "a": "<p>Terrazzo is a versatile, composite flooring material made from a mixture of marble, quartz, granite, or glass chips embedded in a cementitious or epoxy binder. Known for its durability, aesthetic versatility, and ease of maintenance, terrazzo offers unique design possibilities for commercial spaces.</p>"
+              },
+              {
+               "q": "What are the benefits of terrazzo flooring?",
+               "a": "<ul><li><strong>Durability:</strong> Exceptionally long-lasting and resistant to high foot traffic.</li> <li><strong>Sustainability:</strong> Eco-friendly, often utilizing recycled materials.</li> <li><strong>Low Maintenance:</strong> Easy to clean and maintain, reducing long-term costs.</li> <li><strong>Design Versatility:</strong> Unlimited color options and patterns, enabling custom designs.</li></ul>"
+              },
+              {
+               "q": "Why choose David Allen Company for terrazzo?",
+               "a": "<p>David Allen Company is an industry leader with decades of experience delivering award-winning terrazzo installations. Our expert craftsmen combine innovative techniques with traditional skills to create floors that enhance architectural aesthetics and offer enduring value.</p>"
+              },
+              {
+               "q": "Where do you usually apply terrazzo?",
+               "a": "<ul><li>Airports and transportation hubs</li> <li>Hospitals and healthcare facilities</li> <li>Educational institutions</li> <li>Commercial offices and retail spaces</li> <li>Hospitality and entertainment venues</li></ul>"
+              },
+              {
+               "q": "What's the terrazzo installation process like?",
+               "a": "<p>At David Allen Company, each terrazzo installation undergoes meticulous planning, precise substrate preparation, expert pouring and grinding, and professional sealing, resulting in flawless, long-lasting flooring.</p>"
+              },
+              {
+               "q": "How long does terrazzo flooring last?",
+               "a": "<p>Terrazzo commonly lasts the life of the building. Floors installed a century ago remain in service, and terrazzo can be repaired and re-polished rather than replaced.</p>"
+              },
+              {
+               "q": "Is terrazzo flooring expensive?",
+               "a": "<p>Terrazzo has a higher installed cost than most floor finishes, but because it avoids replacement cycles and needs little maintenance, it often carries the lowest total cost over the life of a building.</p>"
+              },
+              {
+               "q": "What is the difference between epoxy and cementitious terrazzo?",
+               "a": "<p>Epoxy is a thin-set resin system used for most interior commercial floors, offering the widest color range and lowest maintenance. Cement-based systems are thicker and suited to exterior work and specific structural conditions.</p>"
+              },
+              {
+               "q": "Can terrazzo be installed outdoors?",
+               "a": "<p>Cement-based systems, particularly rustic terrazzo, are used outdoors. Epoxy terrazzo is sensitive to ultraviolet light and generally not suitable for exterior applications.</p>"
+              },
+              {
+               "q": "Is terrazzo slippery?",
+               "a": "<p>The terrazzo surface itself is not inherently slippery. Slip resistance depends on the finish and sealer specified for the project rather than on terrazzo itself. It is specified to suit the conditions of the space.</p>"
+              },
+              {
+               "q": "Can terrazzo be repaired?",
+               "a": "<p>Yes. Minor damage can be repaired and the floor ground and re-polished to restore its original appearance, even decades after installation.</p>"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 297,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "National Terrazzo &amp; Mosaic Association",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 462,
+       "bg": null,
+       "kids": [
+        {
+         "t": "text",
+         "html": "<p>David Allen Company has won more Honor Awards from the National Terrazzo and Mosaic Association (NTMA) for Quality Workmanship than all the other Terrazzo contractors in the Southeastern United States combined!</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      },
+      {
+       "w": 319,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/03/NTMA_logo-100_color-horiz.png",
+         "small": false
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "gray",
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Explore our other services",
+         "size": 35.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/tile/\">Tile Applications</a>",
+             "html": "<p>Expert ceramic, porcelain, mosaic, and glass tile installations.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-tiles-4137564-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/stone/\">Stone Fabrication</a>",
+             "html": "<p>Natural stone fabrication for timeless floors and facades.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-marble-7236068-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/underlayment/\">Underlayment Solutions</a>",
+             "html": "<p>Robust flooring underlayments ensuring long-term performance and stability.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-floor-5455862-43A6D8.png"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/carpet-resilient-flooring/\">Carpet &amp; Resilient Flooring</a>",
+             "html": "<p>Quality carpet and resilient flooring balancing comfort and functionality.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-carpet-mat-roll-5089935-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/polished-concrete/\">Polished Concrete</a>",
+             "html": "<p>Durable, abrasion-resistant polished concrete for commercial flooring needs.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-shiny-4262607-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Artistic &amp; Creative Services",
+             "html": "<p>Custom, precision-cut stone and tile designs enhancing any space.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-mosaic-17953-43A6D9.png"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "tile": {
+  "hero": {
+   "title": "Commercial Tile Installation",
+   "img": "https://davidallen.com/wp-content/uploads/2025/07/DSCF3236.jpg"
+  },
+  "rows": [
+   {
+    "bg": null,
+    "img": "",
+    "chevron": true,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 638,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Precision in Every Tile Installation",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Commercial tile flooring offers lower lifecycle costs than carpets, linoleum, and vinyl tiles, providing a durable, attractive, and cost-effective solution. David Allen Company, a trusted leader in tile installation, has expertly completed over 50 million square feet of tile projects across diverse sectors, including healthcare, hospitality, education, commercial, retail, and transportation.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      },
+      {
+       "w": 462,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "New &amp; Noteworthy",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "post",
+         "slug": "caesars-virginia"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/noun-durable-5587722.svg",
+         "small": true
+        },
+        {
+         "t": "heading",
+         "html": "Highly <br> Durable",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/noun-maintenance-cost-4564959.svg",
+         "small": true
+        },
+        {
+         "t": "heading",
+         "html": "Low Maintenance",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/design-versatility.png",
+         "small": false
+        },
+        {
+         "t": "heading",
+         "html": "Design Versatility",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/cost-effective.png",
+         "small": false
+        },
+        {
+         "t": "heading",
+         "html": "Highly Cost-Effective",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/eco-friendly.png",
+         "small": false
+        },
+        {
+         "t": "heading",
+         "html": "Naturally Eco-Friendly",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "https://davidallen.com/wp-content/uploads/2025/12/Arlo-Hotel-Bathroom.jpg",
+    "chevron": false,
+    "wide": true,
+    "groups": [
+     [
+      {
+       "w": 629,
+       "bg": null,
+       "kids": []
+      },
+      {
+       "w": 642,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Expert Tile<br>Installation services.",
+         "size": 45.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>With over 50 million square feet of tile installed, David Allen Company provides expert installation across various sectors, including healthcare, hospitality, education, commercial, retail, and transportation.</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "cols": [
+          {
+           "w": 315,
+           "bg": null,
+           "kids": [
+            {
+             "t": "checks",
+             "items": [
+              "Ceramic Tile &amp; Patterns",
+              "Porcelain Tile",
+              "Floor &amp; Wall Tiles",
+              "Quarry &amp; Saltillo Tile",
+              "Pavers",
+              "Mosaics",
+              "Glass"
+             ]
+            }
+           ]
+          },
+          {
+           "w": 321,
+           "bg": null,
+           "kids": [
+            {
+             "t": "checks",
+             "items": [
+              "Cut Stone Tile",
+              "Slate",
+              "Flagstone",
+              "Glazed Wall &amp; Counter",
+              "Custom Specialty Tiles",
+              "Restoration"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": true,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 657,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Proven Value &amp; Lasting Beauty",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Numerous studies highlight tile flooring as a smart, sustainable investment that outperforms other flooring materials in terms of durability and lifecycle costs. Commercial tile consistently demonstrates lower long-term maintenance expenses compared to options like carpet, linoleum, and vinyl tile, making it the ideal choice for beautiful spaces that need to stand the test of time.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      },
+      {
+       "w": 475,
+       "bg": null,
+       "kids": [
+        {
+         "t": "caps",
+         "html": "Forty-Year Cost / Life Cycle Comparison"
+        },
+        {
+         "cols": [
+          {
+           "w": 247,
+           "bg": null,
+           "kids": [
+            {
+             "t": "uabb-price-list",
+             "items": [
+              {
+               "q": "Sheet Vinyl",
+               "a": "$74"
+              },
+              {
+               "q": "Carpet",
+               "a": "$72"
+              },
+              {
+               "q": "Vinyl Tile",
+               "a": "$63"
+              },
+              {
+               "q": "Porcelain Tile",
+               "a": "$54"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "w": 223,
+           "bg": null,
+           "kids": [
+            {
+             "t": "uabb-price-list",
+             "items": [
+              {
+               "q": "Quarry Tile",
+               "a": "$52"
+              },
+              {
+               "q": "Cement Terrazzo",
+               "a": "$28"
+              },
+              {
+               "q": "Epoxy Terrazzo",
+               "a": "$27"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "blue",
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 638,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Slip resistance is a specification requirement",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>In commercial buildings, slip resistance is not a preference. It is a safety and liability consideration that belongs in the specification.</p> <p>The measure is dynamic coefficient of friction, commonly shortened to DCOF. Tile manufacturers publish DCOF ratings for their products, along with classifications indicating the conditions a given tile is suited to. Those ratings are what a specification should be written against.</p> <p>For a specifier this matters in a practical way. A tile that performs well in a dry retail aisle may be the wrong choice for an entry vestibule, a locker room, or a commercial kitchen. Matching the classification to the actual conditions of each space is part of getting a commercial tile specification right.</p>",
+         "size": 18.0,
+         "center": false
+        }
+       ]
+      },
+      {
+       "w": 462,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/07/imgi_5_redhat-web-4.jpg",
+         "small": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Life cycle cost",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Tile's economic argument is the one the Forty-Year Cost comparison already makes: the installed price is only part of the cost. Commercial tile is repairable in sections rather than replaced wholesale, it does not require replacement cycles the way carpet and resilient flooring do, and its maintenance is routine cleaning rather than a stripping and refinishing regimen.</p> <p>Facility planners weigh finishes on life cycle cost, the total cost of owning a floor across its service life rather than its purchase price. Against finishes that require periodic replacement, a durable tile installation compares well.</p> <p>Grout is the honest caveat. Tile has grout joints, which require periodic maintenance in a way that seamless finishes such as terrazzo do not. In heavy wet areas or spaces with aggressive cleaning protocols, that difference is worth weighing during design.</p>",
+         "size": 18.0,
+         "center": false
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Why commercial tile installations fail",
+         "size": 35.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Commercial tile problems are rarely product failures. They are installation failures: cracked tile over an unprepared slab, hollow spots from inadequate mortar coverage, uneven edges on large-format tile, or missing movement joints.</p> <p>Three areas cause most commercial tile failures:</p>",
+         "size": 20.0,
+         "center": true
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": "blue",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Substrate Flatness",
+             "html": "<p>Large-format tile requires a flatter substrate than smaller tile. A slab within tolerance for one may be out of tolerance for the other, and correcting it after the fact is expensive.</p>",
+             "img": ""
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": "blue",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Movement Joints",
+             "html": "<p>Tile and the structure beneath it expand and contract at different rates. Without properly placed movement joints, that stress has nowhere to go and the tile cracks or comes loose.</p>",
+             "img": ""
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": "blue",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Moisture",
+             "html": "<p>Slabs that have not been tested for moisture vapor emission can compromise setting materials and bond. Testing before installation is far cheaper than remediation after.</p>",
+             "img": ""
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "https://davidallen.com/wp-content/uploads/2025/09/imgi_3_dukeperkins-web-3.jpg",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 616,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Where your commercial tile<br>performs best.",
+         "size": 45.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>The difference between a tile floor that performs for decades and one that needs remediation in three years is almost entirely in the preparation and the workmanship.</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "cols": [
+          {
+           "w": 308,
+           "bg": null,
+           "kids": [
+            {
+             "t": "pp-infolist",
+             "items": [
+              {
+               "q": "Education",
+               "a": "In restrooms, locker rooms, natatoriums, and food service"
+              },
+              {
+               "q": "Commercial &amp; Retail",
+               "a": "Throughout entries, concourses, and public circulation"
+              },
+              {
+               "q": "Transportation",
+               "a": "In terminals and public facilities that see constant traffic"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "w": 308,
+           "bg": null,
+           "kids": [
+            {
+             "t": "pp-infolist",
+             "items": [
+              {
+               "q": "Healthcare",
+               "a": "In restrooms, wet areas, and support spaces where cleanability and moisture resistance matter"
+              },
+              {
+               "q": "Hospitality",
+               "a": "Across lobbies, guest bathrooms, spa and pool areas, and feature walls"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "w": 484,
+       "bg": null,
+       "kids": []
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "blue",
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "cols": [
+          {
+           "w": 781,
+           "bg": null,
+           "kids": [
+            {
+             "t": "heading",
+             "html": "Noteworthy Tile Projects",
+             "size": 45.0,
+             "center": false,
+             "red": false,
+             "bar": false
+            }
+           ]
+          },
+          {
+           "w": 308,
+           "bg": null,
+           "kids": [
+            {
+             "t": "button",
+             "href": "/category/tile/",
+             "label": "All Tile Projects"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "text",
+         "html": "<p>As a recognized industry leader in tile craftsmanship, David Allen Company consistently delivers award-winning installations that set the standard for innovation, sustainability, and design excellence. Our expertise ensures your project achieves both stunning aesthetics and enduring quality.</p>",
+         "size": 20.0,
+         "center": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "post",
+             "slug": "suntrust-park-atlanta-braves-stadium"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "post",
+             "slug": "rex-heart-vascular-hospital"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "post",
+             "slug": "atlantic-restaurant-at-universal-studios"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "gray",
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Tile Flooring FAQs",
+         "size": 32.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Considering tile flooring for your project? Explore our most frequently asked questions to learn about the tile materials we offer, sectors we serve, and the long-term advantages that make tile a durable and cost-effective choice for any commercial space.</p>",
+         "size": 18.0,
+         "center": true
+        },
+        {
+         "cols": [
+          {
+           "w": 550,
+           "bg": null,
+           "kids": [
+            {
+             "t": "photo",
+             "img": "https://davidallen.com/wp-content/uploads/2025/01/slideshow-1-tile-1920-web-2.jpg",
+             "small": false
+            }
+           ]
+          },
+          {
+           "w": 550,
+           "bg": null,
+           "kids": [
+            {
+             "t": "accordion",
+             "items": [
+              {
+               "q": "What types of tile materials do you install?",
+               "a": "<p>We install ceramic, porcelain, natural stone, glass, and custom specialty tiles.</p>"
+              },
+              {
+               "q": "In which sectors do you provide tile installation services?",
+               "a": "<p>Our services span healthcare, hospitality, education, commercial, retail, and transportation sectors.</p>"
+              },
+              {
+               "q": "How does tile flooring compare in terms of long-term cost?",
+               "a": "<p>Tile flooring offers a lower life-cycle cost due to its durability and low maintenance requirements.</p>"
+              },
+              {
+               "q": "What is DCOF and why does it matter for commercial tile?",
+               "a": "<p>DCOF is dynamic coefficient of friction, the measure of a floor's slip resistance. Tile manufacturers publish DCOF ratings and classifications indicating the conditions a product is suited to. Matching that rating to the actual conditions of each space is part of a sound commercial specification.\"</p>"
+              },
+              {
+               "q": "Why does commercial tile crack or come loose?",
+               "a": "<p>Most failures trace to installation rather than the tile: substrates that are out of flatness tolerance, inadequate mortar coverage, missing or poorly placed movement joints, or moisture in the slab that was never tested for.</p>"
+              },
+              {
+               "q": "What are movement joints and why does tile need them?",
+               "a": "<p>Movement joints allow the tile and the structure beneath it to expand and contract at different rates without transferring stress into the tile. Without them, that stress causes cracking or debonding.</p>"
+              },
+              {
+               "q": "Can commercial tile be repaired without replacing the whole floor?",
+               "a": "<p>Yes. Damaged tile can typically be removed and replaced in sections, which is one of tile's practical advantages over sheet materials in long-term commercial use.</p>"
+              },
+              {
+               "q": "What is the best tile for commercial floors?",
+               "a": "<p>Porcelain is the most common choice for commercial floor applications because of its density, low absorption, and durability under heavy traffic. The right selection also depends on the slip resistance required and the moisture conditions of each space.</p>"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Explore our other services",
+         "size": 35.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/terrazzo/\">Terrazzo Installations</a>",
+             "html": "<p>Stunning terrazzo flooring combining artistry, durability, and sustainability.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-terrazzo-5961957-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/stone/\">Stone Fabrication</a>",
+             "html": "<p>Natural stone fabrication for timeless floors and facades.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-marble-7236068-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/underlayment/\">Underlayment Solutions</a>",
+             "html": "<p>Robust flooring underlayments ensuring long-term performance and stability.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-floor-5455862-43A6D8.png"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/carpet-resilient-flooring/\">Carpet &amp; Resilient Flooring</a>",
+             "html": "<p>Quality carpet and resilient flooring balancing comfort and functionality.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-carpet-mat-roll-5089935-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/polished-concrete/\">Polished Concrete</a>",
+             "html": "<p>Durable, abrasion-resistant polished concrete for commercial flooring needs.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-shiny-4262607-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Artistic &amp; Creative Services",
+             "html": "<p>Custom, precision-cut stone and tile designs enhancing any space.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-mosaic-17953-43A6D9.png"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "stone": {
+  "hero": {
+   "title": "Stone",
+   "img": "https://davidallen.com/wp-content/uploads/2025/07/DSCF2155-1.jpg"
+  },
+  "rows": [
+   {
+    "bg": null,
+    "img": "",
+    "chevron": true,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 638,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Crafting Timeless Beauty with Precision and Passion",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>David Allen Company installs marble, granite, slate, and other premium stone materials for interior and exterior applications. With a global inventory of hand-selected stone, we help clients choose the right material for both beauty and budget.</p> <p>Our in-house fabrication team uses precision waterjet technology to create custom stone designs—from countertops and vanities to intricate floor patterns and feature walls. Every piece reflects our signature blend of craftsmanship, innovation, and attention to detail.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      },
+      {
+       "w": 462,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "New &amp; Noteworthy",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "post",
+         "slug": "caesars-virginia"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/noun-durable-5587722.svg",
+         "small": true
+        },
+        {
+         "t": "heading",
+         "html": "Timeless Durability",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/natural-beauty.png",
+         "small": false
+        },
+        {
+         "t": "heading",
+         "html": "Natural <br> Beauty",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/noun-low-cost-6772829.svg",
+         "small": true
+        },
+        {
+         "t": "heading",
+         "html": "Low Maintenance",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/eco-friendly.png",
+         "small": false
+        },
+        {
+         "t": "heading",
+         "html": "Eco-Conscious Choice",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/design-versatility.png",
+         "small": false
+        },
+        {
+         "t": "heading",
+         "html": "Design Versatility",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "https://davidallen.com/wp-content/uploads/2025/07/Kimpton-Stone-staircase.jpg",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 539,
+       "bg": null,
+       "kids": []
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Mastering stone,<br>one project at a time.",
+         "size": 45.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>David Allen Company installs high-performance stone solutions for a variety of commercial sectors, including healthcare, hospitality, transportation, retail, and education. We specialize in:</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "cols": [
+          {
+           "w": 275,
+           "bg": null,
+           "kids": [
+            {
+             "t": "checks",
+             "items": [
+              "Marble",
+              "Granite",
+              "Slate"
+             ]
+            }
+           ]
+          },
+          {
+           "w": 275,
+           "bg": null,
+           "kids": [
+            {
+             "t": "checks",
+             "items": [
+              "Limestone",
+              "Sandstone",
+              "Quartzite"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": true,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Custom Fabrication &amp; Artistic Detailing",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Our in-house fabrication team uses state-of-the-art waterjet technology to create custom-cut stone elements like:</p> <ul><li><p>Countertops and vanities</p></li> <li><p>Tub surrounds and wall panels</p></li> <li><p>Fireplace surrounds</p></li> <li><p>Base molding and stair treads</p></li> <li><p>Windowsills and decorative accents</p></li></ul> <p>These artisan-crafted pieces elevate every space with precision and detail.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "blue",
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "cols": [
+          {
+           "w": 781,
+           "bg": null,
+           "kids": [
+            {
+             "t": "heading",
+             "html": "Noteworthy Stone Projects",
+             "size": 45.0,
+             "center": false,
+             "red": false,
+             "bar": false
+            }
+           ]
+          },
+          {
+           "w": 308,
+           "bg": null,
+           "kids": [
+            {
+             "t": "button",
+             "href": "/category/stone/",
+             "label": "All Stone Projects"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "text",
+         "html": "<p>As a recognized industry leader in stone craftsmanship, David Allen Company consistently delivers award-winning installations that set the standard for innovation, sustainability, and design excellence. Our expertise ensures your project achieves both stunning aesthetics and enduring quality.</p>",
+         "size": 20.0,
+         "center": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "post",
+             "slug": "rex-heart-vascular-hospital"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "post",
+             "slug": "other-worlds-mercantile-at-universal-studios"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "post",
+             "slug": "shipyards-four-seasons"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "gray",
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Stone Flooring FAQs",
+         "size": 32.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Explore our frequently asked questions about stone flooring, including its composition, benefits, installation process, and why David Allen Company is your trusted choice for exceptional terrazzo craftsmanship.</p>",
+         "size": 18.0,
+         "center": true
+        },
+        {
+         "cols": [
+          {
+           "w": 550,
+           "bg": null,
+           "kids": [
+            {
+             "t": "photo",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/slideshow-1-terrazzo-1920-web-1.jpg",
+             "small": false
+            }
+           ]
+          },
+          {
+           "w": 550,
+           "bg": null,
+           "kids": [
+            {
+             "t": "accordion",
+             "items": [
+              {
+               "q": "What makes natural stone a good choice for commercial spaces?",
+               "a": "<p>Natural stone is incredibly durable, timeless in appearance, and low maintenance—making it ideal for high-traffic areas that need both beauty and performance.</p>"
+              },
+              {
+               "q": "How do I choose the right type of stone for my project?",
+               "a": "<p>Our team will guide you based on aesthetics, location (interior vs. exterior), durability needs, and budget. Each stone has unique characteristics suited for different applications.</p>"
+              },
+              {
+               "q": "Can David Allen Company create custom stone elements?",
+               "a": "<p>Yes. Our in-house fabrication team uses advanced waterjet technology to craft custom pieces like countertops, medallions, fireplace surrounds, and more.</p>"
+              },
+              {
+               "q": "Is natural stone sustainable?",
+               "a": "<p>Yes. Natural stone is an eco-friendly material, often locally or regionally sourced, and offers a long lifecycle, reducing the need for replacement.</p>"
+              },
+              {
+               "q": "What industries do you serve with stone installation?",
+               "a": "<p>We provide stone services across healthcare, hospitality, retail, education, transportation, and commercial sectors nationwide.</p>"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 297,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Member of the Natural Stone Institute",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 462,
+       "bg": null,
+       "kids": [
+        {
+         "t": "text",
+         "html": "<p>The <a href=\"https://www.naturalstoneinstitute.org/programs/accreditation/qualified-labor-specification-language/\">Natural Stone Institute Accreditation</a> recognizes stone fabricators and commercial contractors who meet the industry’s highest standards for quality, knowledge, and reliability. To help ensure excellence on every project, their <a href=\"https://www.naturalstoneinstitute.org/programs/accreditation/qualified-labor-specification-language/\">Quality Assurance Specification Language</a> makes it easy for specifiers to require accredited companies, reducing risk and guaranteeing expert installation.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      },
+      {
+       "w": 319,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/natural-stone-ins-logo.jpg",
+         "small": false
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "gray",
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Explore our other services",
+         "size": 35.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/terrazzo/\">Terrazzo Installations</a>",
+             "html": "<p>Stunning terrazzo flooring combining artistry, durability, and sustainability.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-terrazzo-5961957-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/tile/\">Tile Applications</a>",
+             "html": "<p>Expert ceramic, porcelain, mosaic, and glass tile installations.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-tiles-4137564-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/underlayment/\">Underlayment Solutions</a>",
+             "html": "<p>Robust flooring underlayments ensuring long-term performance and stability.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-floor-5455862-43A6D8.png"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/carpet-resilient-flooring/\">Carpet &amp; Resilient Flooring</a>",
+             "html": "<p>Quality carpet and resilient flooring balancing comfort and functionality.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-carpet-mat-roll-5089935-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/polished-concrete/\">Polished Concrete</a>",
+             "html": "<p>Durable, abrasion-resistant polished concrete for commercial flooring needs.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-shiny-4262607-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Artistic &amp; Creative Services",
+             "html": "<p>Custom, precision-cut stone and tile designs enhancing any space.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-mosaic-17953-43A6D9.png"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": null,
+           "kids": []
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": []
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "polished-concrete": {
+  "hero": {
+   "title": "Commercial Polished Concrete",
+   "img": "https://davidallen.com/wp-content/uploads/2025/03/polished-concrete-2-1920px-web-1-1.jpg"
+  },
+  "rows": [
+   {
+    "bg": null,
+    "img": "",
+    "chevron": true,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 638,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Durable. Sustainable. Beautiful.",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Polished concrete is a multi-step process that involves grinding, honing, and polishing a concrete surface to achieve a desired level of gloss and smoothness. This technique enhances the natural look of concrete, providing a sleek and modern finish that is both functional and visually appealing.</p> <p>David Allen Company enhances the natural beauty of concrete through expert polishing techniques. Our skilled craftsmen utilize the latest technologies to deliver polished concrete surfaces that are not only aesthetically pleasing but also highly durable and low-maintenance. Resistant to abrasion and impact, polished concrete is ideal for high-traffic areas across commercial, healthcare, and industrial settings. With no need for waxes or coatings, it reduces upkeep while delivering long-term performance and cost savings. Our process is environmentally friendly—free from VOCs or hazardous coatings—and offers exceptional design flexibility with options for various sheen levels, decorative stains, and custom overlays. Whether revitalizing an existing slab or finishing a new installation, we provide solutions tailored to your project’s needs.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      },
+      {
+       "w": 462,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "New &amp; Noteworthy",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "post",
+         "slug": "rosslyn-observatory"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/noun-durable-5587722.svg",
+         "small": true
+        },
+        {
+         "t": "heading",
+         "html": "Highly <br>Durable",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/noun-maintenance-cost-4564959.svg",
+         "small": true
+        },
+        {
+         "t": "heading",
+         "html": "Low Maintenance",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/noun-low-cost-6772829.svg",
+         "small": true
+        },
+        {
+         "t": "heading",
+         "html": "Lower Life-Cycle cost",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/eco-friendly.png",
+         "small": false
+        },
+        {
+         "t": "heading",
+         "html": "Eco-Conscious Choice",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/design-versatility.png",
+         "small": false
+        },
+        {
+         "t": "heading",
+         "html": "Aesthetic Versatility",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "blue",
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 638,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "What is polished concrete?",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Polished concrete is a process applied to a slab rather than a product installed over one. The existing concrete is mechanically ground, honed, and polished with progressively finer abrasives until it reaches a specified appearance, with a chemical hardener densifying the wear surface along the way.</p> <p>Nothing new is installed. The finished floor is the structure of the building, refined.</p> <p>That single characteristic drives most of what follows. There is no finish material to purchase and ship, no adhesive layer that can fail, and no replacement cycle, because the floor is refinished in place rather than torn out. It also means the concrete already in the building determines a great deal about how the finished floor will look and what it will cost.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      },
+      {
+       "w": 462,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/03/polished-concrete-3-1920px-web-1.jpg",
+         "small": false
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Polished concrete is not one finish",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Two variables define the finished appearance, and both belong in a specification. They are independent of each other, which is the single most common source of surprise on polished concrete projects.</p> <p><b>Aggregate exposure</b> describes how much of the stone in the concrete is revealed at the surface. The industry classifies it in three classes.<br></p>  <table><thead><tr><th>Class</th> <th>What the finished surface shows</th> <th>Visual character</th></tr></thead> <tbody><tr><td>A</td> <td>Mostly cement fines</td> <td>Smoothest and most uniform, closest to the slab as placed</td></tr> <tr><td>B</td> <td>Mostly fine aggregate</td> <td>Subtle speckle, salt and pepper</td></tr> <tr><td>C</td> <td>Mostly coarse aggregate</td> <td>Boldest and most stone-dominant, closer to terrazzo</td></tr></tbody></table>  <p><strong>Finished appearance,</strong> or gloss, describes how reflective the surface is. It is classified in four levels, each defined by measurable reflectivity rather than adjectives alone.</p>   <table><thead><tr><th>Level</th> <th>Name</th> <th>Appearance</th></tr></thead> <tbody><tr><td>1</td> <td>Flat, or ground</td> <td>Reflected images look flat or matte</td></tr> <tr><td>2</td> <td>Satin, or honed</td> <td>Reflected images have a satin appearance</td></tr> <tr><td>3</td> <td>Polished</td> <td>Reflected objects are identifiable but not sharp</td></tr> <tr><td>4</td> <td>Highly polished</td> <td>Reflections are sharp and crisp, close to a mirror</td></tr></tbody></table>  <p>A complete specification names both, because one does not determine the other. A highly polished floor can show almost no stone, and a heavily exposed aggregate floor can have a flat, matte finish. Both are correctly described as \"polished concrete.\"</p> <p>Specifying the process alongside the appearance level matters as well. Because the levels measure reflected light rather than the physical makeup of the floor, a specification written around gloss alone can be satisfied by a coating or a grind-and-seal finish rather than a mechanically polished slab.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "blue",
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Benefits of polished concrete",
+         "size": 35.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Lower Installed Cost",
+             "html": "<p>There is no finish material to purchase, ship, and install. The project pays for labor, equipment, and treatments.</p>",
+             "img": ""
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "No Replacement Cycle",
+             "html": "<p>The floor is refinished in place by re-polishing rather than demolished and replaced, which removes the repeated cost and disruption of tearing out flooring across a building's life.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-concrete-7255726-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Low Maintenance",
+             "html": "<p>A properly polished and densified floor needs routine cleaning rather than a stripping and waxing regimen. No wax, no sealer topcoat, no stripping.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-clean-floor-2366996-43A6D9.png"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Durability under heavy loads",
+             "html": "<p>The floor is the slab. There is no adhesive layer to fail and no tile edges to chip or lift.</p>",
+             "img": ""
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Seamless",
+             "html": "<p>No grout joints or seams means no recessed lines where soil collects.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-floor-5455862-43A6D8.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Lowest lifetime cost in the right building",
+             "html": "<p>Facility planners weigh finishes on the total cost of owning a floor rather than its purchase price, and a floor with no replacement cycle performs well in that analysis.</p>",
+             "img": ""
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "https://davidallen.com/wp-content/uploads/2025/03/polished-concrete-5-1920px-web-1.jpg",
+    "chevron": false,
+    "wide": true,
+    "groups": [
+     [
+      {
+       "w": 583,
+       "bg": null,
+       "kids": []
+      },
+      {
+       "w": 728,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Where polished concrete is used",
+         "size": 45.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Polished concrete is specified where the slab is sound and an industrial finish suits the space:</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "cols": [
+          {
+           "w": 728,
+           "bg": null,
+           "kids": [
+            {
+             "t": "icon",
+             "icon": "check",
+             "html": "<strong>Warehouses and Distribution Centers:</strong> where durability under forklift and rolling traffic is the priority"
+            },
+            {
+             "t": "icon",
+             "icon": "check",
+             "html": "<strong>Manufacturing and Industrial Facilities:</strong> where the floor takes constant abuse"
+            },
+            {
+             "t": "icon",
+             "icon": "check",
+             "html": "<strong>Retail and Showrooms:</strong> where an open industrial aesthetic suits the brand"
+            },
+            {
+             "t": "icon",
+             "icon": "check",
+             "html": "<strong>Schools, Colleges, and Universities:</strong> particularly corridors, commons, and back of house"
+            },
+            {
+             "t": "icon",
+             "icon": "check",
+             "html": "<strong>Offices and Corporate Interiors:</strong> where a minimal design is the intent"
+            },
+            {
+             "t": "icon",
+             "icon": "check",
+             "html": "<strong>Circulation and Service Areas of Buildings:</strong> specifically ones that use other finishes in their public spaces"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": true,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Where polished concrete is not the right answer",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Being straight about this is worth more than recommending it everywhere.</p> <p>Polished concrete reveals the slab, which means placement variations, trowel marks, patches, and repairs stay visible in the finished floor. When a project calls for specific brand colors, intricate patterns, or inlaid logos and wayfinding, terrazzo offers design control that polished concrete cannot match. Where a floor faces acids, solvents, or aggressive cleaning chemistry, a resinous coating is the correct answer rather than a more expensive version of the same thing. And in spaces where acoustic comfort matters more than durability, a resilient finish usually serves better.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "What drives polished concrete cost",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Five factors account for most of the variation. Because the existing concrete drives so much of the number, an accurate estimate requires someone to evaluate the actual slab rather than applying a generic figure per square foot.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 367,
+       "bg": null,
+       "kids": [
+        {
+         "t": "callout",
+         "title": "Site Conditions",
+         "html": "<p>Access, power, dust containment, occupied building phasing, and coordination with other trades all affect the total.</p>",
+         "img": ""
+        }
+       ]
+      },
+      {
+       "w": 367,
+       "bg": null,
+       "kids": [
+        {
+         "t": "callout",
+         "title": "Edge and detail work",
+         "html": "<p>Open floor plates polish efficiently. Heavily partitioned spaces with extensive edge work take considerably longer.</p>",
+         "img": ""
+        }
+       ]
+      },
+      {
+       "w": 367,
+       "bg": null,
+       "kids": [
+        {
+         "t": "callout",
+         "title": "Appearance level and aggregate exposure",
+         "html": "<p>Each additional level of refinement is another pass across the entire floor.</p>",
+         "img": ""
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "callout",
+         "title": "Square Footage",
+         "html": "<p>Larger areas carry a lower cost per square foot, since mobilizing crews, grinders, and dust collection spreads across more area.</p>",
+         "img": ""
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "callout",
+         "title": "Slab Condition",
+         "html": "<p>The largest variable, and the one with the least certainty before the work starts. Cracks, spalling, previous coatings, adhesive residue, and flatness problems all require correction first, and on a slab in poor condition that preparation can approach the cost of the polishing itself. Renovation work carries the most risk, because the slab is unknown until the existing floor comes up.</p>",
+         "img": ""
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "https://davidallen.com/wp-content/uploads/2025/01/polished-concrete-2-1920px-web-1.jpg",
+    "chevron": false,
+    "wide": true,
+    "groups": [
+     [
+      {
+       "w": 649,
+       "bg": null,
+       "kids": []
+      },
+      {
+       "w": 662,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Precision Polishing for<br>Long-Lasting Performance",
+         "size": 45.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Our team ensures each project meets the highest standards of quality and craftsmanship, delivering results that are both functional and visually striking. David Allen Company offers a comprehensive range of polished concrete services, including:</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "cols": [
+          {
+           "w": 662,
+           "bg": null,
+           "kids": [
+            {
+             "t": "icon",
+             "icon": "check",
+             "html": "<b>Ground &amp; Polished Concrete:</b> Achieving various levels of sheen and aggregate exposure."
+            },
+            {
+             "t": "icon",
+             "icon": "check",
+             "html": "<b>Stained Concrete:</b> Adding color and design elements to enhance visual appeal."
+            },
+            {
+             "t": "icon",
+             "icon": "check",
+             "html": "<b>Decorative Polished Overlays:</b> Applying decorative layers for a customized finish."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": true,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 379,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Getting the slab right before polishing",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 721,
+       "bg": null,
+       "kids": [
+        {
+         "t": "text",
+         "html": "<p>The most useful thing a project team can do is bring the polishing contractor in before the concrete is placed. That is when the concrete and polishing scopes can be coordinated, slab protection during construction can be planned, and surface repairs can be addressed on paper.</p> <p>A slab poured without the polished finish in mind can still be polished. It just costs more, and the result is less predictable.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "blue",
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "cols": [
+          {
+           "w": 715,
+           "bg": null,
+           "kids": [
+            {
+             "t": "heading",
+             "html": "Noteworthy Polished Concrete Projects",
+             "size": 45.0,
+             "center": false,
+             "red": false,
+             "bar": false
+            }
+           ]
+          },
+          {
+           "w": 374,
+           "bg": null,
+           "kids": [
+            {
+             "t": "button",
+             "href": "/category/polished-concrete/",
+             "label": "All Polished Concrete Projects"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "text",
+         "html": "<p>As a recognized industry leader in polished concrete craftsmanship, David Allen Company consistently delivers award-winning installations that set the standard for innovation, sustainability, and design excellence. Our expertise ensures your project achieves both stunning aesthetics and enduring quality.</p>",
+         "size": 20.0,
+         "center": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "post",
+             "slug": "fort-fisher-visitor-center"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "post",
+             "slug": "danny-jones-gym"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "post",
+             "slug": "cecil-airport"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": true,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1170,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Certified Installers &amp; Associations",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 390,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/ameripolish-logo-300px-web-1.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 390,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/scofield-logo-300px-web-1.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 390,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/retro-plate-logo-300px-web-1.png",
+         "small": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 585,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/concrete-polishing-council-logo.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 585,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/ascc-logo-400px-web-2.png",
+         "small": false
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "gray",
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Polished Concrete Flooring FAQs",
+         "size": 32.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Explore our frequently asked questions about polished concrete flooring, including its composition, benefits, installation process, and why David Allen Company is your trusted choice for exceptional polished concrete craftsmanship.</p>",
+         "size": 18.0,
+         "center": true
+        },
+        {
+         "cols": [
+          {
+           "w": 550,
+           "bg": null,
+           "kids": [
+            {
+             "t": "photo",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/polished-concrete-3-1920px-web-1.jpg",
+             "small": false
+            }
+           ]
+          },
+          {
+           "w": 550,
+           "bg": null,
+           "kids": [
+            {
+             "t": "accordion",
+             "items": [
+              {
+               "q": "What are the maintenance requirements for polished concrete?",
+               "a": "<p>Polished concrete is low-maintenance, requiring only regular cleaning with a neutral pH cleaner to maintain its shine and durability.</p>"
+              },
+              {
+               "q": "Can polished concrete be customized?",
+               "a": "<p>Yes, options include varying levels of sheen, decorative staining, and overlays to match your design preferences.</p>"
+              },
+              {
+               "q": "Is polished concrete suitable for high-traffic areas?",
+               "a": "<p>Absolutely. Its durability and resistance to wear make it ideal for areas with heavy foot or machinery traffic.</p>"
+              },
+              {
+               "q": "How long does polished concrete last?",
+               "a": "<p>Polished concrete lasts as long as the slab remains sound, which for most commercial buildings means decades. It is refinished in place by re-polishing rather than replaced.</p>"
+              },
+              {
+               "q": "Is polished concrete cheaper than other flooring?",
+               "a": "<p>It is generally less expensive to install than most finish flooring, because it uses the slab already in the building. Actual savings depend heavily on the condition of the existing concrete.</p>"
+              },
+              {
+               "q": "What is the difference between polished concrete and a concrete coating?",
+               "a": "<p>Polished concrete is the slab itself, mechanically ground and polished. A coating is a film applied over the slab. A coating resists chemicals that polished concrete cannot and carries any color, but it has a recoating cycle and can delaminate. Polished concrete has no applied layer to fail.</p>"
+              },
+              {
+               "q": "Can any concrete slab be polished?",
+               "a": "<p>Most can, but condition determines both the outcome and the cost. Cracks, spalling, previous coatings, and flatness problems all require correction first, and a slab in poor condition may not be a good candidate once that work is priced.</p>"
+              },
+              {
+               "q": "What appearance level should I specify?",
+               "a": "<p>Finished appearance runs from level 1 through level 4, from flat or ground through satin, polished, and highly polished. The right level depends on the space, the lighting, and how much maintenance the facility can commit to. Higher gloss shows scuffs and traffic patterns that lower gloss hides.</p>"
+              },
+              {
+               "q": "Does polished concrete need to be waxed or sealed? ",
+               "a": "<p>No. The gloss comes from mechanical polishing rather than a coating. Applying a floor finish over polished concrete turns a low-maintenance floor into one that needs stripping and recoating.</p>"
+              },
+              {
+               "q": "Is polished concrete slippery?",
+               "a": "<p>Slip resistance depends on the finish specified and the conditions of the space rather than on polished concrete itself. It should be specified deliberately, particularly at entrances and anywhere moisture is likely.</p>"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Explore our other services",
+         "size": 35.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/terrazzo/\">Terrazzo Installations</a>",
+             "html": "<p>Stunning terrazzo flooring combining artistry, durability, and sustainability.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-terrazzo-5961957-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/tile/\">Tile Applications</a>",
+             "html": "<p>Expert ceramic, porcelain, mosaic, and glass tile installations.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-tiles-4137564-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/stone/\">Stone Fabrication</a>",
+             "html": "<p>Natural stone fabrication for timeless floors and facades.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-marble-7236068-43A6D9.png"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/underlayment/\">Underlayment Solutions</a>",
+             "html": "<p>Robust flooring underlayments ensuring long-term performance and stability.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-floor-5455862-43A6D8.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/carpet-resilient-flooring/\">Carpet &amp; Resilient Flooring</a>",
+             "html": "<p>Quality carpet and resilient flooring balancing comfort and functionality.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-carpet-mat-roll-5089935-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Artistic &amp; Creative Services",
+             "html": "<p>Custom, precision-cut stone and tile designs enhancing any space.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-mosaic-17953-43A6D9.png"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "underlayment": {
+  "hero": {
+   "title": "Underlayment",
+   "img": "https://davidallen.com/wp-content/uploads/2026/05/Underlayment-Cover-Photo-to-use.jpg"
+  },
+  "rows": [
+   {
+    "bg": null,
+    "img": "",
+    "chevron": true,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 638,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Laying the Foundation for Flawless Flooring",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Underlayment is a crucial layer between the subfloor and the finished flooring material. It provides a smooth, stable surface, corrects minor subfloor imperfections, and enhances the overall performance of the flooring system. At David Allen Company, we understand that a successful flooring installation begins beneath the surface. Our expert underlayment services ensure a level, durable foundation, setting the stage for superior performance and longevity of your flooring systems.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      },
+      {
+       "w": 462,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "New &amp; Noteworthy",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "post",
+         "slug": "rex-heart-vascular-hospital"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/noun-durable-5587722.svg",
+         "small": true
+        },
+        {
+         "t": "heading",
+         "html": "Enhanced Durability",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/asthetics.png",
+         "small": true
+        },
+        {
+         "t": "heading",
+         "html": "Improved Aesthetics",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/moisture.png",
+         "small": true
+        },
+        {
+         "t": "heading",
+         "html": "Moisture Protection",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/sound-proof.png",
+         "small": true
+        },
+        {
+         "t": "heading",
+         "html": "Sound Reduction",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/thermal.png",
+         "small": true
+        },
+        {
+         "t": "heading",
+         "html": "Thermal Insulation",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "https://davidallen.com/wp-content/uploads/2025/03/slideshow-2-underlayment-1920-web-1.jpg",
+    "chevron": false,
+    "wide": true,
+    "groups": [
+     [
+      {
+       "w": 636,
+       "bg": null,
+       "kids": []
+      },
+      {
+       "w": 649,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "What Drives the Need for<br> Floor Flatness Correction?",
+         "size": 45.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Several common conditions can require floor leveling or substrate correction before flooring can be installed:</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "cols": [
+          {
+           "w": 649,
+           "bg": null,
+           "kids": [
+            {
+             "t": "icon",
+             "icon": "check",
+             "html": "<b>Post-Demolition Renovations</b>Uneven substrates left after tear-outs."
+            },
+            {
+             "t": "icon",
+             "icon": "check",
+             "html": "<b>Structural Movement</b>Concrete deflection, settlement, or slab curl."
+            },
+            {
+             "t": "icon",
+             "icon": "check",
+             "html": "<b>Material-Specific Tolerances</b>Large format tile requiring 1/8” in 10’ tolerances."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": true,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Expert Underlayment, Seamless Results",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>David Allen Company offers comprehensive underlayment solutions tailored to meet the specific needs of each project. Our services include:</p> <ul><li><p>Self-leveling underlayment installation</p></li> <li><p>Moisture mitigation systems</p></li> <li><p>Sound control underlayment</p></li> <li><p>Thermal insulating layers</p></li> <li><p>Custom underlayment solutions for unique project requirements</p></li></ul> <p>Our team works closely with clients to assess subfloor conditions and recommend the most effective underlayment strategy, ensuring optimal results for every flooring installation.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "blue",
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "cols": [
+          {
+           "w": 726,
+           "bg": null,
+           "kids": [
+            {
+             "t": "heading",
+             "html": "Noteworthy Underlayment Projects",
+             "size": 45.0,
+             "center": false,
+             "red": false,
+             "bar": false
+            }
+           ]
+          },
+          {
+           "w": 363,
+           "bg": null,
+           "kids": [
+            {
+             "t": "button",
+             "href": "/category/underlayment/",
+             "label": "All Underlayment Projects"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "text",
+         "html": "<p>As a recognized industry leader in underlayment craftsmanship, David Allen Company consistently delivers award-winning installations that set the standard for innovation, sustainability, and design excellence. Our expertise ensures your project achieves both stunning aesthetics and enduring quality.</p>",
+         "size": 20.0,
+         "center": true
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "post",
+             "slug": "state-crime-lab-ncdoj"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "post",
+             "slug": "carillon-canyon-ranch-wellness-resort"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "post",
+             "slug": "duke-university-pratt-school-of-engineering"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": true,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "We're Proudly Certified Installers of Many Industry Leaders Including:",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 367,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/Ardex-logo-300px-web-1.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 367,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/custom-tech-300px-web-1.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 367,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/Laticrete-logo-300px-web-1.png",
+         "small": false
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "gray",
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Underlayment Flooring FAQs",
+         "size": 32.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Explore our frequently asked questions about underlayment flooring, including its composition, benefits, installation process, and why David Allen Company is your trusted choice for exceptional terrazzo craftsmanship.</p>",
+         "size": 18.0,
+         "center": true
+        },
+        {
+         "cols": [
+          {
+           "w": 550,
+           "bg": null,
+           "kids": [
+            {
+             "t": "photo",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/slideshow-2-underlayment-1920-web-1.jpg",
+             "small": false
+            }
+           ]
+          },
+          {
+           "w": 550,
+           "bg": null,
+           "kids": [
+            {
+             "t": "accordion",
+             "items": [
+              {
+               "q": "Why is underlayment important in flooring installations?",
+               "a": "<p>Underlayment provides a smooth, stable surface, corrects subfloor imperfections, and enhances the performance and lifespan of the finished flooring.</p>"
+              },
+              {
+               "q": "Can underlayment help with moisture issues?",
+               "a": "<p>Yes, certain underlayment materials offer moisture resistance, protecting the flooring from potential damage.</p>"
+              },
+              {
+               "q": "Does underlayment contribute to soundproofing?",
+               "a": "<p>Absolutely. Specific underlayment types are designed to reduce noise transmission, creating a quieter indoor environment.</p>"
+              },
+              {
+               "q": " Is underlayment necessary for all types of flooring?",
+               "a": "<p>While not always mandatory, underlayment is highly recommended for many flooring types to ensure optimal performance and longevity.</p>"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Explore our other services",
+         "size": 35.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/terrazzo/\">Terrazzo Installations</a>",
+             "html": "<p>Stunning terrazzo flooring combining artistry, durability, and sustainability.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-terrazzo-5961957-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/tile/\">Tile Applications</a>",
+             "html": "<p>Expert ceramic, porcelain, mosaic, and glass tile installations.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-tiles-4137564-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/stone/\">Stone Fabrication</a>",
+             "html": "<p>Natural stone fabrication for timeless floors and facades.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-marble-7236068-43A6D9.png"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/carpet-resilient-flooring/\">Carpet &amp; Resilient Flooring</a>",
+             "html": "<p>Quality carpet and resilient flooring balancing comfort and functionality.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-carpet-mat-roll-5089935-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/polished-concrete/\">Polished Concrete</a>",
+             "html": "<p>Durable, abrasion-resistant polished concrete for commercial flooring needs.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-shiny-4262607-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Artistic &amp; Creative Services",
+             "html": "<p>Custom, precision-cut stone and tile designs enhancing any space.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-mosaic-17953-43A6D9.png"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "carpet-resilient-flooring": {
+  "hero": {
+   "title": "Carpet &amp; Resilient Flooring",
+   "img": "https://davidallen.com/wp-content/uploads/2025/03/softfloor-4-800-web-1.jpg"
+  },
+  "rows": [
+   {
+    "bg": null,
+    "img": "",
+    "chevron": true,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 638,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Carpet &amp; Resilient Flooring Experts",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Soft flooring includes carpet and resilient materials such as vinyl and rubber that provide underfoot comfort and flexibility. These materials are commonly used in commercial, healthcare, educational, and institutional environments due to their ability to reduce noise, enhance comfort, and deliver long-term performance.</p> <p>David Allen Company offers professional installation of carpet and resilient flooring, delivering high-performance soft flooring systems that balance comfort, design, and durability. As a trusted contractor for both hard and soft surfaces, our team ensures your project is executed with precision and consistency from the ground up.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/comfort-underfoot.png",
+         "small": false
+        },
+        {
+         "t": "heading",
+         "html": "Comfort Underfoot",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/sound-absorption.png",
+         "small": false
+        },
+        {
+         "t": "heading",
+         "html": "Sound Absorption",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/design-flexibility.png",
+         "small": false
+        },
+        {
+         "t": "heading",
+         "html": "Design Flexibility",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/noun-maintenance-cost-4564959.svg",
+         "small": true
+        },
+        {
+         "t": "heading",
+         "html": "Easy Maintenance",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      },
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/noun-low-cost-6772829.svg",
+         "small": true
+        },
+        {
+         "t": "heading",
+         "html": "Highly Cost-Effective",
+         "size": 20.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "https://davidallen.com/wp-content/uploads/2025/03/softfloor-2-1024-web-1.jpg",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 539,
+       "bg": null,
+       "kids": []
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Soft Flooring Solutions with<br>lasting impact",
+         "size": 45.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Our experienced team ensures each product is installed according to manufacturer specifications and industry standards. We coordinate closely with clients and project partners to deliver reliable, on-time installations that support the overall success of each project. David Allen Company installs a wide range of soft flooring materials, including:</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "cols": [
+          {
+           "w": 275,
+           "bg": null,
+           "kids": [
+            {
+             "t": "icon",
+             "icon": "check",
+             "html": "Carpet solutions"
+            },
+            {
+             "t": "icon",
+             "icon": "check",
+             "html": "Resilient flooring"
+            }
+           ]
+          },
+          {
+           "w": 275,
+           "bg": null,
+           "kids": [
+            {
+             "t": "icon",
+             "icon": "check",
+             "html": "VCT Installations"
+            },
+            {
+             "t": "icon",
+             "icon": "check",
+             "html": "Project Support"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": true,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Market Sectors We Serve",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>As a single-source flooring contractor, we provide both hard and soft flooring services, offering clients greater efficiency, consistency, and peace of mind. Soft flooring solutions from David Allen Company can be found in:</p> <ul><li>Healthcare facilities</li> <li>Educational institutions</li> <li>Hospitality environments</li> <li>Commercial and corporate offices</li> <li>Retail and public spaces</li></ul>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "gray",
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Carpet &amp; Resilient Flooring FAQs",
+         "size": 32.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Explore our frequently asked questions about carpet and resilient flooring, including its composition, benefits, installation process, and why David Allen Company is your trusted choice for exceptional soft flooring craftsmanship.</p>",
+         "size": 18.0,
+         "center": true
+        },
+        {
+         "cols": [
+          {
+           "w": 550,
+           "bg": null,
+           "kids": [
+            {
+             "t": "photo",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/softfloor-1-1920-web-1.jpg",
+             "small": false
+            }
+           ]
+          },
+          {
+           "w": 550,
+           "bg": null,
+           "kids": [
+            {
+             "t": "accordion",
+             "items": [
+              {
+               "q": "What types of soft flooring do you install?",
+               "a": "<p>We install carpet (broadloom and tile), sheet vinyl, VCT, and resilient flooring including rubber surfaces.</p>"
+              },
+              {
+               "q": "What environments is soft flooring best suited for?",
+               "a": "<p>Soft flooring works well in healthcare, education, offices, retail, and other high-traffic environments where comfort and acoustic control are important.</p>"
+              },
+              {
+               "q": "Can David Allen Company provide both hard and soft flooring?",
+               "a": "<p>Yes. We serve as a single-source contractor for tile, stone, terrazzo, underlayment, and soft flooring.</p>"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Explore our other services",
+         "size": 35.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/terrazzo/\">Terrazzo Installations</a>",
+             "html": "<p>Stunning terrazzo flooring combining artistry, durability, and sustainability.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-terrazzo-5961957-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/tile/\">Tile Applications</a>",
+             "html": "<p>Expert ceramic, porcelain, mosaic, and glass tile installations.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-tiles-4137564-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/stone/\">Stone Fabrication</a>",
+             "html": "<p>Natural stone fabrication for timeless floors and facades.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-marble-7236068-43A6D9.png"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/underlayment/\">Underlayment Solutions</a>",
+             "html": "<p>Robust flooring underlayments ensuring long-term performance and stability.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-floor-5455862-43A6D8.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "<a href=\"/polished-concrete/\">Polished Concrete</a>",
+             "html": "<p>Durable, abrasion-resistant polished concrete for commercial flooring needs.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-shiny-4262607-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Artistic &amp; Creative Services",
+             "html": "<p>Custom, precision-cut stone and tile designs enhancing any space.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-mosaic-17953-43A6D9.png"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "about-us": {
+  "hero": {
+   "kicker": "About David Allen Company",
+   "title": "A Legacy of Craftsmanship Since 1920",
+   "img": "https://davidallen.com/wp-content/uploads/2025/03/Slideshow-1-web-1-1080.jpg"
+  },
+  "rows": [
+   {
+    "bg": null,
+    "img": "",
+    "chevron": true,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 638,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Our Story",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>David Allen Company has been setting the standard for exceptional tile, marble, and terrazzo craftsmanship since our founding in 1920 by master craftsman David G. Allen. Our unwavering commitment to quality, integrity, and outstanding customer service has made us a trusted name for some of the most prestigious masonry and flooring projects nationwide.</p> <p>After 10 years of managing the company, in 1967, Robert Roberson purchased David Allen Company, continuing our legacy of excellence while expanding our reach. Today, we're an employee-owned company (ESOP), passionately committed to delivering exceptional work.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      },
+      {
+       "w": 462,
+       "bg": null,
+       "kids": [
+        {
+         "t": "caps",
+         "html": "Locations across the southeast"
+        },
+        {
+         "cols": [
+          {
+           "w": 240,
+           "bg": null,
+           "kids": [
+            {
+             "t": "icon",
+             "icon": "pin",
+             "html": "Raleigh, NC"
+            },
+            {
+             "t": "icon",
+             "icon": "pin",
+             "html": "Northern VA/ Washington Metro"
+            },
+            {
+             "t": "icon",
+             "icon": "pin",
+             "html": "Orlando/Tampa, FL"
+            },
+            {
+             "t": "icon",
+             "icon": "pin",
+             "html": "South Florida"
+            },
+            {
+             "t": "icon",
+             "icon": "pin",
+             "html": "Charleston, SC"
+            }
+           ]
+          },
+          {
+           "w": 217,
+           "bg": null,
+           "kids": [
+            {
+             "t": "icon",
+             "icon": "pin",
+             "html": "Columbia, SC"
+            },
+            {
+             "t": "icon",
+             "icon": "pin",
+             "html": "Birmingham, AL"
+            },
+            {
+             "t": "icon",
+             "icon": "pin",
+             "html": "Charlotte, NC"
+            },
+            {
+             "t": "icon",
+             "icon": "pin",
+             "html": "Nashville, TN"
+            },
+            {
+             "t": "icon",
+             "icon": "pin",
+             "html": "Jacksonville, FL"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Our Mission",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>At David Allen Company, our mission is clear:</p> <ul><li>Work together as a team to provide our customers with quality products and services at competitive prices.</li> <li>Provide each employee with challenging career growth opportunity and financial achievement.</li> <li>Treat each other, customers, and suppliers with dignity and respect.</li></ul>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "blue",
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "What We Do",
+         "size": 35.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>We specialize in the expert design, furnishing, and installation of interior and exterior finishes. Our award-winning portfolio features high-profile projects in airports, museums, hotels, hospitals, arenas, schools, and universities across the country.</p>",
+         "size": 20.0,
+         "center": true
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Terrazzo Flooring Solutions",
+             "html": "<p>Beautiful and long-lasting terrazzo floors designed for both function and aesthetics.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-terrazzo-5961957-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Natural Stone Finishes",
+             "html": "<p>Custom marble, granite, slate, and stonework crafted to elevate any space.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-marble-7236068-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Ceramic Tile Systems",
+             "html": "<p>Durable and elegant ceramic tile installations for commercial and institutional spaces.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-ceramic-5866253-43A6D9.png"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Epoxy Flooring",
+             "html": "<p>High-performance flooring ideal for industrial and high-traffic environments.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-clean-floor-2366996-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Ventilated Façade Systems",
+             "html": "<p>Innovative, energy-efficient exterior façade solutions for modern buildings.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-tiles-4137564-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Specialty Concrete Services",
+             "html": "<p>Custom concrete services tailored for unique structural and aesthetic project requirements.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-concrete-7255726-43A6D9.png"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Concrete Polishing Services",
+             "html": "<p>Professional polishing that transforms concrete into stylish, low-maintenance surfaces.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-shiny-4262607-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Carpet &amp; Soft Flooring",
+             "html": "<p>Comfortable, high-quality flooring suitable for a variety of commercial applications.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-carpet-mat-roll-5089935-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Exterior Cladding Systems",
+             "html": "<p>Design &amp; installation of prefabricates and in-place panels for exterior cladding and support systems.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-cladding-4958041-43A6D9.png"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "cols": [
+          {
+           "w": 550,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Precast Architectural Products",
+             "html": "<p>Precision-made terrazzo, concrete, and resinous products designed to meet exact project specifications.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-stack-5890134-43A6D9.png"
+            }
+           ]
+          },
+          {
+           "w": 550,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Custom Art Installations",
+             "html": "<p>Unique and striking artistic creations in stone and terrazzo tailored for corporate and institutional settings.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/noun-mosaic-17953-43A6D9.png"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": false,
+    "wide": true,
+    "groups": [
+     [
+      {
+       "w": 710,
+       "bg": "gray",
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Visit Our Headquarters",
+         "size": 35.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>We proudly invite clients and partners to visit our headquarters in Raleigh, NC, where our craftsmanship and innovative design are on full display. Discover firsthand our expertise and explore how our talented team can make your vision a reality.</p>",
+         "size": 18.0,
+         "center": false
+        }
+       ]
+      },
+      {
+       "w": 710,
+       "bg": null,
+       "kids": [
+        {
+         "t": "video",
+         "id": "Mz7XX7RQtPc",
+         "img": "https://davidallen.com/wp-content/uploads/2025/03/Slideshow-1-web-1-1080.jpg"
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "blue",
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "cols": [
+          {
+           "w": 858,
+           "bg": null,
+           "kids": [
+            {
+             "t": "heading",
+             "html": "Noteworthy David Allen Company Projects",
+             "size": 45.0,
+             "center": false,
+             "red": false,
+             "bar": false
+            }
+           ]
+          },
+          {
+           "w": 231,
+           "bg": null,
+           "kids": [
+            {
+             "t": "button",
+             "href": "/projects/",
+             "label": "All Projects"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "post",
+             "slug": "caesars-virginia"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "post",
+             "slug": "will-rogers-airport"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": null,
+           "kids": [
+            {
+             "t": "post",
+             "slug": "suntrust-park-atlanta-braves-stadium"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/03/abc-172px-web-1.jpg",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 880,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Award-Winning Work",
+         "size": 18.0,
+         "center": false,
+         "red": true,
+         "bar": false
+        },
+        {
+         "t": "heading",
+         "html": "Distinguished Specialty Contractor David Allen Company Earns ABC’s Top Award",
+         "size": 30.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "text",
+         "html": "<p><strong>David Allen Company won 5 of the 16 National Terrazzo and Mosaic Association (NTMA) Honor Awards for 2017.</strong> “From a design architect’s perspective, we were very pleased with the overall craftsmanship and quality of the poured terrazzo floors by David Allen Company at the Ronald Reagan Washington National Airport. Even though the scope of the floor finish was extensive and the pattern complex, David Allen Company was quite successful in fulfilling our design intentions.”</p> <p>Mark Shoemaker, Principal<br> Pelli Clark Pelli Architects, New Haven, Connecticut</p>",
+         "size": 16.0,
+         "center": false
+        },
+        {
+         "t": "button",
+         "href": "/awards/",
+         "label": "See More Awards"
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "https://davidallen.com/wp-content/uploads/2025/12/1762445502514.png",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 539,
+       "bg": null,
+       "kids": []
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Let's Build <br>Your Vision",
+         "size": 45.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Ready to start your next project or have questions about our services?</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "cols": [
+          {
+           "w": 550,
+           "bg": null,
+           "kids": [
+            {
+             "t": "icon",
+             "icon": "phone",
+             "html": "<strong>Phone:</strong> (919) 821-7100"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "button",
+         "href": "/contact-us/",
+         "label": "Send Us a Message"
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "leadership": {
+  "hero": {
+   "kicker": "Our Leadership Team",
+   "title": "Leadership That Sets a Timeless Standard",
+   "img": "https://davidallen.com/wp-content/uploads/2025/03/HighPtUniv-1-900-web-1.jpg"
+  },
+  "rows": [
+   {
+    "bg": null,
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "David Allen Company Leadership",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/Robert-Roberson-new-400px-web-4-1.jpg",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "Robert Roberson",
+         "role": "Chairman"
+        },
+        {
+         "t": "text",
+         "html": "<p>Mr. Roberson has provided the leadership for the David Allen Company for more than 69 years. Having served as a leader and president of several national and industry associations for marble, granite, terrazzo, and tile, he is a highly regarded business and industry leader, a visionary consultant, and a mentor.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/David-Roberson-300-web-2-2.jpg",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "David Roberson",
+         "role": "CEO"
+        },
+        {
+         "t": "text",
+         "html": "<p>David leads the Terrazzo Division at David Allen Company with over 50 years of industry experience. A former NTMA President and longtime board member, he is recognized nationally as an expert, innovator, and trusted consultant in terrazzo contracting.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/Art-Odom-300-web-3-2.jpg",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "Arthur Odom",
+         "role": "President"
+        },
+        {
+         "t": "text",
+         "html": "<p>Art is a CPA with over 45 years of experience in construction finance and accounting. A former VP and CFO at David Allen Company, he’s a respected industry leader, national board member, and advocate for professional excellence in construction management.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/Christopher-Walker-300px-web-2-2.jpg",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "Christopher Walker",
+         "role": "Vice President - Northeast Region"
+        },
+        {
+         "t": "text",
+         "html": "<p>Chris is Vice President of Northeast Operations with over 35 years in tile installation and project management. He is a nationally recognized industry expert, serving in leadership roles with ANSI, ISO, NTCA, ABC Virginia, and other key technical committees.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/bo-martin-300-web-3-2.jpg",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "Joseph “Bo” Martin",
+         "role": "Vice President - Finance"
+        },
+        {
+         "t": "text",
+         "html": "<p>Bo oversees finance and corporate operations from the Raleigh office and has over 30 years of experience in construction accounting. A Certified Construction Industry Financial Professional, he’s a former business owner and long-serving leader in both industry and community finance.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/04/Ann-Pope-300-web-2-2.jpg",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "Ann Pope",
+         "role": "Corporate Secretary"
+        },
+        {
+         "t": "text",
+         "html": "<p>Ann serves as Corporate Secretary and brings a strong background in banking, sales, and leadership. Since joining David Allen Company in 2011, she has advanced through roles in sales, training, and mentorship to become a key member of the executive team.</p>",
+         "size": 20.0,
+         "center": false
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "https://davidallen.com/wp-content/uploads/2025/03/Slideshow-1-web-1-1080.jpg",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 539,
+       "bg": null,
+       "kids": []
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Let's Build <br>Your Vision",
+         "size": 45.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Ready to start your next project or have questions about our services?</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "cols": [
+          {
+           "w": 550,
+           "bg": null,
+           "kids": [
+            {
+             "t": "icon",
+             "icon": "phone",
+             "html": "<strong>Phone:</strong> (919) 821-7100"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "button",
+         "href": "/contact-us/",
+         "label": "Send Us a Message"
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "our-work": {
+  "hero": {
+   "kicker": "Showcasing Our Signature Projects",
+   "title": "Excellence in Tile, Stone, and Terrazzo Craftsmanship",
+   "img": "https://davidallen.com/wp-content/uploads/2025/02/segnenta-web-7.jpg"
+  },
+  "rows": [
+   {
+    "bg": null,
+    "img": "",
+    "chevron": true,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 638,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Our Award-Winning Work",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Since 1920, David Allen Company has been a leader in the installation of terrazzo, marble, tile, and other flooring solutions. Our dedication to integrity, superior craftsmanship, and customer satisfaction has earned us national recognition and numerous industry awards.</p> <p>Explore our portfolio of distinguished projects, reflecting over a century of commitment to quality, innovation, and craftsmanship in terrazzo, marble, tile, and more.</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "button",
+         "href": "/projects/",
+         "label": "See Our Projects"
+        }
+       ]
+      },
+      {
+       "w": 462,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "New &amp; Noteworthy",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "post",
+         "slug": "caesars-virginia"
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": "blue",
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Our Expertise",
+         "size": 35.0,
+         "center": true,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>David Allen Company is a nationally recognized leader specializing in tile installation, stone fabrication, terrazzo flooring, and polished concrete. Our extensive industry expertise, meticulous craftsmanship, and innovative flooring solutions ensure superior quality in every commercial and residential project we undertake.</p>",
+         "size": 20.0,
+         "center": true
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Terrazzo Installations",
+             "html": "<p>Our team specializes in creating intricate and durable terrazzo flooring systems that combine aesthetic appeal with longevity and environmental sustainability.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/slideshow-1-terrazzo-1920-web-2.jpg",
+             "photo": true,
+             "href": "/terrazzo/"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Tile Applications",
+             "html": "<p>We offer expert installation of various tile finishes, including ceramic, porcelain, glass, metal, and mosaic, ensuring high-quality results for flooring, countertops, and wall applications.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/slideshow-1-tile-1920-web-5.jpg",
+             "photo": true,
+             "href": "/tile/"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Stone Fabrication",
+             "html": "<p>Sourcing natural stone globally, we craft stunning facades, floor designs, and timeless interior finishes using materials like marble, granite, travertine, limestone, slate, sandstone, and quartz.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/Slideshow-Room-web-1.jpg",
+             "photo": true,
+             "href": "/stone/"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "cols": [
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Underlayment Solutions",
+             "html": "<p>Providing robust underlayment services, we ensure a solid foundation for various flooring systems, enhancing durability and performance.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/slideshow-2-underlayment-1920-web-1.jpg",
+             "photo": true,
+             "href": "/underlayment/"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Carpet &amp; Resilient Flooring",
+             "html": "<p>Our offerings include a range of carpet and resilient flooring options tailored to meet the specific needs of each project, balancing comfort and functionality.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/softfloor-4-800-web-1.jpg",
+             "photo": true,
+             "href": "/carpet-resilient-flooring/"
+            }
+           ]
+          },
+          {
+           "w": 367,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Polished Concrete",
+             "html": "<p>We deliver polished concrete solutions that are hard, abrasion-resistant, and free from risks of peeling, flaking, or delamination, suitable for various commercial applications.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/polished-concrete-3-1920px-web-1.jpg",
+             "photo": true,
+             "href": "/polished-concrete/"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "cols": [
+          {
+           "w": 369,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "callout",
+             "title": "Artistic &amp; Creative Services",
+             "html": "<p>Utilizing state-of-the-art technologies like waterjet cutting, our artistic division creates custom designs in stone, tile, and other materials, transforming spaces into works of art.</p>",
+             "img": "https://davidallen.com/wp-content/uploads/2025/03/slideshow-5-headquarters-1920-web-1.jpg",
+             "photo": true,
+             "href": "/terrazzo-samples-gallery/"
+            }
+           ]
+          },
+          {
+           "w": 732,
+           "bg": "navy",
+           "kids": [
+            {
+             "t": "quote",
+             "html": "<p>As the Design and Production Architecture team for the Hilton Miami Dadeland Hotel, CallisonRTKL (CRTKL) worked with David Allen Company through the General Contractor Hensel Phelps on the construction on this exquisite hotel. We are proud to endorse David Allen Company for their exemplary work in installing the Stone and Tile throughout the construction of…</p>"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 220,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/03/abc-172px-web-1.jpg",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 880,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Award-Winning Work",
+         "size": 18.0,
+         "center": false,
+         "red": true,
+         "bar": false
+        },
+        {
+         "t": "heading",
+         "html": "Distinguished Specialty Contractor David Allen Company Earns ABC’s Top Award",
+         "size": 30.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "text",
+         "html": "<p><strong>David Allen Company won 5 of the 16 National Terrazzo and Mosaic Association (NTMA) Honor Awards for 2017.</strong> “From a design architect’s perspective, we were very pleased with the overall craftsmanship and quality of the poured terrazzo floors by David Allen Company at the Ronald Reagan Washington National Airport. Even though the scope of the floor finish was extensive and the pattern complex, David Allen Company was quite successful in fulfilling our design intentions.”</p> <p>Mark Shoemaker, Principal<br> Pelli Clark Pelli Architects, New Haven, Connecticut</p>",
+         "size": 16.0,
+         "center": false
+        },
+        {
+         "t": "button",
+         "href": "/awards/",
+         "label": "See More Awards"
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "resources": {
+  "hero": {
+   "kicker": "David Allen Company Resources",
+   "title": "Company Resources",
+   "img": "https://davidallen.com/wp-content/uploads/2026/05/Caesars-Lobby.jpg"
+  },
+  "rows": [
+   {
+    "bg": null,
+    "img": "",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 1100,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "David Allen Company Resources",
+         "size": 40.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/10/Untitled-1-01.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "Associated Builders and Contractors",
+         "role": "(703) 812-2000 • (301) 595-9711 • (202) 595-1505"
+        },
+        {
+         "t": "text",
+         "html": "<p>Associated Builders and Contractors (ABC) is a national construction industry trade association representing more than 21,000 members. Founded on the merit shop philosophy, ABC and its 70 chapters help members develop people, win work and deliver that work safely, ethically and profitably for the betterment of the communities in which ABC and its members work.</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "button",
+         "href": "http://www.abc.org/",
+         "label": "Learn More"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/10/Untitled-1-02.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "Associated General Contractors of Carolinas",
+         "role": "(704) 372-1450"
+        },
+        {
+         "t": "text",
+         "html": "<p>Carolinas AGC (CAGC) is a construction trade association made up of contractors and construction-related firms that perform work in North Carolina and South Carolina. CAGC is a chapter of the AGC of America (AGC) and the American Road &amp; Transportation Builders Association (ARTBA).</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "button",
+         "href": "http://www.cagc.org/",
+         "label": "Learn More"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/10/Untitled-1-03.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "Associated General Contractors of America",
+         "role": "(703) 548-3118 • (704) 372-1450"
+        },
+        {
+         "t": "text",
+         "html": "<p>The Associated General Contractors of America (AGC) is the leading association for the construction industry. AGC represents more than 26,000 firms, including over 6,500 of America’s leading general contractors, and over 9,000 specialty-contracting firms. More than 10,500 service providers and suppliers are also associated with AGC, all through a nationwide network of chapters</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "button",
+         "href": "https://www.agc.org/",
+         "label": "Learn More"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/10/Untitled-1-04.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "American Institute of Architects",
+         "role": ""
+        },
+        {
+         "t": "text",
+         "html": "<p>The American Institute of Architects (AIA) works to advance our nation’s quality of life and protect the public’s health, safety and welfare, as it has done for 160 years. “We advocate for the value of architecture and give architects the resources they need to do their best work. Our work drives positive change through the power of design.”</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "button",
+         "href": "https://www.aia.org/",
+         "label": "Learn More"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/10/Untitled-1-05.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "APPA: Leadership in Educational Facilities",
+         "role": "(203) 684-1446"
+        },
+        {
+         "t": "text",
+         "html": "<p>With one eye on providing excellence in today’s educational environment, and one always trained on adapting, enhancing, and transforming the facilities of the future, APPA seeks to create positive impact in educational facilities on three important levels: “APPA transforms individual facilities professionals into higher performing managers and leaders, which…Helps transform member institutions into more inviting and supportive learning environments, which…Elevates the recognition and value of educational facilities and their direct impact on the recruitment and retention of students, faculty and staff.”</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "button",
+         "href": "http://www.appa.org/",
+         "label": "Learn More"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/10/Untitled-1-07.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "American Subcontractors Association",
+         "role": "(703) 684-3450"
+        },
+        {
+         "t": "text",
+         "html": "<p>ASA Vision: The American Subcontractors Association is recognized as the united voice dedicated to improving the business environment in the construction industry. ASA Mission: The American Subcontractors Association amplifies the voice of and leads trade contractors to improve the business environment for the construction industry and to serve as a steward for the community. ASA Values: The ideals and beliefs of ASA are ethical and equitable business practices, quality construction, a safe and healthy work environment, integrity and membership diversity.</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "button",
+         "href": "https://www.asaonline.com/eweb/",
+         "label": "Learn More"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/10/Untitled-1-08.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "American Subcontractors Association (Carolinas)",
+         "role": "(877) 285-3356"
+        },
+        {
+         "t": "text",
+         "html": "<p>ASA of the Carolinas, incorporated in 1969, is a non-profit trade association representing subcontractors, specialty trade contractors and suppliers of goods and services in 31 counties throughout the Carolinas. ASA is the united voice dedicated to improving the business environment in the construction industry, representing subcontractors before all branches (executive, legislative, judicial) and levels (federal, state, local) of government, to organizations representing other parts of the construction industry, to the news media, and others.</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "button",
+         "href": "http://www.subcontractorscarolina.com/",
+         "label": "Learn More"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/10/Untitled-1-09.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "American Society of Concrete Contractors",
+         "role": "(314) 962-0210"
+        },
+        {
+         "t": "text",
+         "html": "<p>The ASCC is a non-profit organization dedicated to enhancing the capabilities of concrete contractors and those who build with concrete, and to providing them a unified voice in the construction industry. Members include concrete contractors and contracting firms, manufacturers, suppliers and others interested in the concrete industry such as architects, engineers and educators. The ASCC is one of the largest concrete associations with approximately 700 member companies in the United States and abroad.</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "button",
+         "href": "https://www.ascconline.org/",
+         "label": "Learn More"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/10/Untitled-1-10.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "American Society of Interior Designers (Washington Metro Chapter)",
+         "role": "(202) 488-4100"
+        },
+        {
+         "t": "text",
+         "html": "<p>The Washington Metro Chapter of ASID (formerly the Potomac Chapter) was created when the Society was established in 1975. The chapter encompasses Washington, DC, northern Virginia, and suburban Maryland. Our chapter has 936 members, including 309 professionals, 257 allied members, 144 Industry Partners, and 226 students. The American Society of Interior Designers (ASID) advances the interior design profession and communicates the impact of design on the human experience. We collaborate with others to promote the value of interior design. We prepare our members to excel in a dynamic and evolving profession. We generate, collect and disseminate applied knowledge.</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "button",
+         "href": "https://dcmetro.asid.org/",
+         "label": "Learn More"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/10/Untitled-1-10.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "American Society of Interior Designers",
+         "role": "(202) 546-3480"
+        },
+        {
+         "t": "text",
+         "html": "<p>We collaborate with others to promote the value of interior design. We prepare our members to excel in a dynamic and evolving profession. We generate, collect, and disseminate applied knowledge. Through education, knowledge sharing, advocacy, community building and outreach, we strive to advance the interior design profession and, in the process, to demonstrate and celebrate the power of design to positively change people’s lives. We lead interior designers in shared conversations around topics that matter: from evidence-based and human-centric design to social responsibility, well-being, and sustainability. We showcase the impact of design on the human experience and the value interior designers provide.</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "button",
+         "href": "https://www.asid.org/",
+         "label": "Learn More"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/10/Untitled-1-11.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "American Society of Landscape Architects",
+         "role": "(202) 898-2444"
+        },
+        {
+         "t": "text",
+         "html": "<p>Founded in 1899, the American Society of Landscape Architects (ASLA) is the professional association for landscape architects in the United States, representing more than 15,000 members. The Society’s mission is to advance landscape architecture through advocacy, communication, education, and fellowship. Sustainability has been part of ASLA’s mission since its founding and is an overarching value that informs all of the Society’s programs and operations. ASLA has been a leader in demonstrating the benefits of green infrastructure and resilient development practices through the creation of its own green roof, co-development of the SITES® Rating System, and the creation of publicly-accessible sustainable design resources.<br></p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "button",
+         "href": "https://www.asla.org/",
+         "label": "Learn More"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/10/Untitled-1-12.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "Council Of Educational Facility Planners",
+         "role": ""
+        },
+        {
+         "t": "text",
+         "html": "<p>Since 1921, CEFPI has been involved in the improvement of schools, colleges and institutions for better student learning. The members are engaged in planning, designing, and maintaining the school’s building infrastructure. Its members range from leaders to planners across the diverse areas including architects, engineers, administrators, construction management firms, and facility providers who are engaged in the planning of schools at various stages. CEFPI has its offices in Scottsdale, Arizona and a satellite office in Washington, DC. CEFPI deliver solutions to the problems concerned with the facilities management, construction, maintenance and educational facilities. CEFPI organizes annual world conference, symposium, and regional conference throughout the year to improve the facilities and planning process that impacts the learning of students.</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "button",
+         "href": "http://www.tsnn.com/organizers/council-educational-facility-planners-international-cefpi",
+         "label": "Learn More"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/10/Untitled-1-13.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "Construction Specifications Institute",
+         "role": ""
+        },
+        {
+         "t": "text",
+         "html": "<p>CSI is the construction community’s authority on communication and construction documentation. Through CSI’s Certification Program, you can develop a conceptual understanding of the entire construction process, and concrete skills in: Construction documentation development and administration, Specification writing and enforcement, Product research and sourcing, Communication with the design and contracting teams, CSI’s Construction Documents Technologist (CDT) certificate is a prerequisite to CSI’s Certifications: Certified Construction Contract Administrator (CCCA); Certified Construction Specifier (CCS) and Certified Construction Product Representative (CCPR).</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "button",
+         "href": "https://www.csiresources.org/",
+         "label": "Learn More"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/10/Untitled-1-14.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "International Interior Designer Association",
+         "role": ""
+        },
+        {
+         "t": "text",
+         "html": "<p>The International Interior Design Association (IIDA) is the Commercial Interior Design Association with a global reach. We support design professionals, industry affiliates, educators, students, firms and their clients through our network of 15,000+ members across 58 countries. We advocate for advancements in education, design excellence, legislation, leadership, accreditation, and community outreach to increase the value and understanding of Interior Design as a profession that enhances business value and positively impacts the health and well-being of people’s lives every day.</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "button",
+         "href": "http://www.iida.org/",
+         "label": "Learn More"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/10/Untitled-1-15.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "Marble Institute of America",
+         "role": ""
+        },
+        {
+         "t": "text",
+         "html": "<p>On January 1, 2016, the Marble Institute of America (MIA) and Building Stone Institute (BSI) began a two-year joint venture to consolidate operations and focus on five key industry initiatives. Together, MIA and BSI (known as MIA+BSI, the Natural Stone Institute) serve more than 1900 members in 55 countries who represent every aspect of the natural stone industry, offering them a wide array of technical and training resources, professional development, regulatory advocacy, and networking events.</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "button",
+         "href": "https://www.marble-institute.com/",
+         "label": "Learn More"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/10/Untitled-1-16.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "National Tile Contractors Association, Inc.",
+         "role": ""
+        },
+        {
+         "t": "text",
+         "html": "<p>NTCA is the premiere association for ceramic tile and natural stone installation contractors. For over 70 years after its inception, the NTCA has a membership of more than 1,300 members (representing over 10,000 installers) and is a proud owner of the Coverings Trade Show. The NTCA works closely with other industry leaders to develop and maintain installation standards, and to promote qualified labor. The NTCA is widely known to be the largest tile contractors association in the world.</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "button",
+         "href": "http://www.tile-assn.com/",
+         "label": "Learn More"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/10/Untitled-1-17.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "National Terrazzo and Mosaic Association",
+         "role": ""
+        },
+        {
+         "t": "text",
+         "html": "<p>The National Terrazzo and Mosaic Association, Inc. is a full service Non-Profit Trade Association headquartered in Fredericksburg, Texas. The Association establishes national standards for all Terrazzo floor and wall systems and provides complete specifications, color plates and general information to architects and designers at no cost. Membership in the Association is limited to Terrazzo Contractors who meet rigid proficiency standards and participate in continuing educational seminars conducted annually by the Association. Associate membership is available to material suppliers whose products comply with the standards stipulated by the Association.</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "button",
+         "href": "https://ntma.com/",
+         "label": "Learn More"
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/10/Untitled-1-18.png",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "person",
+         "name": "Professional Construction Estimators of America",
+         "role": ""
+        },
+        {
+         "t": "text",
+         "html": "<p>Professional Construction Estimators Association of America, Inc. (PCEA) was chartered in 1956 with 35 members from various construction disciplines in Charlotte, North Carolina. Some of the Charter members remain active today. During our early years, members rallied together to exchange ideas, promote educational endeavors and high ethical standards, while simultaneously developing new friendships. Under the leadership of Charlotte’s early presidents, the members set forth many goals to promote and support the industry while expanding the voluntary association. As a result of these efforts, a second chapter was formed during 1958 in Greensboro, North Carolina (now called the Triad Chapter). The Raleigh-Durham Chapter (now called the Triangle Chapter) followed behind in 1963. Subsequent chapters were formed in Virginia, North Carolina, South Carolina and Georgia and Florida.</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "button",
+         "href": "http://www.pcea.org/",
+         "label": "Learn More"
+        }
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "bg": null,
+    "img": "https://davidallen.com/wp-content/uploads/2025/01/polished-concrete-4-1920px-web-1.jpg",
+    "chevron": false,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 539,
+       "bg": null,
+       "kids": []
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "heading",
+         "html": "Let's Build <br>Your Vision",
+         "size": 45.0,
+         "center": false,
+         "red": false,
+         "bar": false
+        },
+        {
+         "t": "text",
+         "html": "<p>Ready to start your next project or have questions about our services?</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "cols": [
+          {
+           "w": 550,
+           "bg": null,
+           "kids": [
+            {
+             "t": "icon",
+             "icon": "phone",
+             "html": "<strong>Phone:</strong> (919) 821-7100"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "button",
+         "href": "/contact-us/",
+         "label": "Send Us a Message"
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "testimonials": {
+  "hero": {
+   "kicker": "Voices of Confidence",
+   "title": "Where Quality Leaves a Lasting Impression",
+   "img": "https://davidallen.com/wp-content/uploads/2025/07/DSCF3268.jpg"
+  },
+  "rows": [
+   {
+    "bg": null,
+    "img": "",
+    "chevron": true,
+    "wide": false,
+    "groups": [
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "text",
+         "html": "<p>“From a design architect’s perspective, we were very pleased with the overall craftsmanship and quality of the poured terrazzo floors by David Allen Company at the Ronald Reagan Washington National Airport. Even though the scope of the floor finish was extensive and the pattern complex, David Allen Company was quite successful in fulfilling our design intentions.”</p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "heading",
+         "html": "Mark Shoemaker, Principal",
+         "size": 30.0,
+         "center": false,
+         "red": false,
+         "bar": true
+        },
+        {
+         "t": "text",
+         "html": "<p>Pelli Clark Pelli Architects</p> <p><em>NEW HAVEN, CONNECTICUT</em></p>",
+         "size": 14.0,
+         "center": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/10/testimonials-300-web-1.jpg",
+         "small": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/10/testimonials-300-web-2.jpg",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "text",
+         "html": "<p>“David Allen Company’s excellent, hard working crew exhibited leadership, teamwork, and efficiency of time and talent in successful completion of our terrazzo project. As one worker started a procedure, another immediately followed with the next steps. The Company is to be commended for the strong work ethic and high standards of its team.”<br></p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "heading",
+         "html": "Fred Fries",
+         "size": 30.0,
+         "center": false,
+         "red": false,
+         "bar": true
+        },
+        {
+         "t": "text",
+         "html": "<p>Business Manager</p> <p><em>BARBERTON, OHIO CITY SCHOOLS</em></p>",
+         "size": 14.0,
+         "center": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "text",
+         "html": "<p>“Little and Associates enjoys doing business with David Allen Company. They have the technical knowledge and skill to do the difficult jobs. Most importantly, they do quality work. Their customer service and attention to detail allows us to execute our projects on time and in budget. That translates into satisfied clients and satisfied architects.”<br></p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "heading",
+         "html": "Tim Brixey, AIA",
+         "size": 30.0,
+         "center": false,
+         "red": false,
+         "bar": true
+        },
+        {
+         "t": "text",
+         "html": "<p>Little &amp; Associates</p> <p><em>CHARLOTTE, NORTH CAROLINA</em></p>",
+         "size": 14.0,
+         "center": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/10/testimonials-300-web-3.jpg",
+         "small": false
+        }
+       ]
+      }
+     ],
+     [
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "photo",
+         "img": "https://davidallen.com/wp-content/uploads/2025/10/testimonials-300-web-4.jpg",
+         "small": false
+        }
+       ]
+      },
+      {
+       "w": 550,
+       "bg": null,
+       "kids": [
+        {
+         "t": "text",
+         "html": "<p>“With a history of successfully completed projects and several now under contract, David Allen Company has always been very responsive to our project requirements. When the project demands more than the conventionally accepted level of commitment and service, David Allen Company delivers. It has been my experience that David Allen Company is always ready to meet this challenge.”<br></p>",
+         "size": 20.0,
+         "center": false
+        },
+        {
+         "t": "heading",
+         "html": "Will Thompson",
+         "size": 30.0,
+         "center": false,
+         "red": false,
+         "bar": true
+        },
+        {
+         "t": "text",
+         "html": "<p>Hensel Phelps Construction</p> <p><em>AUGUSTA, GEORGIA</em></p>",
+         "size": 14.0,
+         "center": false
+        }
+       ]
+      }
+     ]
+    ]
+   }
+  ]
+ }
+}

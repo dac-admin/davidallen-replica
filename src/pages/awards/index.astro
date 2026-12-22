@@ -1,8 +1,7 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
-import ProjectCard from '@/components/ProjectCard.astro';
-import CtaBand from '@/components/CtaBand.astro';
+import AwardCard from '@/components/AwardCard.astro';
 import { getAwards, trimExcerpt } from '@/lib/siteData';
 import { getSeoForPath } from '@/lib/content';
 
@@ -24,10 +23,11 @@ const totalPages = Math.max(3, Math.ceil(awards.length / 10));
   ]}
 >
   <PageHero
+    wide
+    title="David Allen Awards"
+    backgroundImage="https://davidallen.com/wp-content/uploads/2025/09/Rosslyn4.jpg"
     eyebrow="Recognized Excellence"
-    title={seo?.h1 || 'David Allen Company Awards'}
     lead="National Terrazzo & Mosaic Association (NTMA) Job of the Year and Honor Awards recognizing generations of flooring craftsmanship."
-    backgroundImage="https://davidallen.com/wp-content/uploads/2026/06/WillRogersAirport1.jpg"
     breadcrumbs={[
       { name: 'Home', url: '/' },
       { name: 'Awards', url: '/awards/' },
@@ -35,16 +35,10 @@ const totalPages = Math.max(3, Math.ceil(awards.length / 10));
   />
 
   <section class="section">
-    <div class="container">
+    <div class="container container--wide">
       <div class="grid grid--3">
         {awards.map((aw) => (
-          <ProjectCard
-            title={aw.title}
-            href={aw.path}
-            image={aw.heroImage}
-            category={aw.year ? `Award • ${aw.year}` : 'Industry Award'}
-            excerpt={aw.summary}
-          />
+          <AwardCard year={aw.year} title={aw.title} href={aw.path} />
         ))}
       </div>
 
@@ -56,8 +50,6 @@ const totalPages = Math.max(3, Math.ceil(awards.length / 10));
       </nav>
     </div>
   </section>
-
-  <CtaBand />
 </BaseLayout>
 
 <style>

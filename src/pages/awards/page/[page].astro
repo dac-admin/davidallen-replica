@@ -1,8 +1,7 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
-import ProjectCard from '@/components/ProjectCard.astro';
-import CtaBand from '@/components/CtaBand.astro';
+import AwardCard from '@/components/AwardCard.astro';
 import { getAwards } from '@/lib/siteData';
 import { getSeoForPath } from '@/lib/content';
 
@@ -45,15 +44,10 @@ const seo = getSeoForPath(`/awards/page/${pageNum}/`);
   />
 
   <section class="section">
-    <div class="container">
+    <div class="container container--wide">
       <div class="grid grid--3">
         {items.map((aw) => (
-          <ProjectCard
-            title={aw.title}
-            href={aw.path}
-            image={aw.heroImage}
-            category={aw.year ? `Award • ${aw.year}` : 'Industry Award'}
-          />
+          <AwardCard year={aw.year} title={aw.title} href={aw.path} />
         ))}
       </div>
 
@@ -69,8 +63,6 @@ const seo = getSeoForPath(`/awards/page/${pageNum}/`);
       </nav>
     </div>
   </section>
-
-  <CtaBand />
 </BaseLayout>
 
 <style>

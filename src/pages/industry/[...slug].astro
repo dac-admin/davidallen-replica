@@ -2,7 +2,6 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
 import ProjectCard from '@/components/ProjectCard.astro';
-import CtaBand from '@/components/CtaBand.astro';
 import { getTaxonomyRoutes, getProjects, trimExcerpt, type TaxonomyRoute } from '@/lib/siteData';
 
 export function getStaticPaths() {
@@ -83,8 +82,6 @@ const siblingPages = getTaxonomyRoutes()
       )}
     </div>
   </section>
-
-  <CtaBand />
 </BaseLayout>
 
 <style>

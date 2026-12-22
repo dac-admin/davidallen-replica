@@ -2,7 +2,6 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
 import BlogCard from '@/components/BlogCard.astro';
-import CtaBand from '@/components/CtaBand.astro';
 import { getTaxonomyRoutes, type TaxonomyRoute } from '@/lib/siteData';
 import { getBlogPosts } from '@/lib/content';
 
@@ -64,6 +63,4 @@ const items = posts.slice(startIdx, startIdx + perPage).length ? posts.slice(sta
       </div>
     </div>
   </section>
-
-  <CtaBand />
 </BaseLayout>

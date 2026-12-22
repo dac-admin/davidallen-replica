@@ -2,7 +2,6 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
 import BlogCard from '@/components/BlogCard.astro';
-import CtaBand from '@/components/CtaBand.astro';
 import { getBlogPosts, getSeoForPath } from '@/lib/content';
 
 const posts = getBlogPosts();
@@ -34,7 +33,7 @@ const description =
   />
 
   <section class="section">
-    <div class="container">
+    <div class="container container--wide">
       {topics.length > 1 && (
         <div class="topic-bar" role="tablist" aria-label="Filter articles by topic">
           <button type="button" class="topic-pill is-active" data-topic="all">All Articles ({posts.length})</button>
@@ -61,8 +60,6 @@ const description =
       </div>
     </div>
   </section>
-
-  <CtaBand />
 </BaseLayout>
 
 <style>

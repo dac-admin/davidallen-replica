@@ -2,7 +2,6 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
 import DriveImage from '@/components/DriveImage.astro';
-import CtaBand from '@/components/CtaBand.astro';
 import { getSamples } from '@/lib/siteData';
 import { getSeoForPath } from '@/lib/content';
 
@@ -64,6 +63,4 @@ const seo = getSeoForPath('/terrazzo-samples-gallery/');
       </div>
     </div>
   </section>
-
-  <CtaBand />
 </BaseLayout>

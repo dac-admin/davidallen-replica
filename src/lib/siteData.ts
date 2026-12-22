@@ -1,4 +1,5 @@
 import rawSiteData from '@/data/site-data.json';
+import projectPhotos from '@/data/project-photos.json';
 
 export interface MediaItem {
   url: string;
@@ -111,8 +112,12 @@ interface SiteDataSchema {
 
 const data = rawSiteData as unknown as SiteDataSchema;
 
+// Main photo per project, as set on davidallen.com (the crawl had picked the first gallery photo for many)
+const photos = projectPhotos as Record<string, string>;
+const projects = (data.projects || []).map((p) => (photos[p.slug] ? { ...p, heroImage: photos[p.slug] } : p));
+
 export function getProjects(): ProjectItem[] {
-  return data.projects || [];
+  return projects;
 }
 
 export function getAwards(): AwardItem[] {

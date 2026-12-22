@@ -2,7 +2,6 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
 import ProjectCard from '@/components/ProjectCard.astro';
-import CtaBand from '@/components/CtaBand.astro';
 import { getProjects, trimExcerpt } from '@/lib/siteData';
 import { getSeoForPath } from '@/lib/content';
 
@@ -76,8 +75,6 @@ const seo = getSeoForPath(`/projects/page/${pageNum}/`);
       </nav>
     </div>
   </section>
-
-  <CtaBand />
 </BaseLayout>
 
 <style>

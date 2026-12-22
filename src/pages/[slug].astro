@@ -2,7 +2,6 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import DriveImage from '@/components/DriveImage.astro';
 import BlogCard from '@/components/BlogCard.astro';
-import CtaBand from '@/components/CtaBand.astro';
 import CorePageRenderer from '@/components/CorePageRenderer.astro';
 import { getBlogPosts, type BlogPost } from '@/lib/content';
 import { getAllCorePages, type CorePageData } from '@/lib/siteData';
@@ -92,48 +91,16 @@ const related = post
   >
     <article class="article-page">
       <header class="article-hero">
-        <div class="container container--narrow">
-          <nav aria-label="Breadcrumb" class="breadcrumbs breadcrumbs--on-dark">
-            <ol>
-              <li><a href="/">Home</a></li>
-              <li><a href="/category/blog/">Blog</a></li>
-              <li aria-current="page">{post.primaryTopic}</li>
-            </ol>
-          </nav>
-
-          <span class="eyebrow eyebrow--white">{post.primaryTopic}</span>
+        {post.featuredImage && (
+          <DriveImage src={post.featuredImage} alt="" decorative={true} width={1600} height={640} widths={[800, 1200, 1600]} sizes="100vw" loading="eager" fetchpriority="high" class="article-hero__bg" />
+        )}
+        <div class="container article-hero__inner">
           <h1 class="font-serif">{post.title}</h1>
-
-          <div class="article-meta">
-            <span>By {post.author}</span>
-            <span aria-hidden="true">&bull;</span>
-            <time datetime={post.publishDate}>Published {post.publishDate}</time>
-            {post.readingTimeMinutes && (
-              <>
-                <span aria-hidden="true">&bull;</span>
-                <span>{post.readingTimeMinutes} min read</span>
-              </>
-            )}
-          </div>
+          <time datetime={post.publishDate}>{new Date(post.publishDate).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}</time>
         </div>
       </header>
 
-      <div class="container container--narrow article-content-wrap">
-        {post.featuredImage && (
-          <figure class="article-lead-img">
-            <DriveImage
-              src={post.featuredImage}
-              alt={post.featuredImageAlt || post.title}
-              width={1200}
-              height={675}
-              widths={[640, 1024, 1400]}
-              sizes="(max-width: 920px) 100vw, 880px"
-              loading="eager"
-              fetchpriority="high"
-            />
-          </figure>
-        )}
-
+      <div class="container article-content-wrap">
         <div class="prose article-prose" set:html={htmlBody} />
 
         {post.tags && post.tags.length > 0 && (
@@ -166,53 +133,49 @@ const related = post
         </div>
       </section>
     )}
-
-    <CtaBand
-      title={post.ctaHeading || 'Planning a Commercial Flooring Project?'}
-      description={post.ctaText || 'Connect with David Allen Company for expert estimating, value engineering, and commercial installation across terrazzo, tile, stone, and polished concrete.'}
-      primaryHref={post.ctaHref || '/estimates-bidding/'}
-    />
   </BaseLayout>
 )}
 
 <style>
   .article-hero {
-    background-color: var(--dac-blue);
-    color: var(--dac-white);
-    padding-top: calc(var(--header-height) + clamp(2.75rem, 5vw, 4rem));
-    padding-bottom: clamp(2.75rem, 5vw, 4rem);
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    min-height: 475px;
+    overflow: hidden;
+    background-color: #333;
+    text-align: center;
+  }
+
+  .article-hero :global(img.article-hero__bg) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.55);
+  }
+
+  .article-hero__inner {
+    position: relative;
+    padding-block: calc(var(--header-height) + 40px) 120px;
   }
 
   .article-hero h1 {
     color: var(--dac-white);
-    font-size: clamp(1.85rem, 3.2vw, 2.75rem);
-    margin-bottom: 1rem;
+    font-size: clamp(2.25rem, 4.2vw, 60px);
+    line-height: 1.25;
+    margin: 0 0 24px;
   }
 
-  .article-meta {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.55rem;
-    font-size: 0.9rem;
-    color: rgba(255, 255, 255, 0.88);
+  .article-hero time {
+    color: var(--dac-white);
+    font-size: 20px;
+    font-weight: 600;
   }
 
   .article-content-wrap {
     padding-block: clamp(2.25rem, 4vw, 3.5rem);
-  }
-
-  .article-lead-img {
-    margin: 0 0 2rem;
-    border-radius: var(--radius-sm);
-    overflow: hidden;
-    box-shadow: var(--shadow-sm);
-  }
-
-  .article-lead-img img {
-    width: 100%;
-    height: auto;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
   }
 
   .article-tags {
