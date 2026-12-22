@@ -45,7 +45,7 @@ const icons: Record<string, string> = {
   <ul class="lb-checks">{b.items.map((i) => <li><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d={icons.check} /></svg><span set:html={i} /></li>)}</ul>
 )}
 {b.t === 'photo' && (
-  <div class:list={['lb-photo', { 'lb-photo--icon': b.small }]}><DriveImage src={b.img} alt="" width={b.small ? 80 : 550} height={b.small ? 80 : 367} widths={[320, 550, 900]} sizes="(max-width: 960px) 100vw, 550px" loading="lazy" /></div>
+  <div class:list={['lb-photo', { 'lb-photo--icon': b.small }]}><DriveImage src={b.img} alt={b.alt || ''} width={b.small ? 80 : 550} height={b.small ? 80 : 367} widths={[320, 550, 900]} sizes="(max-width: 960px) 100vw, 550px" loading="lazy" /></div>
 )}
 {b.t === 'callout' && (
   <article class:list={['lb-callout', { 'lb-callout--side': !dark && !b.photo, 'lb-callout--photo': b.photo }]}>
