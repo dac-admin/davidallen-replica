@@ -42,7 +42,7 @@ let matchedBlogs = isBlogLike
     )
   : [];
 
-let matchedProjects = !isBlogLike && !isAwardsCat
+const matchedProjects = !isBlogLike && !isAwardsCat
   ? allProjects.filter(
       (p) =>
         p.categories.some((c) => c.slug === route.slug) ||
@@ -51,7 +51,7 @@ let matchedProjects = !isBlogLike && !isAwardsCat
   : [];
 
 if (!isBlogLike && !isAwardsCat && matchedProjects.length === 0) {
-  matchedProjects = allProjects.slice(0, 9);
+  throw new Error(`No projects match ${route.path}. Tag some, or redirect the page.`);
 }
 if (isBlogLike && matchedBlogs.length === 0) {
   matchedBlogs = allBlogs;

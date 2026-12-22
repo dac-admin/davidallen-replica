@@ -18,10 +18,10 @@ interface Props {
 
 const { route } = Astro.props;
 const allProjects = getProjects();
-let matched = allProjects.filter(
+const matched = allProjects.filter(
   (p) => p.industries.some((i) => i.slug === route.slug) || route.linkedPaths.includes(p.path)
 );
-if (matched.length === 0) matched = allProjects.slice(0, 6);
+if (matched.length === 0) throw new Error(`No projects match ${route.path}. Tag some, or redirect the page.`);
 
 const perPage = 10;
 const startIdx = (route.pageNum - 1) * perPage;

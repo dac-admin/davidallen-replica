@@ -8099,9 +8099,15 @@
       "path": "/category/artistic-creative-services/",
       "title": "Artistic Creative Services",
       "seoTitle": "Artistic Creative Services Projects & Guides | David Allen",
-      "metaDescription": "Explore David Allen Company artistic creative services projects and insights—showcasing commercial craftsmanship and lasting installations built since.",
+      "metaDescription": "Explore David Allen Company artistic creative services projects and insights—showcasing commercial craftsmanship and lasting installations built since 1920.",
       "robots": "index, follow",
-      "linkedPaths": []
+      "linkedPaths": [
+        "/project/will-rogers-airport/",
+        "/project/homestead-aquatic-center/",
+        "/project/jacksonville-international-airport/",
+        "/project/emmanuel-university-roberson-hall/",
+        "/project/david-allen-company-corporate-headquarters/"
+      ]
     },
     {
       "kind": "category",
@@ -8215,17 +8221,6 @@
         "/epoxy-terrazzo-vs-cementitious-terrazzo-how-to-choose-for-a-commercial-project/",
         "/epoxy-terrazzo-vs-cementitious-terrazzo-how-to-choose-for-a-commercial-project/"
       ]
-    },
-    {
-      "kind": "category",
-      "slug": "carpet-resilient-flooring",
-      "pageNum": 1,
-      "path": "/category/carpet-resilient-flooring/",
-      "title": "Carpet & Resilient Flooring",
-      "seoTitle": "Carpet & Resilient Flooring Projects & Guides | David Allen",
-      "metaDescription": "Explore David Allen Company carpet & resilient flooring projects and insights—showcasing commercial craftsmanship and lasting installations built since.",
-      "robots": "index, follow",
-      "linkedPaths": []
     },
     {
       "kind": "category",
@@ -8396,7 +8391,7 @@
       "path": "/category/polished-concrete/page/2/",
       "title": "Polished Concrete (Page 2)",
       "seoTitle": "Polished Concrete Projects & Guides – Page 2 | David Allen",
-      "metaDescription": "Explore David Allen Company polished concrete projects and insights (page 2)—showcasing commercial craftsmanship and lasting installations built since.",
+      "metaDescription": "Explore David Allen Company polished concrete projects and insights (page 2)—showcasing commercial craftsmanship and lasting installations built since 1920.",
       "robots": "index, follow",
       "linkedPaths": [
         "/project/raleigh-union-station/",
@@ -8413,7 +8408,13 @@
       "seoTitle": "Polished Topping Projects & Guides | David Allen",
       "metaDescription": "Explore David Allen Company polished topping projects and insights—showcasing commercial craftsmanship and lasting installations built since 1920.",
       "robots": "index, follow",
-      "linkedPaths": []
+      "linkedPaths": [
+        "/project/atlantic-restaurant-at-universal-studios/",
+        "/project/oak-and-star-tavern-at-universal-studios/",
+        "/project/other-worlds-mercantile-at-universal-studios/",
+        "/project/ny-life-office/",
+        "/project/alexandria-equities/"
+      ]
     },
     {
       "kind": "category",
@@ -9041,7 +9042,10 @@
       "seoTitle": "Casino Commercial Flooring Projects | David Allen",
       "metaDescription": "Explore David Allen Company's casino flooring portfolio featuring durable terrazzo, commercial tile, natural stone, and concrete finishes. Trusted by.",
       "robots": "index, follow",
-      "linkedPaths": []
+      "linkedPaths": [
+        "/project/hard-rock-casino/",
+        "/project/caesars-virginia/"
+      ]
     },
     {
       "kind": "industry",
@@ -9052,7 +9056,11 @@
       "seoTitle": "Coliseum Commercial Flooring Projects | David Allen",
       "metaDescription": "Explore David Allen Company's coliseum flooring portfolio featuring durable terrazzo, commercial tile, natural stone, and concrete finishes.",
       "robots": "index, follow",
-      "linkedPaths": []
+      "linkedPaths": [
+        "/project/spectrum-center/",
+        "/project/unc-carmichael-auditorium/",
+        "/project/cameron-stadium-duke-university/"
+      ]
     },
     {
       "kind": "industry",

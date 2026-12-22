@@ -11,6 +11,8 @@ const redirects = {
   '/about': '/about-us/',
   '/award': '/awards/',
   '/blog': '/category/blog/',
+  // No project is tagged carpet, so the old gallery address opens the service page
+  '/category/carpet-resilient-flooring': '/carpet-resilient-flooring/',
   '/contact': '/contact-us/',
   '/estimates': '/estimates-bidding/',
   '/gallery': '/projects/',
