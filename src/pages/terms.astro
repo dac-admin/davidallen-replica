@@ -1,0 +1,42 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Terms of Use', url: '/terms/' },
+];
+---
+
+<BaseLayout
+  title="Terms of Use | David Allen Company"
+  description="Terms for using the David Allen Company website: general information, project estimates, site content and links to other websites."
+  canonicalPath="/terms/"
+  breadcrumbs={breadcrumbs}
+>
+  <PageHero title="Terms of Use" breadcrumbs={breadcrumbs} />
+
+  <section class="section">
+    <div class="container prose">
+      <p>These terms cover your use of this website. If you do not agree with them, please do not use the site.</p>
+
+      <h2>General information</h2>
+      <p>This site describes David Allen Company, its services and its past projects. The articles and guides are general information. They do not replace the specifications, drawings, product instructions or professional advice for your project.</p>
+
+      <h2>Estimates and contracts</h2>
+      <p>Nothing on this site is a bid, a quote or an offer to do work. Sending a form does not create a contract.</p>
+
+      <h2>Site content</h2>
+      <p>You may view and print pages for your own reference. Please ask us before you republish text or photos from this site. Names and logos of other companies belong to their owners.</p>
+
+      <h2>Links to other websites</h2>
+      <p>Some pages link to websites we do not run. We are not responsible for what they publish.</p>
+
+      <h2>Privacy</h2>
+      <p>Our <a href="/privacy-policy/">Privacy Policy</a> explains what information this site handles.</p>
+
+      <h2>Questions</h2>
+      <p>Call <a href="tel:9198217100">(919) 821-7100</a> or email <a href="mailto:info@davidallen.com">info@davidallen.com</a>.</p>
+    </div>
+  </section>
+</BaseLayout>

@@ -4,6 +4,7 @@ import path from 'path';
 const DIST_DIR = path.resolve(process.cwd(), 'dist');
 const BASE_PATH = (process.env.BASE_PATH || '/davidallen-replica').replace(/\/+$/, '');
 const SITE_ORIGIN = (process.env.SITE_URL || 'https://dac-admin.github.io').replace(/\/+$/, '');
+const ALLOW_INDEXING = process.env.ALLOW_INDEXING === 'true';
 const FULL_BASE = `${SITE_ORIGIN}${BASE_PATH}`;
 
 const MEDIA_EXTS = new Set(['.png', '.jpg', '.jpeg', '.webp', '.gif', '.svg', '.ico', '.mp4', '.webm', '.mov', '.pdf', '.woff', '.woff2', '.ttf', '.otf', '.avif']);
@@ -24,8 +25,9 @@ if (!BASE_PATH || BASE_PATH === '/') {
 
 const files = walk(DIST_DIR);
 
-// 1. Verify zero local media files in dist/
-const localMedia = files.filter((f) => MEDIA_EXTS.has(path.extname(f).toLowerCase()));
+// 1. Verify zero local photos or videos in dist/ (the tab icon and the site's own web fonts are allowed)
+const isAllowedLocal = (f) => path.relative(DIST_DIR, f) === 'favicon.ico' || path.extname(f).toLowerCase() === '.woff2';
+const localMedia = files.filter((f) => MEDIA_EXTS.has(path.extname(f).toLowerCase()) && !isAllowedLocal(f));
 if (localMedia.length > 0) {
   console.error('ERROR: Local media files found in dist/:', localMedia);
   process.exit(1);
@@ -62,10 +64,12 @@ for (const file of htmlFiles) {
     `$1${FULL_BASE}$2`
   );
 
-  // The GitHub Pages copy is a demo: keep it out of search results so it can't compete with davidallen.com.
-  // robots.txt must keep allowing crawling, or search engines never see this tag.
-  html = html.replace(/<meta\s+name="robots"[^>]*>/gi, '');
-  html = html.replace(/<head>/i, '<head><meta name="robots" content="noindex, nofollow">');
+  // Unless the site was built for launch (ALLOW_INDEXING=true), keep every page out of search results so a demo
+  // can't compete with davidallen.com. robots.txt must keep allowing crawling, or search engines never see this tag.
+  if (!ALLOW_INDEXING) {
+    html = html.replace(/<meta\s+name="robots"[^>]*>/gi, '');
+    html = html.replace(/<head>|(?<=<!doctype html>)(?!\s*<html)/i, (m) => `${m}<meta name="robots" content="noindex, nofollow">`);
+  }
 
   fs.writeFileSync(file, html, 'utf8');
   rewrittenCount++;
@@ -89,7 +93,8 @@ const notFoundHtml = `<!doctype html>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Page Not Found | David Allen Company</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231357AA'/%3E%3Cpath d='M16 16h32v32H16z' fill='none' stroke='%23ffffff' stroke-width='4'/%3E%3Cpath d='M16 16l32 32M48 16L16 48' stroke='%23ffffff' stroke-width='4'/%3E%3C/svg%3E" />
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="${BASE_PATH}/favicon.ico" sizes="any" />
   <script>
     (function () {
       var p = window.location.pathname;
@@ -133,16 +138,33 @@ for (const file of htmlFiles) {
       unprefixedLinks.push({ file: path.relative(DIST_DIR, file), href });
       continue;
     }
-    const sub = href.slice(BASE_PATH.length).replace(/^\/+|\/+$/g, '').toLowerCase();
+    const sub = href.slice(BASE_PATH.length).replace(/^\/+|\/+$/g, '');
     const target = sub ? path.join(DIST_DIR, sub, 'index.html') : path.join(DIST_DIR, 'index.html');
     const direct = sub ? path.join(DIST_DIR, sub) : path.join(DIST_DIR, 'index.html');
     if (!fs.existsSync(target) && !fs.existsSync(direct)) {
       brokenLinks.push({ file: path.relative(DIST_DIR, file), href });
     }
   }
+  const redirect = html.match(/http-equiv="refresh" content="0;url=([^"]*)"/i);
+  if (redirect && !fs.existsSync(path.join(DIST_DIR, redirect[1].slice(BASE_PATH.length), 'index.html'))) {
+    brokenLinks.push({ file: path.relative(DIST_DIR, file), href: redirect[1] });
+  }
   for (const m of html.matchAll(/<img[^>]+src="([^"]*)"/gi)) {
     if (m[1].includes('davidallen.com/wp-content/')) wpLeaks++;
   }
+}
+
+// 6. Every sitemap address must be a real page that names itself as canonical and, on a launch build, is not noindex
+const sitemapProblems = [];
+const sitemapUrls = files
+  .filter((f) => /sitemap-\d+\.xml$/.test(f))
+  .flatMap((f) => [...fs.readFileSync(f, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]));
+for (const url of sitemapUrls) {
+  const file = path.join(DIST_DIR, url.slice(FULL_BASE.length), 'index.html');
+  const html = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
+  const canonical = html.match(/<link\s+rel="canonical"\s+href="([^"]*)"/i)?.[1];
+  if (canonical !== url) sitemapProblems.push({ url, canonical });
+  else if (ALLOW_INDEXING && /<meta\s+name="robots"\s+content="noindex/i.test(html)) sitemapProblems.push({ url, robots: 'noindex' });
 }
 
 console.log(`Prepared GitHub Pages output in dist/ for ${FULL_BASE}/`);
@@ -152,9 +174,13 @@ console.log({
   unprefixedInternalLinks: unprefixedLinks.length,
   brokenInternalLinks: brokenLinks.length,
   wpContentImgLeaks: wpLeaks,
+  sitemapUrls: sitemapUrls.length,
+  sitemapProblems: sitemapProblems.length,
+  indexingAllowed: ALLOW_INDEXING,
 });
-if (unprefixedLinks.length || brokenLinks.length || wpLeaks) {
+if (unprefixedLinks.length || brokenLinks.length || wpLeaks || sitemapProblems.length) {
   console.error('UNPREFIXED:', unprefixedLinks.slice(0, 10));
   console.error('BROKEN:', brokenLinks.slice(0, 10));
+  console.error('SITEMAP:', sitemapProblems.slice(0, 10));
   process.exit(1);
 }

@@ -1,0 +1,55 @@
+---
+import { FORM_ENDPOINT, GA_MEASUREMENT_ID } from 'astro:env/client';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHero from '@/components/PageHero.astro';
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Privacy Policy', url: '/privacy-policy/' },
+];
+---
+
+<BaseLayout
+  title="Privacy Policy | David Allen Company"
+  description="What the David Allen Company website collects, which outside services it uses, and how to contact the company about your information."
+  canonicalPath="/privacy-policy/"
+  breadcrumbs={breadcrumbs}
+>
+  <PageHero title="Privacy Policy" breadcrumbs={breadcrumbs} />
+
+  <section class="section">
+    <div class="container prose">
+      <p>This page describes what information this website handles when you visit it.</p>
+
+      <h2>Contact and estimate forms</h2>
+      <p>Our forms ask for your name, company, phone number, email address and a message about your project. One form also asks which office you want to reach.</p>
+      {FORM_ENDPOINT ? (
+        <p>When you press Submit, those details, the name of the form and the page you sent it from go to the service that receives our form messages. We use them to answer you. Nothing you type is sent before you press Submit.</p>
+      ) : (
+        <p>This is a demo site. The forms do not send or save anything you type.</p>
+      )}
+
+      <h2>Cookies and visitor statistics</h2>
+      {GA_MEASUREMENT_ID ? (
+        <p>This site uses Google Analytics to count visits, clicks on phone numbers and sent forms. Google Analytics sets cookies in your browser and sends Google details such as the pages you view, your approximate location and your type of device. We do not send it what you type in our forms, and its advertising features are turned off. If your browser sends the Global Privacy Control signal, Google Analytics does not load.</p>
+      ) : (
+        <p>This site does not set cookies and does not use visitor statistics or advertising trackers.</p>
+      )}
+
+      <h2>Services that deliver parts of this site</h2>
+      <p>Your browser contacts these services to show our pages. Like any web server, each one receives your IP address and basic details about your browser.</p>
+      <ul>
+        <li>The company that hosts this website.</li>
+        <li>Google, which stores the photos on our pages.</li>
+        <li>davidallen.com, which stores one of the fonts we use.</li>
+        <li>YouTube, only if you play a video. We use YouTube&rsquo;s privacy-enhanced player, and nothing loads from YouTube until you press play.</li>
+      </ul>
+
+      <h2>Links to other websites</h2>
+      <p>Some pages link to other websites. Their own privacy policies apply once you leave this site.</p>
+
+      <h2>Questions</h2>
+      <p>To ask about your information, call <a href="tel:9198217100">(919) 821-7100</a>, email <a href="mailto:info@davidallen.com">info@davidallen.com</a>, or write to David Allen Company, 150 Rush Street, Raleigh, NC 27603.</p>
+    </div>
+  </section>
+</BaseLayout>

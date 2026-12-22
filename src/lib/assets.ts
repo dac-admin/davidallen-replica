@@ -77,6 +77,20 @@ export function isDriveImageUrl(url: string): boolean {
   return /^https:\/\/lh3\.googleusercontent\.com\/d\/[A-Za-z0-9_-]+/.test(url);
 }
 
+/** Widths for full-width photos. Preload tags and <img> tags must share one list, or phones download the photo twice. */
+const FULL_WIDTHS = [480, 640, 750, 828, 1080, 1280, 1600, 1920];
+
+/** Phone-size full-width photos use a slightly stronger compression (l65): no visible change, about 25% fewer bytes. */
+export function buildFullWidthSrcSet(baseCdnUrl: string): string {
+  const clean = baseCdnUrl.replace(/=w\d+.*$/, '');
+  return FULL_WIDTHS.map((w) => `${clean}=w${w}-rw${w <= 1080 ? '-l65' : ''} ${w}w`).join(', ');
+}
+
+/** Google's resizer drops transparency, so PNG, GIF and SVG files are always used at their stored size. */
+export function canResize(asset: AssetEntry): boolean {
+  return isDriveImageUrl(asset.cdnUrl) && asset.type !== 'svg' && !/\.(png|gif|svg)$/i.test(asset.filename || asset.originalUrl || '');
+}
+
 export function buildDriveSrcSet(baseCdnUrl: string, widths: number[]): string {
   const clean = baseCdnUrl.replace(/=w\d+.*$/, '');
   return widths.map((w) => `${clean}=w${w}-rw ${w}w`).join(', ');

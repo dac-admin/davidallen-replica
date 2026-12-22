@@ -1,4 +1,6 @@
 ---
+import { FORM_ENDPOINT } from 'astro:env/client';
+
 export interface Props {
   formTitle?: string;
   /** Adds the "Which location" question (Office Locations page) */
@@ -10,7 +12,10 @@ const offices = ['Corporate', 'Washington, DC', 'Charlotte, NC', 'South Florida'
 ---
 
 {formTitle && <h2 class="dac-heading">{formTitle}</h2>}
-<form class="dac-form" data-dac-form novalidate>
+<form class="dac-form" data-dac-form data-endpoint={FORM_ENDPOINT} action={FORM_ENDPOINT} method="post" novalidate>
+  <input type="hidden" name="form" value={formTitle || 'Contact'} />
+  <input type="hidden" name="page" value={Astro.url.pathname} />
+  <div class="dac-form__trap" aria-hidden="true"><label>Leave this empty<input name="website" type="text" tabindex="-1" autocomplete="off" /></label></div>
   <fieldset>
     <legend>Name <em>(Required)</em></legend>
     <div class="dac-form__row">
@@ -40,7 +45,7 @@ const offices = ['Corporate', 'Washington, DC', 'Charlotte, NC', 'South Florida'
   </label>
   <p class="dac-form__count"><span data-count>0</span> of 600 max characters</p>
   <button type="submit" class="btn dac-form__submit">Submit</button>
-  <div class="dac-form__status" role="status" aria-live="polite" hidden></div>
+  <div class="dac-form__status" role="status" tabindex="-1" hidden></div>
 </form>
 
 <style>
@@ -122,10 +127,23 @@ const offices = ['Corporate', 'Washington, DC', 'Charlotte, NC', 'South Florida'
   .dac-form__submit:hover {
     background: var(--dac-blue-dark);
   }
+  .dac-form__submit:disabled {
+    opacity: 0.6;
+    cursor: default;
+  }
+  .dac-form__trap {
+    position: absolute;
+    left: -9999px;
+  }
   .dac-form__status {
+    line-height: 1.4;
     padding: 15px;
     background: var(--dac-blue-tint);
     color: var(--dac-ink-dark);
+  }
+  .dac-form__status.is-error {
+    background: #fdecea;
+    color: #9c1c12;
   }
   @media (max-width: 600px) {
     .dac-form__row {
@@ -136,24 +154,72 @@ const offices = ['Corporate', 'Washington, DC', 'Charlotte, NC', 'South Florida'
 
 <script is:inline>
   document.querySelectorAll('[data-dac-form]').forEach((form) => {
-    form.addEventListener('submit', (e) => {
+    const f = form.elements;
+    const status = form.querySelector('.dac-form__status');
+    const button = form.querySelector('[type=submit]');
+    const count = form.querySelector('[data-count]');
+    const callUs = 'Please call (919) 821-7100 or email info@davidallen.com.';
+
+    const show = (text, isError = false) => {
+      status.textContent = text;
+      status.classList.toggle('is-error', isError);
+      status.hidden = false;
+      status.focus();
+    };
+
+    const validate = () => {
+      const blank = 'Please fill out this field.';
+      form.querySelectorAll('input[type=text][required], textarea[required]').forEach((el) => el.setCustomValidity(el.value.trim() ? '' : blank));
+      const digits = f.phone.value.replace(/\D/g, '').length;
+      f.phone.setCustomValidity(digits >= 10 ? '' : 'Please enter a phone number with area code.');
+      const same = f.emailConfirm.value.trim().toLowerCase() === f.email.value.trim().toLowerCase();
+      f.emailConfirm.setCustomValidity(same ? '' : 'The two email addresses do not match.');
+      return form.reportValidity();
+    };
+
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const status = form.querySelector('.dac-form__status');
-      const confirm = form.elements.emailConfirm;
-      confirm.setCustomValidity(confirm.value === form.elements.email.value ? '' : 'The two email addresses do not match.');
-      if (!form.checkValidity()) {
-        form.reportValidity();
+      status.hidden = true;
+      if (button.disabled || !validate()) return;
+
+      const endpoint = form.dataset.endpoint;
+      if (!endpoint) {
+        show(`This is a demo site, so your message was not sent. ${callUs}`);
         return;
       }
-      if (status) {
-        status.hidden = false;
-        status.textContent =
-          'This is a demo site, so your message was not sent. Please call (919) 821-7100 or email info@davidallen.com.';
+      const notSent = `Your message was not sent. ${callUs}`;
+      // Only a bot fills in the hidden field
+      if (f.website.value) {
+        show(notSent, true);
+        return;
+      }
+
+      const data = new FormData(form);
+      data.delete('website');
+      data.delete('emailConfirm');
+      button.disabled = true;
+      button.textContent = 'Sending';
+      const abort = new AbortController();
+      const timer = setTimeout(() => abort.abort(), 20000);
+      try {
+        const res = await fetch(endpoint, { method: 'POST', body: data, headers: { Accept: 'application/json' }, signal: abort.signal });
+        if (!res.ok) throw new Error(`Form endpoint answered ${res.status}`);
+        form.reset();
+        count.textContent = '0';
+        show('Thank you. Your message was sent.');
+        window.dacTrack?.('contact_form_submit', { form_name: f.form.value });
+      } catch (err) {
+        console.error(err);
+        // On a timeout the message may have arrived, so do not claim it was lost
+        show(abort.signal.aborted ? `We could not confirm that your message was sent. ${callUs}` : notSent, true);
+      } finally {
+        clearTimeout(timer);
+        button.disabled = false;
+        button.textContent = 'Submit';
       }
     });
-    form.elements.message.addEventListener('input', (e) => {
-      form.querySelector('[data-count]').textContent = e.target.value.length;
-    });
-    form.addEventListener('input', () => form.elements.emailConfirm.setCustomValidity(''));
+
+    f.message.addEventListener('input', () => (count.textContent = f.message.value.length));
+    form.addEventListener('input', () => [...f].forEach((el) => el.setCustomValidity?.('')));
   });
 </script>
