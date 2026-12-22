@@ -2,24 +2,25 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
 import ContactColumns from '@/components/ContactColumns.astro';
+import OfficeCards from '@/components/OfficeCards.astro';
+import { offices, officeSchema } from '@/lib/locations';
 import { getSeoForPath } from '@/lib/content';
 
 const seo = getSeoForPath('/office-locations/');
 
 const email = 'info@davidallen.com';
-const offices = [
-  { label: 'Corporate', phone: '(919) 821-7100', lines: [email, '150 Rush St.', 'Raleigh, NC 27603'] },
-  { label: 'Washington, DC', phone: '(703) 690-4422', lines: [email, '6775 Kennedy Rd #18', 'Warrenton, VA 20187'] },
-  { label: 'Charlotte, NC', phone: '(980) 259-1306', lines: [email] },
-  { label: 'South Florida', phone: '(954) 315-1749', lines: [email, '2881 E Oakland Park Blvd', 'Fort Lauderdale, FL 33306'] },
-  { label: 'Columbia, SC', phone: '(803) 926-1040', lines: [email, '108 White Oak Ln', 'Lexington, SC 29073'] },
-];
+const desks = offices.map((o) => ({
+  label: o.label,
+  phone: o.phone,
+  lines: o.street ? [email, o.street, `${o.city}, ${o.region} ${o.zip}`] : [email],
+}));
 ---
 
 <BaseLayout
   title={seo?.title || 'Office Locations | David Allen Company'}
-  description={seo?.description || 'David Allen Company office locations across Raleigh HQ, Northern Virginia/DC, South Florida, Columbia SC, Charlotte, and Birmingham.'}
+  description={seo?.description || 'David Allen Company office locations across Raleigh HQ, Northern Virginia/DC, South Florida, Columbia SC, and Charlotte.'}
   canonicalPath="/office-locations/"
+  jsonLd={offices.filter((o) => o.verified).map(officeSchema)}
   breadcrumbs={[
     { name: 'Home', url: '/' },
     { name: 'Office Locations', url: '/office-locations/' },
@@ -40,6 +41,8 @@ const offices = [
     formTitle="Have a Question?"
     askLocation={true}
     intro="National Contractor with concentration in the <strong>Southeast, Mid-Atlantic,</strong> and <strong>South Atlantic</strong>."
-    desks={offices}
+    desks={desks}
   />
+
+  <OfficeCards heading="Find Projects Near an Office" offices={offices} showAreas={true} />
 </BaseLayout>

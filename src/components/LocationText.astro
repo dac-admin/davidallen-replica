@@ -1,0 +1,38 @@
+---
+import type { TextSection } from '@/lib/locations';
+const { sections } = Astro.props as { sections: TextSection[] };
+---
+
+<section class="section loc-text">
+  <div class="container">
+    {sections.map((s) => (
+      <div class="loc-text__block">
+        <h2 class="dac-heading">{s.heading}</h2>
+        {s.paragraphs.map((p) => <p set:html={p} />)}
+      </div>
+    ))}
+    <slot />
+  </div>
+</section>
+
+<style>
+  .loc-text {
+    font-size: 18px;
+    line-height: 1.5;
+    color: var(--dac-ink);
+  }
+  .loc-text__block + .loc-text__block {
+    margin-top: 48px;
+  }
+  .loc-text p {
+    margin: 0 0 16px;
+  }
+  .loc-text p :global(a) {
+    text-decoration: underline;
+  }
+  @media (max-width: 768px) {
+    .loc-text :global(.dac-heading) {
+      font-size: 32px;
+    }
+  }
+</style>
