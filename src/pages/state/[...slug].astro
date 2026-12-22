@@ -6,6 +6,7 @@ import LocationProjects from '@/components/LocationProjects.astro';
 import LocationText from '@/components/LocationText.astro';
 import OfficeCards from '@/components/OfficeCards.astro';
 import { cities, getAwardsBySlug, getOffices, getStateContent } from '@/lib/locations';
+import tilePhotos from '@/data/tile-photos.json';
 import { getTaxonomyRoutes, getProjects, type TaxonomyRoute } from '@/lib/siteData';
 
 export function getStaticPaths() {
@@ -32,6 +33,9 @@ const startIdx = (route.pageNum - 1) * perPage;
 const items = matched.slice(startIdx, startIdx + perPage).length ? matched.slice(startIdx, startIdx + perPage) : matched.slice(0, perPage);
 
 const stateName = route.title.replace(/ Commercial.*$/, '');
+// Same photo as this state's tile on /states/, except where that one doesn't fill a wide header
+const HERO_PROJECT: Record<string, string> = { florida: 'winter-park-library-events-center', virginia: 'caesars-virginia' };
+const heroImage = allProjects.find((p) => p.slug === HERO_PROJECT[route.slug])?.heroImage || (tilePhotos as Record<string, string>)[`state:${stateName}`] || matched[0]?.heroImage;
 const inState = stateName === 'District of Columbia' ? 'the District of Columbia' : stateName;
 // The write-up, cities, awards and office go on the first page only, so later pages don't repeat them
 const content = route.pageNum === 1 ? getStateContent(route.slug) : undefined;
@@ -53,17 +57,18 @@ const siblingPages = getTaxonomyRoutes()
   breadcrumbs={[
     { name: 'Home', url: '/' },
     { name: 'States', url: '/states/' },
-    { name: route.title, url: route.path },
+    { name: stateName, url: route.path },
   ]}
 >
   <PageHero
     eyebrow={route.pageNum > 1 ? `Projects by State • Page ${route.pageNum}` : 'Projects by State'}
     title={route.title}
     lead={route.metaDescription}
+    backgroundImage={heroImage}
     breadcrumbs={[
       { name: 'Home', url: '/' },
       { name: 'States', url: '/states/' },
-      { name: route.title, url: route.path },
+      { name: stateName, url: route.path },
     ]}
   />
 

@@ -20,7 +20,7 @@ const { title, lead, backgroundImage, breadcrumbs, kicker, wide = false, tall = 
 // How far the original darkens each page's photo (1 = not at all)
 const DIM: Record<string, number> = {
   terrazzo: 1, tile: 1, stone: 1, 'polished-concrete': 1, underlayment: 1, 'carpet-resilient-flooring': 1,
-  'office-locations': 1, resources: 1, 'our-work': 0.73, 'estimates-bidding': 0.6, states: 0.64, careers: 0.77, projects: 0.66,
+  'office-locations': 1, resources: 1, 'our-work': 0.73, 'estimates-bidding': 0.6, states: 0.64, state: 0.6, locations: 0.65, careers: 0.77, projects: 0.66,
 };
 const here = Astro.url.pathname.replace(import.meta.env.BASE_URL.replace(/\/$/, ''), '').split('/').filter(Boolean)[0] || '';
 const dim = DIM[here] ?? 0.82;
@@ -83,6 +83,14 @@ const showCrumbs = !wide && !tall && !kicker && breadcrumbs && breadcrumbs.lengt
     overflow: hidden;
   }
 
+  .page-hero--solid {
+    background-color: var(--dac-blue-dark);
+  }
+
+  .page-hero--solid .page-hero__kicker {
+    color: var(--dac-white);
+  }
+
   .page-hero--wide {
     min-height: 457px;
     padding: 200px 0 80px;
@@ -129,7 +137,7 @@ const showCrumbs = !wide && !tall && !kicker && breadcrumbs && breadcrumbs.lengt
   }
 
   .breadcrumbs--hero {
-    margin-bottom: 0;
+    margin-bottom: 8px;
   }
 
   .breadcrumbs--hero ol {
@@ -138,15 +146,15 @@ const showCrumbs = !wide && !tall && !kicker && breadcrumbs && breadcrumbs.lengt
     font-weight: 600;
     line-height: 26px;
     gap: 0 5px;
-    color: var(--dac-red);
+    color: var(--dac-white);
   }
 
   .breadcrumbs--hero a {
-    color: var(--dac-red);
+    color: var(--dac-white);
   }
 
   .breadcrumbs--hero a:hover {
-    color: var(--dac-white);
+    text-decoration: underline;
   }
 
   .breadcrumbs--hero li:not(:last-child)::after {
