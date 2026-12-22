@@ -1,319 +1,108 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHero from '@/components/PageHero.astro';
-import JobCard from '@/components/JobCard.astro';
-import { getJobs, getSeoForPath } from '@/lib/content';
 
-const jobs = getJobs();
-const seo = getSeoForPath('/careers/');
-const departments = [...new Set(jobs.map((j) => j.department).filter(Boolean))].sort();
-const states = [...new Set(jobs.map((j) => j.state).filter(Boolean))].sort();
-
-const title = seo?.seoTitle || seo?.title || 'Careers in Commercial Flooring | David Allen Company';
-const description =
-  seo?.metaDescription ||
-  seo?.description ||
-  'Build your career with David Allen Company—an employee-owned ESOP commercial terrazzo, tile, stone, and specialty flooring leader since 1920.';
+const types = ['Freelance', 'Full Time', 'Internship', 'Part Time', 'Temporary'];
+const crumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Careers', url: '/careers/' },
+];
 ---
 
 <BaseLayout
-  title={title}
-  description={description}
+  title="Careers | David Allen Company"
+  description="Career opportunities at David Allen Company, a commercial terrazzo, tile and stone contractor founded in 1920 and based in Raleigh, NC."
   canonicalPath="/careers/"
-  breadcrumbs={[
-    { name: 'Home', url: '/' },
-    { name: 'Careers', url: '/careers/' },
-  ]}
+  breadcrumbs={crumbs}
 >
   <PageHero
     title="Career Opportunities at David Allen"
-    lead="Build landmark commercial spaces alongside the nation's premier terrazzo, tile, natural stone, and specialty flooring craftspeople—backed by ESOP employee ownership and full benefits."
     backgroundImage="https://davidallen.com/wp-content/uploads/2025/01/David-Allen-Company-Installers.png"
-    breadcrumbs={[
-      { name: 'Home', url: '/' },
-      { name: 'Careers', url: '/careers/' },
-    ]}
+    breadcrumbs={crumbs}
   />
 
   <section class="section">
     <div class="container">
-      <div class="careers-benefits">
-        <div class="benefit-box">
-          <h3>Employee Stock Ownership (ESOP)</h3>
-          <p>Every eligible employee-owner shares directly in David Allen Company&rsquo;s long-term growth and financial success.</p>
+      <h2 class="dac-heading">Current Openings</h2>
+      <form class="jobs" data-jobs aria-label="Search jobs">
+        <div class="jobs__search">
+          <input type="search" name="keywords" placeholder="Keywords" aria-label="Keywords" />
+          <div>
+            <input type="search" name="location" placeholder="Location" aria-label="Location" />
+            <label class="jobs__remote"><input type="checkbox" name="remote" /> Remote positions only</label>
+          </div>
+          <button type="submit">Search Jobs</button>
         </div>
-        <div class="benefit-box">
-          <h3>Comprehensive Benefits</h3>
-          <p>Medical, dental, vision insurance, 401(k) retirement plan, paid time off, and competitive industry compensation.</p>
+        <div class="jobs__types">
+          {types.map((t) => <label><input type="checkbox" name="type" value={t} checked /> {t}</label>)}
         </div>
-        <div class="benefit-box">
-          <h3>Apprenticeship &amp; Growth</h3>
-          <p>Hands-on mentorship from master terrazzo, tile, and stone craftspeople with clear paths into supervision and management.</p>
-        </div>
-        <div class="benefit-box">
-          <h3>Landmark Projects</h3>
-          <p>Work on iconic airports, hospitals, universities, stadiums, hotels, and civic landmarks across 20+ states.</p>
-        </div>
-      </div>
-
-      <div class="careers-header">
-        <div>
-          <h2 class="dac-heading" style="margin-bottom:0;">Current Openings ({jobs.length})</h2>
-        </div>
-
-        {departments.length > 1 && (
-          <div class="careers-filters" aria-label="Filter jobs">
-            <label for="job-filter-state" class="sr-only">Filter by state</label>
-            <select id="job-filter-state">
-              <option value="all">All Locations ({jobs.length})</option>
-              {states.map((st) => (
-                <option value={st}>{st}</option>
-              ))}
-            </select>
-            <label for="job-filter-dept" class="sr-only">Filter by department</label>
-            <select id="job-filter-dept">
-              <option value="all">All Departments</option>
-              {departments.map((d) => (
-                <option value={d}>{d}</option>
-              ))}
-            </select>
-          </div>
-        )}
-      </div>
-
-      <div class="jobs-grid" id="jobs-grid">
-        {jobs.map((job) => (
-          <div class="job-item" data-state={job.state || ''} data-dept={job.department || ''}>
-            <JobCard
-              title={job.title}
-              href={`/careers/${job.slug}/`}
-              location={job.location}
-              employmentType={job.employmentTypeLabel}
-              department={job.department}
-              summary={job.summary}
-              datePosted={job.datePosted}
-            />
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <section id="apply" class="section section--light">
-    <div class="container container--narrow">
-      <div class="apply-card">
-        <span class="eyebrow">Apply Today</span>
-        <h2 class="font-serif">Submit Your Career Application</h2>
-        <p>
-          Interested in joining our team? Complete the form below or email your resume directly to <a href="mailto:info@davidallen.com">info@davidallen.com</a>. For immediate inquiries, call Corporate HQ at <a href="tel:9198217100">(919) 821-7100</a>.
-        </p>
-
-        <form class="dac-form" data-dac-apply novalidate>
-          <div class="dac-form__row">
-            <div class="dac-form__field">
-              <label for="app-name">Full Name *</label>
-              <input id="app-name" name="name" type="text" required autocomplete="name" />
-            </div>
-            <div class="dac-form__field">
-              <label for="app-email">Email Address *</label>
-              <input id="app-email" name="email" type="email" required autocomplete="email" />
-            </div>
-          </div>
-          <div class="dac-form__row">
-            <div class="dac-form__field">
-              <label for="app-phone">Phone Number *</label>
-              <input id="app-phone" name="phone" type="tel" required autocomplete="tel" />
-            </div>
-            <div class="dac-form__field">
-              <label for="app-role">Position of Interest *</label>
-              <select id="app-role" name="role" required>
-                <option value="">Select a position...</option>
-                {jobs.map((j) => (
-                  <option value={j.title}>{j.title} — {j.city || j.location}</option>
-                ))}
-                <option value="General Field / Craft Application">General Field / Craft Application</option>
-              </select>
-            </div>
-          </div>
-          <div class="dac-form__field">
-            <label for="app-exp">Relevant Experience &amp; Qualifications *</label>
-            <textarea id="app-exp" name="experience" rows="5" required placeholder="Briefly share your commercial flooring, estimating, project management, or trade experience..."></textarea>
-          </div>
-          <div class="dac-form__actions">
-            <button type="submit" class="btn btn--red">Submit Application</button>
-            <span class="apply-eoe">David Allen Company is an Equal Opportunity Employer.</span>
-          </div>
-          <div class="dac-form__status" role="status" aria-live="polite" hidden></div>
-        </form>
-      </div>
+        <p class="jobs__none" role="status">No openings listed right now. Call <a href="tel:9198217100">(919) 821-7100</a>.</p>
+      </form>
     </div>
   </section>
 </BaseLayout>
 
 <style>
-  .careers-benefits {
+  .jobs {
+    margin-top: 30px;
+    font-size: 18px;
+  }
+  .jobs__search {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 1.25rem;
-    margin-bottom: 3.5rem;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 20px;
+    padding: 20px;
+    background: #eee;
   }
-
-  .benefit-box {
-    background: var(--dac-bg-light);
-    border-top: 3px solid var(--dac-blue);
-    padding: 1.35rem 1.5rem;
-    border-radius: var(--radius-sm);
+  @media (max-width: 700px) {
+    .jobs__search {
+      grid-template-columns: 1fr;
+    }
   }
-
-  .benefit-box h3 {
-    font-size: 1.08rem;
-    color: var(--dac-blue);
-    margin-bottom: 0.45rem;
+  .jobs input[type='search'] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #e6e6e6;
+    border-radius: 4px;
+    background: #fcfcfc;
+    font: inherit;
   }
-
-  .benefit-box p {
+  .jobs__remote {
+    display: block;
+    margin-top: 10px;
+  }
+  .jobs button {
+    grid-column: 1 / -1;
+    padding: 9px 12px;
+    border: 0;
+    border-radius: 4px;
+    background: var(--dac-link);
+    color: #fff;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+  .jobs button:hover {
+    background: var(--dac-blue);
+  }
+  .jobs__types {
+    display: flex;
+    flex-wrap: wrap;
+    background: #f9f9f9;
+    border-block: 1px solid #eee;
+  }
+  .jobs__types label {
+    padding: 14px 20px;
+    border-right: 1px solid #eee;
+  }
+  .jobs__none {
     margin: 0;
-    font-size: 0.92rem;
-    color: var(--dac-ink-body);
-  }
-
-  .careers-header {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 1.25rem;
-    margin-bottom: 1.75rem;
-  }
-
-  .careers-header h2 {
-    color: var(--dac-blue);
-    margin: 0;
-  }
-
-  .careers-filters {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-  }
-
-  .careers-filters select {
-    font-family: var(--font-sans);
-    font-size: 0.9rem;
-    padding: 0.55rem 0.9rem;
-    border: 1px solid var(--dac-border-strong);
-    border-radius: var(--radius-sm);
-    background: var(--dac-white);
-    color: var(--dac-ink-dark);
-  }
-
-  .jobs-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
-    gap: 1.5rem;
-  }
-
-  .apply-card {
-    background: var(--dac-white);
-    border: 1px solid var(--dac-border);
-    border-top: 4px solid var(--dac-blue);
-    padding: clamp(1.75rem, 3vw, 2.75rem);
-    border-radius: var(--radius-sm);
-    box-shadow: var(--shadow-sm);
-  }
-
-  .apply-card h2 {
-    color: var(--dac-blue);
-    margin-bottom: 0.5rem;
-  }
-
-  .dac-form {
-    display: flex;
-    flex-direction: column;
-    gap: 1.1rem;
-    margin-top: 1.5rem;
-  }
-
-  .dac-form__row {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 1.1rem;
-  }
-
-  .dac-form__field {
-    display: flex;
-    flex-direction: column;
-    gap: 0.35rem;
-  }
-
-  .dac-form__field label {
-    font-size: 0.875rem;
-    font-weight: 600;
-    color: var(--dac-ink-dark);
-  }
-
-  .dac-form__field input,
-  .dac-form__field select,
-  .dac-form__field textarea {
-    font-family: var(--font-sans);
-    font-size: 0.95rem;
-    padding: 0.7rem 0.85rem;
-    border: 1px solid var(--dac-border-strong);
-    border-radius: var(--radius-sm);
-  }
-
-  .dac-form__actions {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 1rem;
-  }
-
-  .apply-eoe {
-    font-size: 0.85rem;
-    color: var(--dac-ink-muted);
-    font-style: italic;
-  }
-
-  .dac-form__status {
-    padding: 0.9rem 1rem;
-    background: var(--dac-blue-tint);
-    border-left: 4px solid var(--dac-blue);
-    font-size: 0.9375rem;
+    padding: 24px 20px;
+    border-bottom: 1px solid #eee;
   }
 </style>
 
 <script is:inline>
-  (() => {
-    const stateSel = document.getElementById('job-filter-state');
-    const deptSel = document.getElementById('job-filter-dept');
-    const items = document.querySelectorAll('#jobs-grid .job-item');
-    const applyFilter = () => {
-      const st = stateSel ? stateSel.value : 'all';
-      const dp = deptSel ? deptSel.value : 'all';
-      items.forEach((el) => {
-        const matchSt = st === 'all' || el.getAttribute('data-state') === st;
-        const matchDp = dp === 'all' || el.getAttribute('data-dept') === dp;
-        el.style.display = matchSt && matchDp ? '' : 'none';
-      });
-    };
-    stateSel?.addEventListener('change', applyFilter);
-    deptSel?.addEventListener('change', applyFilter);
-
-    const form = document.querySelector('[data-dac-apply]');
-    form?.addEventListener('submit', (e) => {
-      e.preventDefault();
-      if (!form.checkValidity()) {
-        form.reportValidity();
-        return;
-      }
-      const status = form.querySelector('.dac-form__status');
-      if (status) {
-        status.hidden = false;
-        status.textContent =
-          'Thank you for applying to David Allen Company! Our recruiting team has received your submission. You may also email your resume to info@davidallen.com or call (919) 821-7100.';
-      }
-      form.reset();
-    });
-  })();
+  document.querySelector('[data-jobs]')?.addEventListener('submit', (e) => e.preventDefault());
 </script>

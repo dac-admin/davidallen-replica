@@ -5,35 +5,6 @@ import { resolveAsset, isDriveImageUrl } from '@/lib/assets';
 
 const DATA_DIR = path.resolve(process.cwd(), 'src/data');
 
-export interface JobListing {
-  title: string;
-  slug: string;
-  canonicalPath: string;
-  department: string;
-  location: string;
-  city?: string;
-  state?: string;
-  postalCode?: string;
-  office?: string;
-  employmentType: string;
-  employmentTypeLabel: string;
-  workMode?: string;
-  travelRequired?: string;
-  experienceLevel?: string;
-  datePosted: string;
-  validThrough?: string;
-  compensationSummary?: string;
-  seoTitle: string;
-  metaDescription: string;
-  summary: string;
-  applyEmail?: string;
-  applyPhone?: string;
-  applyUrl?: string;
-  featured?: boolean;
-  jsonLd: Record<string, unknown>;
-  bodyMarkdown: string;
-}
-
 export interface BlogPost {
   title: string;
   slug: string;
@@ -116,14 +87,6 @@ export function normalizePath(p: string): string {
   if (!clean.startsWith('/')) clean = `/${clean}`;
   if (!clean.endsWith('/') && !clean.includes('.')) clean = `${clean}/`;
   return clean.toLowerCase();
-}
-
-let cachedJobs: JobListing[] | null = null;
-export function getJobs(): JobListing[] {
-  if (cachedJobs) return cachedJobs;
-  const raw = readJsonSafe<{ jobs?: JobListing[] } | JobListing[]>('jobs.json', { jobs: [] });
-  cachedJobs = Array.isArray(raw) ? raw : (raw.jobs || []);
-  return cachedJobs;
 }
 
 let cachedBlogs: BlogPost[] | null = null;
