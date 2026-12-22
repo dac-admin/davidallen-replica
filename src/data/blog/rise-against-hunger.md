@@ -55,10 +55,10 @@ For the **fourth consecutive year**, David Allen Company partnered with **Rise A
 
 ## Teamwork Beyond the Jobsite
 
-Every day on commercial construction sites and inside our offices, David Allen Company succeeds through coordination, precision, and looking out for one another. Hosting our annual Rise Against Hunger meal packaging line channels that exact same energy into serving communities facing food insecurity around the world.
+Every day on commercial construction sites and inside our offices, David Allen Company succeeds through coordination, precision, and looking out for one another. Hosting a Rise Against Hunger meal packaging event channels that same energy into serving communities facing food insecurity around the world.
 
-From measuring and sealing meal bags to boxing shipments at record pace, the event proves that meaningful service and genuine camaraderie go hand in hand—reflecting our mission to treat our teammates, partners, and neighbors with dignity and respect.
+The event proves that meaningful service and genuine camaraderie go hand in hand—reflecting our mission to treat our teammates, partners, and neighbors with dignity and respect.
 
 ## Learn More About Life at David Allen Company
 
-Community stewardship is a core part of who we have been since 1920. Read more about [our company values and history](/about-us/), explore [open careers across our Southeast and Mid-Atlantic offices](/careers/), or [connect with our team](/contact-us/).
+Community stewardship is a core part of who we have been since 1920. Read more about [our company values and history](/about-us/), visit our [careers page](/careers/), or [connect with our team](/contact-us/).

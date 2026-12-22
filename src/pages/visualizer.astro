@@ -8,17 +8,19 @@ import { getSeoForPath } from '@/lib/content';
 const samples = getSamples();
 const seo = getSeoForPath('/visualizer/');
 
-const palettes = [
-  { name: 'Classic Architectural White', matrix: '#F3F1EC', chips: ['#C8C4BC', '#8C929A', '#D9D5CE'], code: 'DAC-E-1' },
-  { name: 'Coastal Slate & Glass', matrix: '#465B73', chips: ['#9BB5CE', '#E5EEF5', '#233447'], code: 'DAC-CC-1' },
-  { name: 'Warm Limestone & Amber', matrix: '#D7CBB8', chips: ['#A99579', '#F4EFE6', '#6F5E4B'], code: 'DAC-CC-2' },
-  { name: 'Charcoal & Mother-of-Pearl', matrix: '#2D3138', chips: ['#EAECEF', '#8B95A5', '#5C6470'], code: 'DAC-M&E-1' },
-];
+const line = (s, label) => (s.paragraphs.find((p) => p.startsWith(label)) || '').slice(label.length).trim();
+const options = samples.map((s) => ({
+  code: s.title.replace('Terrazzo Sample ', ''),
+  colors: line(s, 'Featured Colors:'),
+  type: line(s, 'Type:'),
+  image: s.heroImage,
+  path: s.path,
+}));
 ---
 
 <BaseLayout
   title={seo?.title || 'Terrazzo Design Visualizer | David Allen Company'}
-  description={seo?.description || 'Preview custom epoxy terrazzo color palettes, marble and glass aggregate blends, and sample plaques before ordering physical samples from David Allen Company.'}
+  description={seo?.description || 'See David Allen Company terrazzo samples up close.'}
   canonicalPath="/visualizer/"
   breadcrumbs={[
     { name: 'Home', url: '/' },
@@ -29,7 +31,7 @@ const palettes = [
   <PageHero
     eyebrow="Custom Terrazzo Design"
     title={seo?.h1 || 'Terrazzo Design Visualizer'}
-    lead="Preview custom epoxy terrazzo color palettes, marble and glass aggregate blends, and architectural floor layouts before requesting physical samples."
+    lead="See our terrazzo samples up close."
     backgroundImage="https://davidallen.com/wp-content/uploads/2026/06/WillRogersAirport1.jpg"
     breadcrumbs={[
       { name: 'Home', url: '/' },
@@ -40,146 +42,61 @@ const palettes = [
 
   <section class="section">
     <div class="container">
-      <div class="vis-intro">
-        <h2 class="dac-heading">Explore Custom Terrazzo Palettes</h2>
-        <p>
-          Preview custom epoxy terrazzo color palettes, marble and glass aggregate blends, and architectural floor layouts before requesting physical samples from David Allen Company. Use our interactive palette explorer below for your lobby, concourse, or institutional space, then contact our Raleigh headquarters at <a href="tel:9198217100">(919) 821-7100</a> to order custom color plaques for your project submittal.
-        </p>
-      </div>
-
-      <div class="vis-stage" id="vis-stage">
-        <div class="vis-preview" id="vis-preview" style="background-color:#F3F1EC;">
-          <div class="vis-preview__label">
-            <span id="vis-code">DAC-E-1</span>
-            <strong id="vis-name">Classic Architectural White</strong>
-          </div>
+      <h2 class="dac-heading">Explore Terrazzo Samples</h2>
+      <div class="vis-stage">
+        <div class="vis-preview">
+          {options.map((o, i) => (
+            <div class="vis-photo" data-panel={i} hidden={i > 0}>
+              <DriveImage src={o.image} alt={`Terrazzo sample ${o.code}: ${o.colors}`} width={900} height={700} widths={[480, 900]} sizes="(max-width: 860px) 100vw, 640px" loading={i === 0 ? 'eager' : 'lazy'} />
+              <div class="vis-preview__label"><strong>{o.code}</strong><span>{o.type}</span></div>
+            </div>
+          ))}
         </div>
         <div class="vis-controls">
-          <h3>Select a Matrix &amp; Aggregate Palette</h3>
+          <h3>Select a Sample</h3>
           <div class="vis-swatches">
-            {palettes.map((p, idx) => (
-              <button
-                type="button"
-                class={`vis-swatch ${idx === 0 ? 'is-active' : ''}`}
-                data-matrix={p.matrix}
-                data-name={p.name}
-                data-code={p.code}
-                data-chips={p.chips.join(',')}
-              >
-                <span class="vis-swatch__dot" style={`background:${p.matrix};`}></span>
-                <span>
-                  <strong>{p.name}</strong>
-                  <small>Series {p.code}</small>
-                </span>
+            {options.map((o, i) => (
+              <button type="button" class:list={['vis-swatch', { 'is-active': i === 0 }]} aria-pressed={i === 0 ? 'true' : 'false'} data-pick={i}>
+                <DriveImage src={o.image} decorative={true} width={56} height={56} widths={[160]} sizes="56px" class="vis-swatch__img" />
+                <span><strong>{o.code}</strong>{o.colors}</span>
               </button>
             ))}
           </div>
-          <a href="/estimates-bidding/" class="btn btn--red" style="margin-top:1.5rem;">Order Physical Sample Plaque</a>
+          <a href="/contact-us/" class="btn btn--red" style="margin-top:1.5rem;">Ask About a Sample</a>
         </div>
       </div>
-
-      {samples.length > 0 && (
-        <div style="margin-top:3.5rem;">
-          <h2 class="dac-heading">Featured Terrazzo Sample Series</h2>
-          <div class="grid grid--4">
-            {samples.map((s) => (
-              <article class="card">
-                {s.heroImage && (
-                  <a href={s.path} class="card__media" tabindex="-1" aria-hidden="true">
-                    <DriveImage src={s.heroImage} alt={s.title} width={480} height={360} widths={[360, 480]} loading="lazy" />
-                  </a>
-                )}
-                <div class="card__body">
-                  <h3 class="card__title"><a href={s.path}>{s.title}</a></h3>
-                  <a href={s.path} class="card__link">View Sample &rarr;</a>
-                </div>
-              </article>
-            ))}
-          </div>
-        </div>
-      )}
     </div>
   </section>
 </BaseLayout>
 
 <style>
-  .vis-intro { max-width: 74ch; margin-bottom: 2.25rem; }
-  .vis-stage {
-    display: grid;
-    grid-template-columns: 1.2fr 1fr;
-    gap: 2rem;
-    align-items: stretch;
-  }
-  .vis-preview {
-    min-height: 360px;
-    border-radius: var(--radius-sm);
-    border: 1px solid var(--dac-border-strong);
-    position: relative;
-    overflow: hidden;
-    display: flex;
-    align-items: flex-end;
-    padding: 1.5rem;
-    background-image:
-      radial-gradient(circle at 20% 25%, rgba(255,255,255,0.45) 0 4px, transparent 5px),
-      radial-gradient(circle at 65% 40%, rgba(0,0,0,0.16) 0 5px, transparent 6px),
-      radial-gradient(circle at 40% 75%, rgba(255,255,255,0.35) 0 3px, transparent 4px),
-      radial-gradient(circle at 80% 70%, rgba(0,0,0,0.12) 0 6px, transparent 7px);
-    background-size: 90px 90px;
-    transition: background-color 220ms ease;
-  }
-  .vis-preview__label {
-    background: rgba(19, 87, 170, 0.92);
-    color: var(--dac-white);
-    padding: 0.75rem 1.15rem;
-    border-radius: var(--radius-sm);
-    display: flex;
-    flex-direction: column;
-  }
-  .vis-preview__label span { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.85; }
+  .vis-stage { display: grid; grid-template-columns: 1.2fr 1fr; gap: 2rem; align-items: start; }
+  .vis-photo { position: relative; border: 1px solid var(--dac-border-strong); border-radius: var(--radius-sm); overflow: hidden; }
+  .vis-photo[hidden] { display: none; }
+  .vis-photo :global(img) { display: block; width: 100%; height: auto; aspect-ratio: 9 / 7; object-fit: cover; }
+  .vis-preview__label { background: var(--dac-blue); color: var(--dac-white); padding: 0.75rem 1.15rem; display: flex; flex-direction: column; }
+  .vis-controls h3 { margin-top: 0; }
   .vis-swatches { display: flex; flex-direction: column; gap: 0.65rem; }
   .vis-swatch {
-    display: flex;
-    align-items: center;
-    gap: 0.85rem;
-    text-align: left;
-    padding: 0.85rem 1rem;
-    border: 1px solid var(--dac-border-strong);
-    border-radius: var(--radius-sm);
-    background: var(--dac-white);
-    cursor: pointer;
-    font-family: var(--font-sans);
+    display: flex; align-items: center; gap: 0.85rem; text-align: left; padding: 0.65rem 1rem;
+    border: 1px solid var(--dac-border-strong); border-radius: var(--radius-sm);
+    background: var(--dac-white); color: var(--dac-ink-dark); cursor: pointer; font: 400 0.95rem/1.4 var(--font-sans);
   }
-  .vis-swatch.is-active,
-  .vis-swatch:hover {
-    border-color: var(--dac-blue);
-    background: var(--dac-blue-tint);
-  }
-  .vis-swatch__dot {
-    width: 34px;
-    height: 34px;
-    border-radius: 50%;
-    border: 1px solid rgba(0,0,0,0.2);
-    flex-shrink: 0;
-  }
-  .vis-swatch strong { display: block; color: var(--dac-ink-dark); font-size: 0.95rem; }
-  .vis-swatch small { color: var(--dac-ink-muted); font-size: 0.8rem; }
+  .vis-swatch.is-active, .vis-swatch:hover { border-color: var(--dac-blue); background: var(--dac-blue-tint); }
+  .vis-swatch :global(.vis-swatch__img) { width: 56px; height: 56px; object-fit: cover; border-radius: var(--radius-sm); flex-shrink: 0; }
+  .vis-swatch strong { display: block; }
   @media (max-width: 860px) { .vis-stage { grid-template-columns: 1fr; } }
 </style>
 
 <script is:inline>
   (() => {
-    const preview = document.getElementById('vis-preview');
-    const codeEl = document.getElementById('vis-code');
-    const nameEl = document.getElementById('vis-name');
-    const btns = document.querySelectorAll('.vis-swatch');
-    btns.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        btns.forEach((b) => b.classList.remove('is-active'));
-        btn.classList.add('is-active');
-        if (preview) preview.style.backgroundColor = btn.getAttribute('data-matrix') || '#F3F1EC';
-        if (codeEl) codeEl.textContent = btn.getAttribute('data-code') || '';
-        if (nameEl) nameEl.textContent = btn.getAttribute('data-name') || '';
+    const btns = document.querySelectorAll('[data-pick]');
+    btns.forEach((btn) => btn.addEventListener('click', () => {
+      btns.forEach((b) => {
+        b.classList.toggle('is-active', b === btn);
+        b.setAttribute('aria-pressed', String(b === btn));
       });
-    });
+      document.querySelectorAll('[data-panel]').forEach((p) => { p.hidden = p.dataset.panel !== btn.dataset.pick; });
+    }));
   })();
 </script>

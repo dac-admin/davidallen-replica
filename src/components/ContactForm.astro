@@ -148,10 +148,8 @@ const offices = ['Corporate', 'Washington, DC', 'Charlotte, NC', 'South Florida'
       if (status) {
         status.hidden = false;
         status.textContent =
-          'Thank you for contacting David Allen Company. Your inquiry has been recorded—for immediate assistance, please call (919) 821-7100 or email info@davidallen.com.';
+          'This is a demo site, so your message was not sent. Please call (919) 821-7100 or email info@davidallen.com.';
       }
-      form.reset();
-      form.querySelector('[data-count]').textContent = '0';
     });
     form.elements.message.addEventListener('input', (e) => {
       form.querySelector('[data-count]').textContent = e.target.value.length;

@@ -82,11 +82,11 @@ Poor coverage typically stems from three avoidable field errors:
 - **Spot bonding** ("five-spotting") instead of full directional troweling and back-buttering
 - Using a **notched trowel too small** for the tile format and substrate tolerance
 
-Because voids disappear once grout goes in, experienced commercial contractors verify 80%–95%+ coverage **during installation** by periodically pulling freshly set tiles to inspect mortar transfer.
+Because voids disappear once grout goes in, experienced commercial contractors verify coverage **during installation** by periodically pulling freshly set tiles to inspect mortar transfer.
 
 ## 4. Out-of-Tolerance Substrate Flatness and Lippage
 
-**Lippage**—the height step between adjacent tile edges—creates tripping hazards, accelerates edge chipping under carts, and ranks as the #1 visual complaint on large-format commercial floors.
+**Lippage**—the height step between adjacent tile edges—creates tripping hazards, accelerates edge chipping under carts, and is a common visual complaint on large-format commercial floors.
 
 Trying to "build up" uneven slabs with thick pockets of thin-set mortar causes uneven shrinkage and bond defects. As the Ceramic Tile Education Foundation explains in its guidance on [lippage hazards](https://ceramictilefoundation.org/blog/lippage-hazards-to-avoid), true flatness starts with correcting the slab itself. When concrete falls out of tolerance, pouring a [self-leveling underlayment](/underlayment/) prior to tile setting—planned into the project budget and schedule up front—is the proven fix.
 

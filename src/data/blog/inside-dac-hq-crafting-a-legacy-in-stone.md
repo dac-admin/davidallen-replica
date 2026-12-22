@@ -53,7 +53,7 @@ Every mosaic, marble baseboard, and terrazzo medallion inside DAC HQ tells the s
 
 Before a single floor plan was finalized, Chairman **Robert Roberson** took his architect to Italy for two full weeks—not for sightseeing, but for immersive study. The goal was to absorb centuries-old European architecture firsthand, study how natural stone ages gracefully, and return with an authentic grasp of timeless proportions.
 
-> *"We wanted to capture the historical perspective of where our materials come from—and we used a lot of our own materials, which is exactly what I wanted to do."*
+> *"We wanted to capture the historical perspective of where our materials come from. And we used a lot of our own materials—and that's exactly what I wanted to do."*
 > — **Robert Roberson**, Chairman
 
 Roberson personally sourced stone from quarries across **Spain, Portugal, India, and China**, bringing raw blocks and slabs back to be shaped, cut, and assembled to David Allen Company's exacting tolerances—much of it fabricated right in-house.
@@ -68,7 +68,7 @@ Walk the corridors of DAC HQ and you encounter museum-caliber architectural arti
 - **The Waterjet-Cut Conference Table:** Crafted from **1,500 individual pieces of marble and laminated stained glass**, precision-cut to interlock like a jewel-box puzzle.
 - **The Nine Muses Ceiling:** Hand-painted directly onto the ceiling by muralist **Lynne Rutter**, portraying real David Allen Company employees as classical mythological figures.
 
-> *"We wanted the office itself to be a model of our standards—a space where clients and employees alike could see what's possible when craftsmanship meets vision."*
+> *"We wanted the office itself to be a model of our standards. A space where clients and employees alike could see what's possible when craftsmanship meets vision."*
 
 ## Uncompromising Details Set in Stone
 
@@ -86,11 +86,14 @@ Intertwined with the architecture are treasured artifacts from David Allen Compa
 - Historic photographs of DAC's former headquarters near 42nd Street in Raleigh
 - Salvaged cast-stone spandrels rescued at auction from a **1912 bank building** and installed permanently into the headquarters
 
-> *"This building tells the story of what we've built over generations. I worked with David Allen from 1957 to 1977. He was known as the mason who could work in a white shirt and wear it to church on Sunday."*
+> *"This building tells the story of what we've done—what we've built over generations. I worked with David Allen from 1957 to 1977. He was known as the mason who could work in a white shirt and wear it to church on Sunday."*
 
 ## Built by Artisans, Not Blueprints Alone
 
-DAC HQ came to life through hands-on collaboration among architects, masons, mosaicists, and in-house artists—most notably longtime David Allen Company staff artist **Vicky Wilson**, whose artistic mastery shaped many of the headquarters' signature installations. On one piece alone, Vicky spent **nine consecutive days hand-chipping and refining mosaic tesserae** until every shadow and transition met her standard.
+DAC HQ came to life through hands-on collaboration among architects, masons, mosaicists, and in-house artists—most notably longtime David Allen Company staff artist **Vicky Wilson**, whose artistic mastery shaped many of the headquarters' signature installations.
+
+> *"Vicky helped create so many of the pieces you see in front of you. We worked together as a team and her artistic genius brought my visions to reality. She once spent nine days hand-chipping and refining a mosaic to ensure it was perfect."*
+> — **Robert Roberson**, Chairman
 
 ## Visit Our Raleigh Headquarters
 

@@ -47,7 +47,7 @@ jsonLd:
   keywords: "Orlando International Airport Terminal C terrazzo, 2025 NTMA Job of the Year, The Springs terrazzo artwork, LEED v4 airport flooring, David Allen Company"
 ---
 
-David Allen Company's monumental terrazzo installation at **Orlando International Airport (MCO) Terminal C** has been named the **2025 NTMA Job of the Year**—the National Terrazzo & Mosaic Association's highest national honor. Spanning 650,000 square feet across three terminal levels, Terminal C showcases how architectural storytelling, sustainability, and commercial-grade durability come together at massive scale.
+David Allen Company's monumental terrazzo installation at **Orlando International Airport (MCO) Terminal C** has been named the **2025 NTMA Job of the Year** by the National Terrazzo & Mosaic Association. Spanning 650,000 square feet across three terminal levels, Terminal C showcases how architectural storytelling, sustainability, and commercial-grade durability come together at massive scale.
 
 ![Expansive epoxy terrazzo concourse inside Orlando International Airport Terminal C](https://davidallen.com/wp-content/uploads/2025/12/1759761928557.png)
 

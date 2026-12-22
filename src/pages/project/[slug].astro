@@ -51,11 +51,7 @@ const galleryImages = project.gallery.length > 0 ? project.gallery : [{ url: pro
       <div class="project__text">
         <p class="project__place">{project.location || project.states[0]?.name}</p>
         <h1>{project.title}</h1>
-        {body.length > 0 ? (
-          body.map((b) => (b.list ? <ul>{b.list.map((item) => <li>{item}</li>)}</ul> : <p>{b.p}</p>))
-        ) : (
-          <p>David Allen Company delivered the commercial flooring for {project.title}{project.location ? ` in ${project.location}` : ''}.</p>
-        )}
+        {body.map((b) => (b.list ? <ul>{b.list.map((item) => <li>{item}</li>)}</ul> : <p>{b.p}</p>))}
         {factRows.map((r) => (
           <p>
             <strong>{r.label}:</strong>{' '}
