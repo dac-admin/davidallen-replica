@@ -12,6 +12,8 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.2.1",
+    "@fontsource-variable/plus-jakarta-sans": "5.3.1",
+    "@fontsource/libre-baskerville": "5.3.1",
     "astro": "^5.5.0"
   },
   "devDependencies": {

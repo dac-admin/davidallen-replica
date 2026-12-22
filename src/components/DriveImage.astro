@@ -1,5 +1,5 @@
 ---
-import { resolveAsset, buildDriveSrcSet, buildDriveImageUrl, isDriveImageUrl } from '@/lib/assets';
+import { resolveAsset, buildDriveSrcSet, buildDriveImageUrl, buildFullWidthSrcSet, canResize } from '@/lib/assets';
 
 export interface Props {
   /** Original URL, Drive CDN URL, filename, or manifest key */
@@ -41,14 +41,10 @@ const resolvedWidth = width ?? asset.width ?? 1200;
 const resolvedHeight = height ?? asset.height ?? 800;
 const resolvedAlt = decorative ? '' : (alt ?? asset.alt ?? 'David Allen Company specialty flooring');
 
-const isSvg = resolvedUrl.endsWith('.svg') || asset.type === 'svg' || asset.filename?.endsWith('.svg');
-// Google's =w{width}-rw resizer strips VP8X alpha on PNG-derived WebPs (rendering black backgrounds).
-// Serve the already-optimized bare cdnUrl for PNG/GIF/SVG assets to preserve crisp alpha transparency!
-const mayHaveAlpha = /\.(png|gif|svg)$/i.test(asset.filename || asset.originalUrl || '');
-const canSrcSet = !isSvg && !mayHaveAlpha && isDriveImageUrl(resolvedUrl);
+const canSrcSet = canResize(asset);
 const maxW = Math.max(resolvedWidth, 1600);
 const filteredWidths = widths.filter((w) => w <= maxW * 1.25);
-const srcset = canSrcSet ? buildDriveSrcSet(resolvedUrl, filteredWidths.length ? filteredWidths : [480, 800, 1200]) : undefined;
+const srcset = !canSrcSet ? undefined : sizes === '100vw' ? buildFullWidthSrcSet(resolvedUrl) : buildDriveSrcSet(resolvedUrl, filteredWidths.length ? filteredWidths : [480, 800, 1200]);
 const defaultSrc = canSrcSet
   ? buildDriveImageUrl(resolvedUrl, Math.min(Math.max(resolvedWidth, 800), 1920))
   : resolvedUrl;

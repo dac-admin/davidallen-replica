@@ -52,6 +52,8 @@ const bottomLinks = [
   { label: 'Awards', href: '/awards/' },
   { label: 'Testimonials', href: '/testimonials/' },
   { label: 'Compliance Data', href: '/compliance-data/' },
+  { label: 'Privacy Policy', href: '/privacy-policy/' },
+  { label: 'Terms of Use', href: '/terms/' },
 ];
 ---
 
@@ -167,6 +169,9 @@ const bottomLinks = [
   .site-footer {
     position: relative;
     overflow: hidden;
+    /* Skip layout and font loading for the footer until the reader gets near it */
+    content-visibility: auto;
+    contain-intrinsic-size: auto 1120px;
     background-color: #f2f2f2;
     color: var(--dac-ink-strong);
     margin-top: auto;
@@ -337,6 +342,7 @@ const bottomLinks = [
       left: 100%;
     }
     .site-footer {
+      contain-intrinsic-size: auto 2400px;
       padding-top: 40px;
     }
     .site-footer__row,
