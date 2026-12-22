@@ -134,4 +134,4 @@ Yes. Because terrazzo is poured and ground in place using divider strips and cus
 
 ## Discuss Your Aviation or Transportation Project
 
-Planning a terminal expansion, concourse modernization, or multi-scope aviation flooring package? [Request an estimate](/estimates-bidding/), [contact David Allen Company](/contact-us/), or call **(919) 821-7100** to coordinate with our estimating team.
+Planning a terminal expansion, concourse modernization, or multi-scope aviation flooring package? [Request an estimate](/estimates-bidding/), [contact David Allen Company](/contact-us/), or call [**(919) 821-7100**](tel:9198217100) to coordinate with our estimating team.

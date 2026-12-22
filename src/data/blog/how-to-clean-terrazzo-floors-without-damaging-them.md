@@ -83,7 +83,7 @@ Once or twice a week, damp mop the floor using a neutral cleaner formulated for 
 - **Never allow solution to dry on the floor:** Leaving cleaning solution to air-dry is the most common cause of dull terrazzo. Dried cleaner leaves behind a cloudy residue that attracts even more soil. Always mop up the solution with clean rinse water before it dries.
 - **Keep buckets, water, and mops clean:** Mopping with soiled water spreads grime rather than lifting it. Change rinse water more often than feels necessary, especially in lobbies and entrances.
 
-![Commercial terrazzo lobby floor showing crisp aggregate clarity and reflective finish](https://davidallen.com/wp-content/uploads/2025/08/imgi_3_tubman-web-2.jpg)
+![Gold terrazzo wedges meeting at the center of the blue rotunda floor](https://davidallen.com/wp-content/uploads/2025/08/imgi_3_tubman-web-2.jpg)
 
 ## Extra Care for Newly Installed Terrazzo
 
@@ -116,7 +116,7 @@ Your daily dust mopping and weekly neutral-cleaner routine remains essentially t
 - **Epoxy terrazzo:** The resin binder is fundamentally non-porous, so the sealer primarily protects the marble or stone aggregate and enhances surface sheen rather than sealing an absorbent slab.
 - **Cementitious terrazzo:** The cement matrix is more absorbent and far more unforgiving of acidic cleaners. Sealer selection is especially important on cement-based floors—confirm the right product with a terrazzo contractor rather than guessing.
 
-![Colorful custom terrazzo installation demonstrating clean surface maintenance in a commercial facility](https://davidallen.com/wp-content/uploads/2025/09/imgi_5_paint-web-4.jpg)
+![Curving maroon and blue terrazzo paths leading to the Kaplan Kafé](https://davidallen.com/wp-content/uploads/2025/09/imgi_5_paint-web-4.jpg)
 
 ## When Routine Cleaning Is Not Enough
 
@@ -160,4 +160,4 @@ Yes, and often permanently. Acidic and strongly alkaline chemicals can etch the 
 
 ## Protect Your Terrazzo Investment With David Allen Company
 
-Since 1920, employee-owned David Allen Company has installed more than 50 million square feet of commercial terrazzo across the Southeast, Mid-Atlantic, and nationwide, earning more NTMA Honor Awards than all other terrazzo contractors in the Southeast combined. If you need guidance on terrazzo maintenance protocols, sealer compatibility, or floor restoration, [request a consultation or estimate](/estimates-bidding/), [contact our team](/contact-us/), or call us at **(919) 821-7100**.
+Since 1920, employee-owned David Allen Company has installed more than 50 million square feet of [commercial terrazzo](/terrazzo/) across the Southeast, Mid-Atlantic, and nationwide, earning more NTMA Honor Awards than all other terrazzo contractors in the Southeast combined. If you need guidance on terrazzo maintenance protocols, sealer compatibility, or floor restoration, [request a consultation or estimate](/estimates-bidding/), [contact our team](/contact-us/), or call us at [**(919) 821-7100**](tel:9198217100).

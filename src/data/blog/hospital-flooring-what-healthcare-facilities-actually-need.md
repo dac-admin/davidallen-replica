@@ -89,7 +89,7 @@ No single flooring material serves every room in a modern medical center. Acoust
 | **Porcelain & Ceramic Tile** | Non-absorbent, moisture-tolerant, slip-resistance options, stands up to frequent disinfection | Restrooms, showers, wet areas, and clinical support spaces | Decades of service when properly installed |
 | **Carpet & Resilient Flooring** | Acoustic absorption and underfoot comfort where quietness and fatigue reduction matter | Patient rooms, administrative offices, and specialized comfort-focused zones | Replaced on planned lifecycle intervals |
 
-![Hospital heart and vascular center corridor finished with durable seamless commercial terrazzo flooring](https://davidallen.com/wp-content/uploads/2025/02/rex-heart-vascular-6-800-web-1.jpg)
+![Hospital corridor with a polished tan speckled floor and dark border](https://davidallen.com/wp-content/uploads/2025/02/rex-heart-vascular-6-800-web-1.jpg)
 
 ## Where Terrazzo Fits Best in a Healthcare Facility
 
@@ -133,4 +133,4 @@ Yes, though occupied hospital renovations require strict containment, dust and n
 
 ## Partner With Healthcare Flooring Specialists
 
-Designing a new medical pavilion or planning a phased renovation in an active hospital? Connect with David Allen Company early for slab coordination, life-cycle flooring comparisons, and turnkey estimates across terrazzo, tile, stone, and resilient scopes. [Request an estimate](/estimates-bidding/), [contact our team](/contact-us/), or call **(919) 821-7100**.
+Designing a new medical pavilion or planning a phased renovation in an active hospital? Connect with David Allen Company early for slab coordination, life-cycle flooring comparisons, and turnkey estimates across [terrazzo](/terrazzo/), [tile](/tile/), [stone](/stone/), and [resilient](/carpet-resilient-flooring/) scopes. [Request an estimate](/estimates-bidding/), [contact our team](/contact-us/), or call [**(919) 821-7100**](tel:9198217100).

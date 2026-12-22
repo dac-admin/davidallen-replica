@@ -679,7 +679,8 @@
             {
              "t": "photo",
              "img": "https://davidallen.com/wp-content/uploads/2025/03/slideshow-1-terrazzo-1920-web-1.jpg",
-             "small": false
+             "small": false,
+             "alt": "Two-story lobby floor with sweeping blue, tan and cream shapes"
             }
            ]
           },
@@ -785,7 +786,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/03/NTMA_logo-100_color-horiz.png",
-         "small": false
+         "small": false,
+         "alt": "National Terrazzo & Mosaic Association"
         }
        ]
       }
@@ -1251,7 +1253,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/07/imgi_5_redhat-web-4.jpg",
-         "small": false
+         "small": false,
+         "alt": "Break room with a wall of narrow red, white, black and blue tile"
         }
        ]
       }
@@ -1558,7 +1561,8 @@
             {
              "t": "photo",
              "img": "https://davidallen.com/wp-content/uploads/2025/01/slideshow-1-tile-1920-web-2.jpg",
-             "small": false
+             "small": false,
+             "alt": "Large hall with a white, gray and tan patterned floor beside the escalators"
             }
            ]
           },
@@ -2093,7 +2097,8 @@
             {
              "t": "photo",
              "img": "https://davidallen.com/wp-content/uploads/2025/03/slideshow-1-terrazzo-1920-web-1.jpg",
-             "small": false
+             "small": false,
+             "alt": "Two-story lobby floor with sweeping blue, tan and cream shapes"
             }
            ]
           },
@@ -2175,7 +2180,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/04/natural-stone-ins-logo.jpg",
-         "small": false
+         "small": false,
+         "alt": "Natural Stone Institute"
         }
        ]
       }
@@ -2492,7 +2498,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/03/polished-concrete-3-1920px-web-1.jpg",
-         "small": false
+         "small": false,
+         "alt": "Open two-story hall with a smooth gray polished concrete floor"
         }
        ]
       }
@@ -3043,7 +3050,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/04/ameripolish-logo-300px-web-1.png",
-         "small": false
+         "small": false,
+         "alt": "Ameripolish"
         }
        ]
       },
@@ -3054,7 +3062,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/04/scofield-logo-300px-web-1.png",
-         "small": false
+         "small": false,
+         "alt": "Scofield"
         }
        ]
       },
@@ -3065,7 +3074,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/04/retro-plate-logo-300px-web-1.png",
-         "small": false
+         "small": false,
+         "alt": "RetroPlate Concrete Polishing System"
         }
        ]
       }
@@ -3078,7 +3088,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/04/concrete-polishing-council-logo.png",
-         "small": false
+         "small": false,
+         "alt": "Concrete Polishing Council"
         }
        ]
       },
@@ -3089,7 +3100,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/04/ascc-logo-400px-web-2.png",
-         "small": false
+         "small": false,
+         "alt": "American Society of Concrete Contractors"
         }
        ]
       }
@@ -3130,7 +3142,8 @@
             {
              "t": "photo",
              "img": "https://davidallen.com/wp-content/uploads/2025/03/polished-concrete-3-1920px-web-1.jpg",
-             "small": false
+             "small": false,
+             "alt": "Open two-story hall with a smooth gray polished concrete floor"
             }
            ]
           },
@@ -3662,7 +3675,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/04/Ardex-logo-300px-web-1.png",
-         "small": false
+         "small": false,
+         "alt": "Ardex"
         }
        ]
       },
@@ -3673,7 +3687,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/04/custom-tech-300px-web-1.png",
-         "small": false
+         "small": false,
+         "alt": "CustomTech"
         }
        ]
       },
@@ -3684,7 +3699,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/04/Laticrete-logo-300px-web-1.png",
-         "small": false
+         "small": false,
+         "alt": "Laticrete"
         }
        ]
       }
@@ -3725,7 +3741,8 @@
             {
              "t": "photo",
              "img": "https://davidallen.com/wp-content/uploads/2025/03/slideshow-2-underlayment-1920-web-1.jpg",
-             "small": false
+             "small": false,
+             "alt": "Four installers with a pump hose placing underlayment across a floor"
             }
            ]
           },
@@ -4137,7 +4154,8 @@
             {
              "t": "photo",
              "img": "https://davidallen.com/wp-content/uploads/2025/03/softfloor-1-1920-web-1.jpg",
-             "small": false
+             "small": false,
+             "alt": "Library reading room with gray-green carpet"
             }
            ]
           },
@@ -4732,7 +4750,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/03/abc-172px-web-1.jpg",
-         "small": false
+         "small": false,
+         "alt": "Associated Builders and Contractors"
         }
        ]
       },
@@ -4766,7 +4785,7 @@
        "kids": [
         {
          "t": "text",
-         "html": "<p><strong>David Allen Company won 5 of the 16 National Terrazzo and Mosaic Association (NTMA) Honor Awards for 2017.</strong> “From a design architect’s perspective, we were very pleased with the overall craftsmanship and quality of the poured terrazzo floors by David Allen Company at the Ronald Reagan Washington National Airport. Even though the scope of the floor finish was extensive and the pattern complex, David Allen Company was quite successful in fulfilling our design intentions.”</p> <p>Mark Shoemaker, Principal<br> Pelli Clark Pelli Architects, New Haven, Connecticut</p>",
+         "html": "<p><strong>David Allen Company won 5 of the 16 National Terrazzo and Mosaic Association (NTMA) Honor Awards for 2017.</strong> “From a design architect’s perspective, we were very pleased with the overall craftsmanship and quality of the poured terrazzo floors by David Allen Company at the Ronald Reagan Washington National Airport. Even though the scope of the floor finish was extensive and the pattern complex, David Allen Company was quite successful in fulfilling our design intentions.”</p> <p>Mark Shoemaker, Principal<br> Pelli Clarke Pelli Architects, New Haven, Connecticut</p>",
          "size": 16.0,
          "center": false
         },
@@ -4874,7 +4893,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/04/Robert-Roberson-new-400px-web-4-1.jpg",
-         "small": false
+         "small": false,
+         "alt": "Robert Roberson"
         }
        ]
       },
@@ -4904,7 +4924,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/04/David-Roberson-300-web-2-2.jpg",
-         "small": false
+         "small": false,
+         "alt": "David Roberson"
         }
        ]
       },
@@ -4934,7 +4955,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/04/Art-Odom-300-web-3-2.jpg",
-         "small": false
+         "small": false,
+         "alt": "Art Odom"
         }
        ]
       },
@@ -4964,7 +4986,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/04/Christopher-Walker-300px-web-2-2.jpg",
-         "small": false
+         "small": false,
+         "alt": "Christopher Walker"
         }
        ]
       },
@@ -4994,7 +5017,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/04/bo-martin-300-web-3-2.jpg",
-         "small": false
+         "small": false,
+         "alt": "Bo Martin"
         }
        ]
       },
@@ -5024,7 +5048,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/04/Ann-Pope-300-web-2-2.jpg",
-         "small": false
+         "small": false,
+         "alt": "Ann Pope"
         }
        ]
       },
@@ -5329,7 +5354,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/03/abc-172px-web-1.jpg",
-         "small": false
+         "small": false,
+         "alt": "Associated Builders and Contractors"
         }
        ]
       },
@@ -5363,7 +5389,7 @@
        "kids": [
         {
          "t": "text",
-         "html": "<p><strong>David Allen Company won 5 of the 16 National Terrazzo and Mosaic Association (NTMA) Honor Awards for 2017.</strong> “From a design architect’s perspective, we were very pleased with the overall craftsmanship and quality of the poured terrazzo floors by David Allen Company at the Ronald Reagan Washington National Airport. Even though the scope of the floor finish was extensive and the pattern complex, David Allen Company was quite successful in fulfilling our design intentions.”</p> <p>Mark Shoemaker, Principal<br> Pelli Clark Pelli Architects, New Haven, Connecticut</p>",
+         "html": "<p><strong>David Allen Company won 5 of the 16 National Terrazzo and Mosaic Association (NTMA) Honor Awards for 2017.</strong> “From a design architect’s perspective, we were very pleased with the overall craftsmanship and quality of the poured terrazzo floors by David Allen Company at the Ronald Reagan Washington National Airport. Even though the scope of the floor finish was extensive and the pattern complex, David Allen Company was quite successful in fulfilling our design intentions.”</p> <p>Mark Shoemaker, Principal<br> Pelli Clarke Pelli Architects, New Haven, Connecticut</p>",
          "size": 16.0,
          "center": false
         },
@@ -6131,7 +6157,7 @@
         },
         {
          "t": "text",
-         "html": "<p>Pelli Clark Pelli Architects</p> <p><em>NEW HAVEN, CONNECTICUT</em></p>",
+         "html": "<p>Pelli Clarke Pelli Architects</p> <p><em>NEW HAVEN, CONNECTICUT</em></p>",
          "size": 14.0,
          "center": false
         }
@@ -6144,7 +6170,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/10/testimonials-300-web-1.jpg",
-         "small": false
+         "small": false,
+         "alt": "Airport terminal with a dark striped terrazzo floor under vaulted domes"
         }
        ]
       }
@@ -6157,7 +6184,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/10/testimonials-300-web-2.jpg",
-         "small": false
+         "small": false,
+         "alt": "Large gold starbursts in a dark floor, seen from the balconies above"
         }
        ]
       },
@@ -6222,7 +6250,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/10/testimonials-300-web-3.jpg",
-         "small": false
+         "small": false,
+         "alt": "Hallway floor in black and white triangles"
         }
        ]
       }
@@ -6235,7 +6264,8 @@
         {
          "t": "photo",
          "img": "https://davidallen.com/wp-content/uploads/2025/10/testimonials-300-web-4.jpg",
-         "small": false
+         "small": false,
+         "alt": "Blue terrazzo scattered with yellow, green and red leaf shapes"
         }
        ]
       },

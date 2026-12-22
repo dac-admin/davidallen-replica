@@ -99,4 +99,4 @@ DAC HQ came to life through hands-on collaboration among architects, masons, mos
 
 Today, DAC HQ inspires new hires, honors generations of craftspeople, and welcomes architects, general contractors, and building owners into the heart of our craft. When you are in Raleigh, we invite you to visit us at **150 Rush Street**.
 
-Explore our [Company Story](/about-us/), view our [Natural Stone](/stone/) and [Terrazzo](/terrazzo/) capabilities, or [contact our Raleigh office](/office-locations/) at **(919) 821-7100**.
+Explore our [Company Story](/about-us/), view our [Natural Stone](/stone/) and [Terrazzo](/terrazzo/) capabilities, [request an estimate](/estimates-bidding/) for your own building, or [contact our Raleigh office](/office-locations/) at [**(919) 821-7100**](tel:9198217100).

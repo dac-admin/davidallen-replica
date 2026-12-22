@@ -77,7 +77,7 @@ Across more than a century of commercial contracting, David Allen Company's bedr
 
 That conviction drives the company's nationwide reputation. General contractors, architects, and building owners know that when David Allen Company makes a commitment, it stands behind its word and its workmanship—even when schedules tighten or margins are tested.
 
-![David Allen Company corporate leadership and headquarters craftsmanship](https://davidallen.com/wp-content/uploads/2025/12/1756988089588.png)
+![Wall inscription reading Where there is no vision, the people perish, Proverbs 29:18](https://davidallen.com/wp-content/uploads/2025/12/1756988089588.png)
 
 ## Balancing Century-Old Craft with Forward Innovation
 
@@ -88,7 +88,7 @@ Honoring tradition never means standing still. Under Art's leadership, David All
 
 ## The Daily Reminder Inside DAC Headquarters
 
-Every morning when Art walks through the terrazzo lobby of our Raleigh headquarters—where the floor itself tells the company's history—he looks up at the proverb inscribed on the wall: **"Without vision, the people perish."**
+Every morning when Art walks through the [terrazzo](/terrazzo/) lobby of our Raleigh headquarters—where the floor itself tells the company's history—he looks up at the proverb inscribed on the wall: **"Without vision, the people perish."**
 
 *"Every time I walk through those doors, I stop and ask myself: do we have a vision for tomorrow? Are we staying true to what makes us who we are?"*
 
@@ -96,4 +96,4 @@ Every morning when Art walks through the terrazzo lobby of our Raleigh headquart
 
 Materials age and buildings evolve, but the values behind them endure. As Art reflects on leading David Allen Company forward: *"Everything fades eventually—the materials, the projects—but what lasts is integrity. That's the legacy we want to leave behind."*
 
-Meet the rest of our [Executive Leadership Team](/leadership/), explore [Career Opportunities at David Allen Company](/careers/), or [contact our Raleigh headquarters](/contact-us/) at **(919) 821-7100**.
+Meet the rest of our [Executive Leadership Team](/leadership/), explore [Career Opportunities at David Allen Company](/careers/), or [contact our Raleigh headquarters](/contact-us/) at [**(919) 821-7100**](tel:9198217100).

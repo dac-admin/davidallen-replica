@@ -134,4 +134,4 @@ No. DCOF measures resistance to slipping, whereas tripping hazards on tile floor
 
 ## Get Help Specifying Safe Commercial Tile
 
-Need guidance aligning ANSI A137.1 tile performance, ANSI A326.3 use categories, and substrate preparation on an upcoming commercial project? [Request an estimate](/estimates-bidding/), [explore our project portfolio](/projects/), or [contact David Allen Company](/contact-us/) at **(919) 821-7100**.
+Need guidance aligning ANSI A137.1 tile performance, ANSI A326.3 use categories, and substrate preparation on an upcoming commercial project? [Request an estimate](/estimates-bidding/), [explore our project portfolio](/projects/), or [contact David Allen Company](/contact-us/) at [**(919) 821-7100**](tel:9198217100).

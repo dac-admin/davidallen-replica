@@ -100,7 +100,7 @@ Field logistics directly shape daily production rates:
 
 Liquid densifiers, stain guards, and decorative dyes or stains each add material and application steps. While usually modest compared with mechanical grinding labor, they must be captured early in the budget.
 
-![Large commercial aviation hangar featuring durable mechanically polished concrete flooring](https://davidallen.com/wp-content/uploads/2025/07/JAA_Boeing_MRO_Hangar_Haskell_t850.jpg)
+![Hangar floor in polished concrete with an aircraft at the far end](https://davidallen.com/wp-content/uploads/2025/07/JAA_Boeing_MRO_Hangar_Haskell_t850.jpg)
 
 ## Upfront Savings and Long-Term Life-Cycle Value
 
@@ -145,4 +145,4 @@ Polished concrete typically costs less to install upfront because it utilizes th
 
 ## Schedule a Slab Evaluation With David Allen Company
 
-Planning a commercial polished concrete project and want real numbers grounded in your actual slab conditions? Connect with David Allen Company's estimating team to evaluate your concrete and scope your project accurately. [Request an estimate](/estimates-bidding/), [contact us](/contact-us/), or call **(919) 821-7100**.
+Planning a commercial polished concrete project and want real numbers grounded in your actual slab conditions? Connect with David Allen Company's estimating team to evaluate your concrete and scope your project accurately. [Request an estimate](/estimates-bidding/), [contact us](/contact-us/), or call [**(919) 821-7100**](tel:9198217100).

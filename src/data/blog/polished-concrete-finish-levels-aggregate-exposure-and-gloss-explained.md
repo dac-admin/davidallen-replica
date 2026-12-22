@@ -142,4 +142,4 @@ Yes. Higher reflectivity accentuates micro-scratches, scuffs, and traffic lanes,
 
 David Allen Company installs [polished concrete](/polished-concrete/) alongside [terrazzo](/terrazzo/), [tile](/tile/), [stone](/stone/), [underlayment](/underlayment/), and [carpet & resilient flooring](/carpet-resilient-flooring/) for commercial, institutional, and government facilities nationwide. Partnering with one specialty flooring contractor across multiple scopes keeps finish levels, floor transitions, and trade sequencing seamless from day one.
 
-[Request an Estimate](/estimates-bidding/), [explore our project portfolio](/projects/), or call **(919) 821-7100**.
+[Request an Estimate](/estimates-bidding/), [explore our project portfolio](/projects/), or call [**(919) 821-7100**](tel:9198217100).

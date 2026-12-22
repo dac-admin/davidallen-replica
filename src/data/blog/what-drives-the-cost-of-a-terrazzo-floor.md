@@ -88,7 +88,7 @@ Terrazzo performs only as well as the concrete slab beneath it. Proper installat
 
 Real-world jobsite constraints affect production efficiency every day. Trade sequencing, elevator or hoist access, reliable power and water for grinding, post-install floor protection, and working inside an occupied building versus new construction all influence crew hours—and time on site translates directly into cost.
 
-![Detail of custom commercial terrazzo floor installation showing multi-color aggregate blends and clean divider strip work](https://davidallen.com/wp-content/uploads/2025/12/1762445502514.png)
+![Coral, gray and blue terrazzo divided into angular shapes](https://davidallen.com/wp-content/uploads/2025/12/1762445502514.png)
 
 ## Why Upfront Price Is Only Half the Cost Story
 
@@ -137,4 +137,4 @@ Request a project-specific estimate based on your drawings and site conditions. 
 
 ## Request Your Commercial Terrazzo Estimate
 
-Ready to move from rough allowances to accurate project numbers? Share your drawings and specifications with David Allen Company's estimating team to review system options, value-engineering ideas, and buildable pricing. [Request an estimate](/estimates-bidding/), [contact us](/contact-us/), or call **(919) 821-7100**.
+Ready to move from rough allowances to accurate project numbers? Share your drawings and specifications with David Allen Company's [terrazzo](/terrazzo/) estimating team to review system options, value-engineering ideas, and buildable pricing. [Request an estimate](/estimates-bidding/), [contact us](/contact-us/), or call [**(919) 821-7100**](tel:9198217100).

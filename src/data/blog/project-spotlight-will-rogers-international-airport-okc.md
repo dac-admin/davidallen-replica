@@ -49,7 +49,7 @@ jsonLd:
 
 David Allen Company's terrazzo installation at **Will Rogers International Airport** in Oklahoma City merges public art, precision engineering, and master craftsmanship into a lasting celebration of Oklahoma's culture and innovation. Completed for the **Oklahoma City Airport Trust** and recognized with a **2023 NTMA Honor Award**, this landmark expansion transforms the main concourse into a walkable narrative that welcomes every traveler.
 
-![Completed OKConnected custom architectural terrazzo medallion at Will Rogers International Airport in Oklahoma City](https://davidallen.com/wp-content/uploads/2025/12/1762443494057.png)
+![Terrazzo figure of a man in a gray suit leaning on a colorful medallion with a Route 66 shield](https://davidallen.com/wp-content/uploads/2025/12/1762443494057.png)
 
 ## Project Scope at a Glance
 
@@ -67,7 +67,7 @@ Named for Oklahoma's beloved humorist and aviator, Will Rogers International Air
 
 Eight monumental terrazzo medallions—some containing up to **11 individual colors**—anchor the terminal's architecture, depicting Oklahoma's history, people, natural landscapes, and modern industries.
 
-![Overhead view of multi-color custom terrazzo artwork installed across the terminal concourse](https://davidallen.com/wp-content/uploads/2025/12/1762443656705.png)
+![Three terrazzo medallions showing a windmill and barn, a rocket in space, and a tree beside a tall yellow shape](https://davidallen.com/wp-content/uploads/2025/12/1762443656705.png)
 
 > *"The project, 'OKConnected,' was an opportunity to tell the story of Oklahoma from its ancient past to its future. The colors and design in the pre-TSA lobby create a calming effect while guiding travelers, while large, vibrant medallions in the post-TSA area convey the modern cultures and industries of Oklahoma."*
 > — **Matt Goad**, Artist & Designer
@@ -81,7 +81,7 @@ Delivering 32 custom colors and 22 specialty aggregates over five months across 
 - **Poured-in-Place Value Engineering:** Several architectural benches were originally specified as precast terrazzo. David Allen Company reimagined them as **poured-in-place terrazzo**, simplifying site logistics, elevating seamless finish quality, and reducing installation complexity.
 - **Custom Architectural Details:** Beyond the floor fields and medallions, crews crafted nearly 800 linear feet of integral cove base, custom curbs and caps, and two seamless terrazzo countertops with integrated backsplashes and poured sides.
 
-![Close-up of intricate divider-strip metalwork and custom marble, glass, and mother-of-pearl terrazzo aggregates](https://davidallen.com/wp-content/uploads/2025/12/1762444803525.png)
+![White terrazzo bench rising from a matching floor in an airport restroom](https://davidallen.com/wp-content/uploads/2025/12/1762444803525.png)
 
 ## Collaboration That Expanded the Vision
 
@@ -92,10 +92,10 @@ So compelling was the early execution that the airport expanded the original art
 > *"Matt's design was so impressive that the owner decided to expand the installation area. The coordination and attention to detail required for this design is at a very high level. You have some real craftsmen working for David Allen Company."*
 > — **Owner, Oklahoma City Airport Trust**
 
-![Finished custom terrazzo concourse and poured-in-place architectural elements at Will Rogers International Airport](https://davidallen.com/wp-content/uploads/2025/12/1762444946624.png)
+![Terrazzo mural of a smiling man in a bow tie beside a sculpted white bench](https://davidallen.com/wp-content/uploads/2025/12/1762444946624.png)
 
 ## Built to Inspire for Decades
 
 Winner of the **2023 NTMA Honor Award**, Will Rogers International Airport joins a century-long portfolio of David Allen Company [airport flooring](/industry/airport/) and [architectural terrazzo](/terrazzo/) landmarks nationwide—proving how permanent public art and zero-compromise durability work hand in hand.
 
-Planning a terminal renovation or landmark public concourse? Explore our [Award-Winning Projects](/awards/) or [request an estimate](/estimates-bidding/) (or call **(919) 821-7100**).
+Planning a terminal renovation or landmark public concourse? Explore our [Award-Winning Projects](/awards/) or [request an estimate](/estimates-bidding/) (or call [**(919) 821-7100**](tel:9198217100)).

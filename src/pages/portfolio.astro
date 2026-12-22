@@ -39,6 +39,7 @@ const featured = getProjects().slice(0, 12);
       <div class="grid grid--3">
         {featured.map((proj) => (
           <ProjectCard
+            headingLevel={3}
             title={proj.title}
             href={proj.path}
             image={proj.heroImage}

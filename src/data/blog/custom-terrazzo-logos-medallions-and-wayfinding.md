@@ -67,7 +67,7 @@ Turning flat digital artwork into a flush, multi-color stone floor takes four ti
 3. **Color and aggregate selection:** Each enclosed field receives its own custom mix. Epoxy terrazzo allows sharp matrix tinting to align with institutional and brand palettes, while marble, quartz, granite, or glass aggregates provide depth and texture.
 4. **Pouring and grinding:** Crews hand-place each colored mix into its designated field. Once cured, the graphic and surrounding floor are ground and polished together into one continuous, seamless surface.
 
-![Expansive terrazzo airport concourse featuring inlaid multi-color graphic design and architectural wayfinding](https://davidallen.com/wp-content/uploads/2025/02/jax-web-9.jpg)
+![Green terrazzo dragonfly on the floor of an airport concourse](https://davidallen.com/wp-content/uploads/2025/02/jax-web-9.jpg)
 
 ## What You Can Build Into a Terrazzo Floor
 
@@ -87,7 +87,7 @@ In massive airports, medical centers, and university campuses, wall signage alon
 
 Cultural destinations such as [museums](https://www.ashevilleart.org/about-the-museum/museum-design-our-terrazzo-floors/) leverage custom terrazzo for the same reason: the floor actively shapes the visitor experience rather than sitting passively beneath it.
 
-![Detailed custom terrazzo floor artwork showing crisp curved metal divider strips and contrasting color fields](https://davidallen.com/wp-content/uploads/2025/12/1762443494057.png)
+![Terrazzo figure of a man in a gray suit leaning on a colorful medallion with a Route 66 shield](https://davidallen.com/wp-content/uploads/2025/12/1762443494057.png)
 
 ## Four Design Considerations to Settle Early
 
@@ -132,4 +132,4 @@ It lasts as long as the floor itself—commonly the entire life of the building.
 
 ## Start Your Custom Terrazzo Design Early
 
-Have an institutional seal, corporate logo, or campus wayfinding concept ready for review? Partner with David Allen Company's terrazzo specialists during design to evaluate artwork feasibility, review color samples, and price your scope accurately. [Request an estimate](/estimates-bidding/), [contact our team](/contact-us/), or call **(919) 821-7100**.
+Have an institutional seal, corporate logo, or campus wayfinding concept ready for review? Partner with David Allen Company's terrazzo specialists during design to evaluate artwork feasibility, review color samples, and price your scope accurately. [Request an estimate](/estimates-bidding/), [contact our team](/contact-us/), or call [**(919) 821-7100**](tel:9198217100).

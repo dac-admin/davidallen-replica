@@ -136,4 +136,4 @@ In most cases, yes. Experienced hospitality flooring contractors phase work by z
 
 ## Start Planning Your Hospitality Flooring Scope
 
-Preparing for a new hotel build, casino expansion, or phased property improvement plan? [Request an estimate](/estimates-bidding/), [contact David Allen Company](/contact-us/), or call **(919) 821-7100** to discuss multi-scope hospitality flooring solutions.
+Preparing for a new hotel build, casino expansion, or phased property improvement plan? [Request an estimate](/estimates-bidding/), [contact David Allen Company](/contact-us/), or call [**(919) 821-7100**](tel:9198217100) to discuss multi-scope hospitality flooring solutions.

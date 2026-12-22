@@ -94,7 +94,7 @@ Metal (zinc or brass) or plastic divider strips are set onto the slab to perform
 
 Coordinating strip geometry with concrete saw-cut joints before the slab is poured yields the cleanest, strongest finished layout.
 
-![Finished multi-color commercial terrazzo floor showcasing flush metal divider strips and polished stone aggregate](https://davidallen.com/wp-content/uploads/2025/02/jax-web-15.jpg)
+![Close view of a green terrazzo insect made with dark and light chips](https://davidallen.com/wp-content/uploads/2025/02/jax-web-15.jpg)
 
 ### 4. Mixing and Pouring
 
@@ -112,7 +112,7 @@ Initial grinding naturally opens tiny microscopic pinholes in the matrix. Crews 
 
 After the grout cures, crews complete final polishing passes to remove excess grout and reach the specified architectural sheen. Finally, a sealer matched to the terrazzo system is applied—protecting the surface against initial spill penetration while supporting targeted slip resistance.
 
-![Commercial terrazzo crew operating mechanical grinding and finishing equipment on a large jobsite](https://davidallen.com/wp-content/uploads/2025/12/1764862976726.png)
+![Round terrazzo medallion with blue, green and orange swirls, with grinding machines nearby](https://davidallen.com/wp-content/uploads/2025/12/1764862976726.png)
 
 ## How Long Does Commercial Terrazzo Installation Take?
 
@@ -150,4 +150,4 @@ Yes. Even decades after installation, worn terrazzo can be mechanically ground a
 
 ## Plan Your Terrazzo Installation With David Allen Company
 
-Coordinating a commercial terrazzo scope for a new build or institutional renovation? Connect with David Allen Company's estimators and project managers early to review slab specs, sequencing, and turnkey pricing. [Request an estimate](/estimates-bidding/), [contact our team](/contact-us/), or call **(919) 821-7100**.
+Coordinating a [commercial terrazzo](/terrazzo/) scope for a new build or institutional renovation? Connect with David Allen Company's estimators and project managers early to review slab specs, sequencing, and turnkey pricing. [Request an estimate](/estimates-bidding/), [contact our team](/contact-us/), or call [**(919) 821-7100**](tel:9198217100).

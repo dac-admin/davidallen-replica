@@ -131,4 +131,4 @@ Yes, typically by scheduling work during summer break or phasing renovations by 
 
 ## Plan Your Next Educational Flooring Project
 
-Evaluating lifecycle costs or phasing an upcoming K–12 or higher-education flooring scope? [Request an estimate](/estimates-bidding/), [contact David Allen Company](/contact-us/), or call **(919) 821-7100** to speak with our commercial estimating team.
+Evaluating lifecycle costs or phasing an upcoming K–12 or higher-education flooring scope? [Request an estimate](/estimates-bidding/), [contact David Allen Company](/contact-us/), or call [**(919) 821-7100**](tel:9198217100) to speak with our commercial estimating team.

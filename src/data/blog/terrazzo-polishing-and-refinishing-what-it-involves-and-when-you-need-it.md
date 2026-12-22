@@ -56,7 +56,7 @@ Terrazzo polishing and refinishing is the mechanical process of stripping worn c
 
 Every commercial terrazzo floor eventually reaches a point where custodial care alone stops restoring its appearance. The team follows the routine and uses the right neutral cleaner, yet traffic lanes still look tired. That is not a cleaning failure—it is a surface wear issue, and planning for periodic refinishing turns a reactive headache into predictable preventive care.
 
-![Polished commercial terrazzo floor showcasing restored sheen and crisp aggregate clarity](https://davidallen.com/wp-content/uploads/2025/05/DSC_0702a.jpg)
+![Purple and pink terrazzo plate, knife and fork design beside a white terrazzo bench](https://davidallen.com/wp-content/uploads/2025/05/DSC_0702a.jpg)
 
 ## Polishing vs. Cleaning vs. Restoration
 
@@ -85,7 +85,7 @@ Professional terrazzo refinishing mirrors the final finishing stages of a brand-
 5. **Polishing to specified sheen:** Finer abrasive passes bring the floor to the owner's chosen gloss level—whether satin, semi-gloss, or high sheen.
 6. **Sealing:** A system-compatible sealer is applied immediately following final polishing, consistent with the National Terrazzo and Mosaic Association's [guidance on maintenance and sealers](https://ntma.com/tech-specs/maintenance/) for new and existing installations.
 
-![High-gloss commercial terrazzo finish in a public facility following mechanical polishing](https://davidallen.com/wp-content/uploads/2025/07/imgi_4_aquatic-web-5.jpg)
+![Blue terrazzo ripple pattern with amber and yellow glass set in the center](https://davidallen.com/wp-content/uploads/2025/07/imgi_4_aquatic-web-5.jpg)
 
 ## Four Clear Signs Your Terrazzo Floor Needs Refinishing
 
@@ -136,4 +136,4 @@ Yes. Commercial terrazzo contractors routinely phase refinishing by area during 
 
 ## Schedule a Terrazzo Refinishing Evaluation
 
-Noticing worn traffic lanes or stubborn dullness on your commercial terrazzo floors? David Allen Company has installed over 50 million square feet of terrazzo and provides expert refinishing and lifecycle guidance backed by NTMA best practices. [Request an estimate](/estimates-bidding/), [contact our team](/contact-us/), or call **(919) 821-7100** to plan your next refinishing phase.
+Noticing worn traffic lanes or stubborn dullness on your commercial terrazzo floors? David Allen Company has installed over 50 million square feet of [terrazzo](/terrazzo/) and provides expert refinishing and lifecycle guidance backed by NTMA best practices. [Request an estimate](/estimates-bidding/), [contact our team](/contact-us/), or call [**(919) 821-7100**](tel:9198217100) to plan your next refinishing phase.

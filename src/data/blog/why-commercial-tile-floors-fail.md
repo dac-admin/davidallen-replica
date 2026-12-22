@@ -129,4 +129,4 @@ Only after evaluating whether the crack is dormant or actively moving. Structura
 
 David Allen Company delivers [commercial tile](/tile/) and [self-leveling underlayment](/underlayment/) alongside terrazzo, stone, polished concrete, and resilient flooring for commercial, institutional, and government facilities nationwide. When one experienced specialty contractor owns both substrate preparation and tile installation, moisture testing, flatness tolerances, and scheduling stay tightly coordinated—preventing finger-pointing and protecting a 30-year installation.
 
-[Request an Estimate](/estimates-bidding/), [explore our project portfolio](/projects/), or call **(919) 821-7100**.
+[Request an Estimate](/estimates-bidding/), [explore our project portfolio](/projects/), or call [**(919) 821-7100**](tel:9198217100).

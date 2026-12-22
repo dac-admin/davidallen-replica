@@ -76,7 +76,7 @@ One structural distinction drives nearly every cost, performance, and aesthetic 
 | **Service Life & Refinishing** | Commonly lasts the life of the building; refinished in place rather than replaced | Lasts as long as the slab remains sound; re-polished in place without replacement cycles |
 | **Best-Fit Spaces** | Lobbies, atriums, concourses, institutional public spaces, signature areas | Back-of-house, service corridors, open retail, warehouses, industrial-aesthetic spaces |
 
-![Modern commercial space showcasing refined architectural flooring surfaces](https://davidallen.com/wp-content/uploads/2025/09/Rosslyn4.jpg)
+![Gray polished concrete with window shadows beside a wood slat wall](https://davidallen.com/wp-content/uploads/2025/09/Rosslyn4.jpg)
 
 ## Where Cost Actually Lands
 
@@ -94,7 +94,7 @@ Design control is the sharpest dividing line between the two systems:
 - **Polished concrete reveals what is already there:** Dyes, stains, and grinding depth can shift tone and aggregate exposure, but placement variations, aggregate distribution, trowel marks, and patched repairs stay visible as part of the finished look. For minimalist or industrial interiors, that authentic variation is often the goal.
 - **Terrazzo is engineered from the ground up:** Epoxy matrices can be tinted to exact institutional or brand colors, aggregates are chosen intentionally for tone and scale, and metal or plastic divider strips define crisp fields and borders. Logos, medallions, university seals, and integrated wayfinding paths are poured directly into the floor—capabilities polished concrete cannot replicate.
 
-![Vibrant custom terrazzo floor pattern demonstrating precise color separation and divider-strip design](https://davidallen.com/wp-content/uploads/2025/09/imgi_2_paint-web-1.jpg)
+![School hallway with looping maroon and blue terrazzo ribbons on cream](https://davidallen.com/wp-content/uploads/2025/09/imgi_2_paint-web-1.jpg)
 
 ## Why Clear Specification Matters
 
@@ -149,4 +149,4 @@ Yes—combining both is a common commercial strategy. Many owners specify polish
 
 ## Plan Your Commercial Flooring Scope With Confidence
 
-Weighing terrazzo against polished concrete—or coordinating both across one project? Talk with David Allen Company's estimators early in design for slab evaluations, system recommendations, and project-specific pricing. [Request an estimate](/estimates-bidding/), [reach out to our team](/contact-us/), or call **(919) 821-7100**.
+Weighing [terrazzo](/terrazzo/) against [polished concrete](/polished-concrete/)—or coordinating both across one project? Talk with David Allen Company's estimators early in design for slab evaluations, system recommendations, and project-specific pricing. [Request an estimate](/estimates-bidding/), [reach out to our team](/contact-us/), or call [**(919) 821-7100**](tel:9198217100).
