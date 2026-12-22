@@ -1,46 +1,27 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import DriveImage from '@/components/DriveImage.astro';
-import { resolveAsset, buildFullWidthSrcSet } from '@/lib/assets';
 
+// Same seven photos as davidallen.com, made from the full-size originals (public/slideshow).
+// "ratio" is width / height; "tall" is the pixel width of the largest phone version, cut to 7:10.
 const heroSlides = [
-  {
-    src: 'Will-Rogers-Airport.jpg',
-    alt: 'Custom terrazzo flooring medallion installation at Will Rogers World Airport terminal',
-  },
-  {
-    src: 'CLT-Airport.jpg',
-    alt: 'Large-scale commercial terrazzo floor at Charlotte Douglas International Airport',
-  },
-  {
-    src: 'CaesarsLobby.jpg',
-    alt: 'Natural stone and luxury tile lobby installation at Caesars Virginia',
-  },
-  {
-    src: 'Helios.jpg',
-    alt: 'Lobby with a dark polished floor, curved seating and tall windows',
-  },
-  {
-    src: 'Hyundai-Training-Center-3.jpg',
-    alt: 'Bright lobby with a pale polished floor at the Hyundai Training Center',
-  },
-  {
-    local: 'kecoughtan-high-school',
-    alt: 'Green and blue terrazzo river map at Kecoughtan High School',
-  },
-  {
-    local: 'hotel-bennett',
-    alt: 'The pink Champagne Room at Hotel Bennett',
-  },
+  { file: 'will-rogers-airport', ratio: 2.02, tall: 1260, alt: 'Custom terrazzo flooring medallion installation at Will Rogers World Airport terminal' },
+  { file: 'charlotte-airport', ratio: 1.5, tall: 1260, alt: 'Large-scale commercial terrazzo floor at Charlotte Douglas International Airport' },
+  { file: 'caesars-virginia', ratio: 1.95, tall: 1076, alt: 'Natural stone and luxury tile lobby installation at Caesars Virginia' },
+  { file: 'helios', ratio: 1.5, tall: 1260, alt: 'Lobby with a dark polished floor, curved seating and tall windows' },
+  { file: 'hyundai-training-center', ratio: 1.5, tall: 1260, alt: 'Bright lobby with a pale polished floor at the Hyundai Training Center' },
+  { file: 'kecoughtan-high-school', ratio: 1.5, tall: 1260, alt: 'Green and blue terrazzo river map at Kecoughtan High School' },
+  { file: 'hotel-bennett', ratio: 1.78, tall: 1008, alt: 'The pink Champagne Room at Hotel Bennett' },
 ];
-
-// The first photo is in the page. The script below loads the rest one at a time, after the page is up.
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const laterSlides = heroSlides.slice(1).map((s) => ({
+const TALL_SCREEN = '(max-aspect-ratio: 7/10)';
+const TALL_SIZES = 'max(100vw, 70vh)';
+// The photo covers the whole header, so on narrower windows its height decides how large it is drawn
+const slides = heroSlides.map((s) => ({
   alt: s.alt,
-  srcset: s.local
-    ? [750, 1080, 1600, 1920].map((w) => `${base}/slideshow/${s.local}-${w}.webp ${w}w`).join(', ')
-    : buildFullWidthSrcSet(resolveAsset(s.src!).cdnUrl),
+  tall: `${base}/slideshow/${s.file}-tall-840.webp 840w, ${base}/slideshow/${s.file}-tall-1260.webp ${s.tall}w`,
+  wide: [1080, 1600, 2048, 2560].map((w) => `${base}/slideshow/${s.file}-${w}.webp ${w}w`).join(', '),
+  sizes: `max(100vw, calc(${s.ratio} * clamp(640px, 100vh, 1000px)))`,
 }));
 
 const stats = [
@@ -120,23 +101,24 @@ const mapStates = [
   title="Specialty Flooring Contractor Since 1920 | David Allen"
   description="David Allen Company is the nation's premier commercial terrazzo, tile, stone, underlayment, carpet & resilient flooring, and polished concrete contractor since 1920."
   canonicalPath="/"
-  preloadImage={heroSlides[0].src!}
-  ogImage={heroSlides[0].src!}
+  ogImage="Will-Rogers-Airport.jpg"
 >
   <!-- 1. FULL-BLEED HERO SECTION -->
   <section class="home-hero">
-    <div class="home-hero__media" data-slides={JSON.stringify(laterSlides)}>
-      <DriveImage
-        src={heroSlides[0].src!}
-        alt={heroSlides[0].alt}
-        width={1920}
-        height={1080}
-        widths={[640, 1024, 1600, 1920]}
-        sizes="100vw"
-        loading="eager"
-        fetchpriority="high"
-        class="home-hero__img"
-      />
+    <div class="home-hero__media" data-slides={JSON.stringify(slides)}>
+      <picture>
+        <source media={TALL_SCREEN} srcset={slides[0].tall} sizes={TALL_SIZES} />
+        <img
+          src={`${base}/slideshow/${heroSlides[0].file}-1600.webp`}
+          srcset={slides[0].wide}
+          sizes={slides[0].sizes}
+          alt={slides[0].alt}
+          width="2560"
+          height="1267"
+          fetchpriority="high"
+          class="home-hero__img"
+        />
+      </picture>
     </div>
 
     <div class="container container--wide home-hero__content">
@@ -391,9 +373,9 @@ const mapStates = [
   const first = media?.querySelector('img');
 
   if (media && first && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    type Slide = { alt: string; srcset: string };
-    const later: Slide[] = JSON.parse(media.dataset.slides || '[]');
-    const all: Slide[] = [{ alt: first.alt, srcset: first.srcset }, ...later];
+    type Slide = { alt: string; tall: string; wide: string; sizes: string };
+    const all: Slide[] = JSON.parse(media.dataset.slides || '[]');
+    const tallScreen = matchMedia('(max-aspect-ratio: 7/10)');
     const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
     const shuffle = (list: Slide[]) => {
       for (let i = list.length - 1; i > 0; i--) {
@@ -413,7 +395,7 @@ const mapStates = [
 
     const run = async () => {
       let current = first;
-      let queue = shuffle([...later]);
+      let queue = shuffle(all.slice(1));
       zoom(current);
       for (;;) {
         const slide = queue.shift()!;
@@ -421,9 +403,8 @@ const mapStates = [
         const img = new Image();
         img.className = first.className;
         img.alt = slide.alt;
-        img.referrerPolicy = 'no-referrer'; // Google's photo host refuses requests that name the page
-        img.sizes = '100vw';
-        img.srcset = slide.srcset;
+        img.sizes = tallScreen.matches ? 'max(100vw, 70vh)' : slide.sizes;
+        img.srcset = tallScreen.matches ? slide.tall : slide.wide;
         const ready = img.decode().then(() => true, () => false);
         await wait(HOLD);
         if (!(await ready)) continue;
