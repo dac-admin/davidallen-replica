@@ -12,7 +12,8 @@ const { category } = Astro.props;
 
 // State outlines: US Census Bureau (public domain). Floors: rendered terrazzo tiles in public/terrazzo.
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const projects = getProjects().filter((p) => !category || p.categories.some((c) => c.slug === category));
+const all = getProjects();
+const projects = all.filter((p) => !category || p.categories.some((c) => c.slug === category));
 // Too small to hold a number, so it sits offshore with a line back to the state
 const offshore: Record<string, number[]> = { MD: [1036, 58], DC: [1036, 146] };
 const nudge: Record<string, number[]> = { FL: [800, 590], VA: [858, 172], KY: [650, 172], NC: [850, 250], OK: [235, 245] };
@@ -31,8 +32,11 @@ const floorOf: Record<string, string> = {
 const states = shapes.map((s) => {
   const list = projects.filter((p) => p.states.some((t) => t.slug === s.slug));
   const more = getMoreWork(s.slug).filter((j) => !category || j.work.includes(category));
+  // Photo projects lead; on a one-trade map, other trades fill the spots left, labeled
+  const other = all.filter((p) => !projects.includes(p) && p.states.some((t) => t.slug === s.slug));
+  const shown = [...list, ...other].slice(0, 3).map((p) => ({ ...p, label: list.includes(p) ? p.title : `${p.title} (${p.categories[0].name.toLowerCase()})` }));
   const floor = floorOf[s.ab];
-  return { ...s, list, more, total: list.length + more.length, floor, pin: offshore[s.ab] ?? nudge[s.ab] ?? s.c };
+  return { ...s, list, more, shown, total: list.length + more.length, floor, pin: offshore[s.ab] ?? nudge[s.ab] ?? s.c };
 });
 const active = states.filter((s) => s.total).sort((a, b) => b.total - a.total);
 const kind = category ? `${category} ` : '';
@@ -49,15 +53,15 @@ const photo = (p: { slug: string; heroImage: string }) => (photos as Record<stri
         <h3>{s.name}</h3>
         <p class="tmap__count">{s.total ? count(s.total) : 'No projects listed yet'}</p>
         <ul>
-          {s.list.slice(0, 3).map((p) => (
+          {s.shown.map((p) => (
             <li>
               <a href={`/project/${p.slug}/`}>
                 <DriveImage src={photo(p)} width={240} height={180} widths={[240, 480]} sizes="104px" fit="cover" decorative />
-                <span>{p.title}</span>
+                <span>{p.label}</span>
               </a>
             </li>
           ))}
-          {s.more.slice(0, s.list.length ? Math.max(0, 3 - s.list.length) : 5).map((j) => (
+          {s.more.slice(0, s.shown.length ? 3 - s.shown.length : 5).map((j) => (
             <li class="tmap__job">
               <strong>{j.title}</strong>
               <span>{j.award ? `${j.city}, ${j.award.year} ${j.award.title}` : j.city}</span>
