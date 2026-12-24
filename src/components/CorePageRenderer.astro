@@ -2,6 +2,7 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import LiveRows from '@/components/LiveRows.astro';
 import coreRows from '@/data/core-rows.json';
+import TerrazzoMap from '@/components/TerrazzoMap.astro';
 import PageHero from '@/components/PageHero.astro';
 import DriveImage from '@/components/DriveImage.astro';
 import ProjectCard from '@/components/ProjectCard.astro';
@@ -160,7 +161,18 @@ const serviceJsonLd = live && isService
   />
 
   {serviceJsonLd && <script type="application/ld+json" is:inline set:html={JSON.stringify(serviceJsonLd).replace(/</g, '\\u003c')} />}
-  {live ? <LiveRows rows={rows} /> : (
+  {live ? (
+    <LiveRows rows={rows}>
+      {slug === 'terrazzo' && (
+        <section class="lr lr--gray">
+          <div class="container">
+            <h2 class="dac-heading" style="margin-left:0">Our Terrazzo Projects by State</h2>
+            <TerrazzoMap category="terrazzo" />
+          </div>
+        </section>
+      )}
+    </LiveRows>
+  ) : (
   <Fragment>
 
   <section class="section">

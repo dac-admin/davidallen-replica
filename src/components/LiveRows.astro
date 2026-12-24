@@ -5,15 +5,18 @@ import LiveBlock from '@/components/LiveBlock.astro';
 const { rows } = Astro.props;
 ---
 
-{rows.map((r) => {
+{rows.map((r, i) => {
   const dark = r.bg === 'blue' || !!r.img;
   return (
+    <Fragment>
     <section class:list={['lr', r.bg && `lr--${r.bg}`, { 'lr--photo': !!r.img, 'lr--wide': r.wide && !r.img }]}>
       {r.img && <DriveImage src={r.img} alt="" decorative={true} width={1600} height={900} widths={[640, 1200, 1600]} sizes="100vw" loading="lazy" class="lr__bg" />}
       <div class="container">
         {r.groups.map((g) => <LiveBlock b={{ cols: g }} dark={dark} onPhoto={!!r.img} />)}
       </div>
     </section>
+    {i === 0 && <slot />}
+    </Fragment>
   );
 })}
 

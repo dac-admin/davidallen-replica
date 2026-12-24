@@ -4,23 +4,45 @@ import { getProjects } from '@/lib/siteData';
 import photos from '@/data/project-photos.json';
 import shapes from '@/data/map-states.json';
 
+export interface Props {
+  /** Show one kind of work only, e.g. "terrazzo" */
+  category?: string;
+}
+const { category } = Astro.props;
+
 // State outlines: US Census Bureau (public domain). Floors: rendered terrazzo tiles in public/terrazzo.
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const projects = getProjects();
+const projects = getProjects().filter((p) => !category || p.categories.some((c) => c.slug === category));
 // Too small to hold a number, so it sits offshore with a line back to the state
 const offshore: Record<string, number[]> = { MD: [1036, 58], DC: [1036, 146] };
 const nudge: Record<string, number[]> = { FL: [800, 590], VA: [858, 172], KY: [650, 172], NC: [850, 250], OK: [235, 245] };
 
+// Each floor and its epoxy color. No two states that touch may share a floor.
+const floors: Record<string, string> = {
+  cloud: '#dbdfe0', cream: '#eadfc9', stone: '#a8aeb1', royal: '#015086', aqua: '#34a3b6', gold: '#ddb835',
+  emerald: '#348a5d', orange: '#eb882c', lime: '#97a554', indigo: '#514c7e', copper: '#b16a37', charcoal: '#383c49',
+};
+const names = Object.keys(floors);
+const floorOf: Record<string, string> = {
+  NC: 'royal', FL: 'aqua', VA: 'gold', SC: 'lime', GA: 'orange', DC: 'emerald', MD: 'charcoal', AL: 'indigo', OK: 'copper', KY: 'emerald',
+  TN: 'cloud', AR: 'stone', MS: 'cream', WV: 'stone', DE: 'cream',
+};
+
 const states = shapes.map((s) => {
   const list = projects.filter((p) => p.states.some((t) => t.slug === s.slug));
-  return { ...s, list, pin: offshore[s.ab] ?? nudge[s.ab] ?? s.c };
+  // Alabama goes quiet where it has nothing to show; its neighbors are never stone
+  const floor = s.ab === 'AL' && !list.length ? 'stone' : floorOf[s.ab];
+  return { ...s, list, floor, pin: offshore[s.ab] ?? nudge[s.ab] ?? s.c };
 });
 const active = states.filter((s) => s.list.length).sort((a, b) => b.list.length - a.list.length);
-const count = (n: number) => `${n} ${n === 1 ? 'project' : 'projects'}`;
+const kind = category ? `${category} ` : '';
+const count = (n: number) => `${n} ${kind}${n === 1 ? 'project' : 'projects'}`;
+// A state page lists every kind of work, so only the unfiltered map can promise a number
+const button = (s: { name: string; list: unknown[] }) => category ? 'See every project' : s.list.length > 1 ? `See all ${s.list.length} projects` : `See ${s.name}`;
 const photo = (p: { slug: string; heroImage: string }) => (photos as Record<string, string>)[p.slug] ?? p.heroImage;
 ---
 
-<div class="tmap" data-tiles={`${base}/terrazzo/`}>
+<div class="tmap" data-tiles={`${base}/terrazzo/`} data-floors={JSON.stringify(floors)}>
   <div class="tmap__panel">
     {active.map((s, i) => (
       <div class="tmap__state" data-panel={s.ab} hidden={i > 0}>
@@ -36,7 +58,7 @@ const photo = (p: { slug: string; heroImage: string }) => (photos as Record<stri
             </li>
           ))}
         </ul>
-        <a class="btn btn--primary" href={`/state/${s.slug}/`}>{s.list.length > 1 ? `See all ${s.list.length} projects` : `See ${s.name}`}</a>
+        <a class="btn btn--primary" href={`/state/${s.slug}/`}>{button(s)}</a>
       </div>
     ))}
   </div>
@@ -48,9 +70,10 @@ const photo = (p: { slug: string; heroImage: string }) => (photos as Record<stri
     </svg>
     <canvas aria-hidden="true"></canvas>
     <svg class="tmap__top" viewBox="0 0 1080 780" role="group" aria-label="Projects by state">
-      <g class="tmap__fill">{states.map((s) => <path d={s.d} data-ab={s.ab} data-c={s.c.join()} class:list={{ 'has-work': s.list.length }} />)}</g>
+      <g class="tmap__fill">{states.map((s) => <path d={s.d} data-ab={s.ab} data-c={s.c.join()} data-floor={names.indexOf(s.floor)} fill={floors[s.floor]} />)}</g>
       <g class="tmap__strip tmap__strip--edge">{states.map((s) => <path d={s.d} />)}</g>
       <g class="tmap__strip">{states.map((s) => <path d={s.d} />)}</g>
+      <path class="tmap__picked tmap__picked--edge" d={active[0].d} />
       <path class="tmap__picked" d={active[0].d} />
       {active.map((s) => (
         <a href={`/state/${s.slug}/`} data-ab={s.ab} aria-label={`${s.name}: ${count(s.list.length)}`} class:list={{ 'is-on': s === active[0] }}>
@@ -166,14 +189,6 @@ const photo = (p: { slug: string; heroImage: string }) => (photos as Record<stri
     transform: translate(8px, 26px);
   }
 
-  .tmap__fill path {
-    fill: #dfe4e6;
-  }
-
-  .tmap__fill .has-work {
-    fill: #8ea9cf;
-  }
-
   .tmap.is-poured .tmap__fill {
     visibility: hidden;
   }
@@ -193,7 +208,13 @@ const photo = (p: { slug: string; heroImage: string }) => (photos as Record<stri
   }
 
   .tmap__picked {
-    stroke-width: 5;
+    stroke: var(--dac-blue);
+    stroke-width: 6;
+  }
+
+  .tmap__picked--edge {
+    stroke: var(--dac-white);
+    stroke-width: 12;
   }
 
   .tmap__hit {
@@ -283,7 +304,7 @@ const photo = (p: { slug: string; heroImage: string }) => (photos as Record<stri
   if (root) {
     const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const links = [...root.querySelectorAll<SVGAElement>('.tmap__top a')];
-    const picked = root.querySelector('.tmap__picked')!;
+    const picked = root.querySelectorAll('.tmap__picked');
     const floor = root.querySelector<HTMLElement>('.tmap__floor')!;
     let current = links[0].dataset.ab!;
     let pour: ((ab: string, x?: number, y?: number) => void) | null = null;
@@ -298,7 +319,7 @@ const photo = (p: { slug: string; heroImage: string }) => (photos as Record<stri
       if (ab === current) return;
       current = ab;
       links.forEach((l) => l.classList.toggle('is-on', l === a));
-      picked.setAttribute('d', a.querySelector('.tmap__hit')!.getAttribute('d')!);
+      picked.forEach((p) => p.setAttribute('d', a.querySelector('.tmap__hit')!.getAttribute('d')!));
       root.querySelectorAll<HTMLElement>('[data-panel]').forEach((p) => {
         p.hidden = p.dataset.panel !== ab;
         if (!p.hidden && !calm) {

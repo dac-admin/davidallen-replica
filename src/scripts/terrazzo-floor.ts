@@ -2,25 +2,24 @@
 // rendered terrazzo tiles; this file only pours them into the state shapes and lights them.
 const W = 1080;
 const H = 780;
-const TILES = ['cloud', 'sky', 'royal'];
 
 const VERT = `#version 300 es
 in vec2 a; out vec2 p; void main(){ p = vec2((a.x*.5+.5)*${W}., (.5-a.y*.5)*${H}.); gl_Position = vec4(a,0.,1.); }`;
 
-const FRAG = `#version 300 es
+const frag = (floors: number) => `#version 300 es
 precision highp float; precision highp sampler2DArray;
 in vec2 p; out vec4 o;
 uniform sampler2D mask; uniform sampler2DArray chips, shine;
 uniform vec4 base[16];   // centre x, y, poured radius, tile
 uniform vec4 sel[16];    // origin x, y, poured radius, strength
-uniform vec3 epoxy[3]; uniform vec2 light; uniform float gloss;
+uniform vec3 epoxy[${floors}]; uniform vec2 light; uniform float gloss;
 float h(vec2 q){ return fract(sin(dot(q, vec2(127.1,311.7)))*43758.5453); }
 float n(vec2 q){ vec2 i=floor(q), f=fract(q); f=f*f*(3.-2.*f); return mix(mix(h(i),h(i+vec2(1,0)),f.x), mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x), f.y); }
 // one coat: wet epoxy runs out first, the chips settle in behind it, then it is ground to a polish
-void coat(inout vec3 c, inout vec4 s, vec4 st, float tile, float k){
+void coat(inout vec3 c, inout vec4 s, vec4 st, float tile, float k, float shift){
   float e = distance(p, st.xy) + (n(p*.035)-.5)*58. + (n(p*.11)-.5)*16. - st.z;
   float wet = smoothstep(2., -2., e)*k, set = smoothstep(-14., -80., e)*k;
-  vec3 uv = vec3(p/600. + tile*.37, tile);
+  vec3 uv = vec3(p/600. + tile*.37 + shift, tile);
   vec3 body = mix(epoxy[int(tile)], texture(chips, uv).rgb, smoothstep(-14., -80., e));
   body += .20*smoothstep(-16., -4., e)*smoothstep(2., -4., e);
   c = mix(c, body, wet);
@@ -32,8 +31,8 @@ void main(){
   vec4 b = base[id], q = sel[id];
   vec3 c = vec3(.80,.81,.82) + (n(p*.5)-.5)*.05;
   vec4 s = vec4(.5,.5,0.,0.);
-  coat(c, s, b, b.w, 1.);
-  if (q.w > .001) coat(c, s, q, 2., q.w);
+  coat(c, s, b, b.w, 1., 0.);
+  if (q.w > .001) coat(c, s, q, b.w, q.w, .43);
   vec2 t = (s.xy - .50196)*2.;
   vec3 N = normalize(vec3(t*1.5, 1.));
   vec3 L = normalize(vec3(light - p, 300.)), Hv = normalize(L + vec3(0.,0.,1.));
@@ -49,16 +48,17 @@ void main(){
   o = vec4(clamp(c, 0., 1.), 1.);
 }`;
 
-const EPOXY = [0.855, 0.875, 0.885, 0.50, 0.63, 0.80, 0.11, 0.36, 0.60];
-
 export async function startFloor(root: HTMLElement, current: () => string, calm: boolean) {
   const canvas = root.querySelector('canvas')!;
+  const floors: Record<string, string> = JSON.parse(root.dataset.floors!);
+  const tiles = Object.keys(floors);
+  const epoxy = Object.values(floors).flatMap((hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255));
   const shapes = [...root.querySelectorAll<SVGPathElement>('.tmap__fill path')];
   const gl = canvas.getContext('webgl2', { alpha: true, antialias: false, premultipliedAlpha: true });
   if (!gl) return null;
 
   const program = gl.createProgram()!;
-  for (const [type, src] of [[gl.VERTEX_SHADER, VERT], [gl.FRAGMENT_SHADER, FRAG]] as const) {
+  for (const [type, src] of [[gl.VERTEX_SHADER, VERT], [gl.FRAGMENT_SHADER, frag(tiles.length)]] as const) {
     const sh = gl.createShader(type)!;
     gl.shaderSource(sh, src);
     gl.compileShader(sh);
@@ -85,14 +85,19 @@ export async function startFloor(root: HTMLElement, current: () => string, calm:
     const pics = await Promise.all(names.map(load));
     gl.activeTexture(gl.TEXTURE0 + unit);
     gl.bindTexture(gl.TEXTURE_2D_ARRAY, gl.createTexture());
-    gl.texStorage3D(gl.TEXTURE_2D_ARRAY, Math.log2(size) + 1, gl.RGBA8, size, size, names.length);
-    pics.forEach((pic, i) => gl.texSubImage3D(gl.TEXTURE_2D_ARRAY, 0, 0, 0, i, size, size, 1, gl.RGBA, gl.UNSIGNED_BYTE, pic));
+    gl.texStorage3D(gl.TEXTURE_2D_ARRAY, Math.floor(Math.log2(size)) + 1, gl.RGBA8, size, size, names.length);
+    // One floor per frame, so scrolling never stutters while they load
+    for (const [i, pic] of pics.entries()) {
+      gl.texSubImage3D(gl.TEXTURE_2D_ARRAY, 0, 0, 0, i, size, size, 1, gl.RGBA, gl.UNSIGNED_BYTE, pic);
+      pic.close();
+      await new Promise((next) => { requestAnimationFrame(next); });
+    }
     gl.generateMipmap(gl.TEXTURE_2D_ARRAY);
     gl.texParameteri(gl.TEXTURE_2D_ARRAY, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR);
     if (aniso) gl.texParameterf(gl.TEXTURE_2D_ARRAY, aniso.TEXTURE_MAX_ANISOTROPY_EXT, 4);
   };
-  await stack(1, TILES, 1024);
-  await stack(2, TILES.map((t) => `${t}-shine`), 512);
+  await stack(1, tiles, 768);
+  await stack(2, tiles.map((t) => `${t}-shine`), 384);
 
   const mask = document.createElement('canvas');
   const maskTexture = gl.createTexture();
@@ -119,7 +124,7 @@ export async function startFloor(root: HTMLElement, current: () => string, calm:
   gl.uniform1i(u('mask'), 0);
   gl.uniform1i(u('chips'), 1);
   gl.uniform1i(u('shine'), 2);
-  gl.uniform3fv(u('epoxy'), EPOXY);
+  gl.uniform3fv(u('epoxy'), epoxy);
   const at = { base: u('base'), sel: u('sel'), light: u('light'), gloss: u('gloss') };
 
   const base = new Float32Array(64);
@@ -130,7 +135,7 @@ export async function startFloor(root: HTMLElement, current: () => string, calm:
   const centre = (i: number) => shapes[i - 1].dataset.c!.split(',').map(Number);
   shapes.forEach((s, i) => {
     const [x, y] = centre(i + 1);
-    base.set([x, y, calm ? FULL : -80, s.classList.contains('has-work') ? 1 : 0], (i + 1) * 4);
+    base.set([x, y, calm ? FULL : -80, Number(s.dataset.floor)], (i + 1) * 4);
   });
 
   type Move = { at: number; ms: number; run: (t: number) => void };
