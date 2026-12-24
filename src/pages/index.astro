@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import DriveImage from '@/components/DriveImage.astro';
+import TerrazzoMap from '@/components/TerrazzoMap.astro';
 
 // Same seven photos as davidallen.com, made from the full-size originals (public/slideshow).
 // "ratio" is width / height; "tall" is the pixel width of the largest phone version, cut to 7:10.
@@ -83,18 +84,6 @@ const noteworthyProjects = [
   },
 ];
 
-// Outlines traced over DAC-Map.jpg (795 x 614)
-const mapStates = [
-  { name: 'North Carolina', count: 35, href: '/state/north-carolina/', points: '540,257 588,257 605,192 753,148 768,172 757,205 728,255 706,257 672,238 636,236 575,252' },
-  { name: 'Florida', count: 25, href: '/state/florida/', points: '474,415 540,404 630,405 648,390 682,450 708,515 705,574 690,574 630,500 618,455 585,428 545,445 500,428 476,438' },
-  { name: 'South Carolina', count: 12, href: '/state/south-carolina/', points: '577,255 636,238 672,240 706,259 680,300 654,336 634,325 618,300' },
-  { name: 'Virginia', count: 12, href: '/state/virginia/', points: '556,202 588,162 612,170 637,155 650,100 688,68 728,95 735,125 755,145 604,190' },
-  { name: 'Georgia', count: 6, href: '/state/georgia/', points: '514,271 575,256 612,300 634,327 652,340 648,388 630,392 625,403 541,404 540,350' },
-  { name: 'Maryland', count: 2, href: '/state/maryland/', points: '643,70 730,43 745,55 760,92 735,97 705,95 690,66' },
-  { name: 'Alabama', count: 1, href: '/state/alabama/', points: '441,282 513,272 538,350 540,402 474,414 470,437 449,437' },
-  { name: 'Kentucky', count: 1, href: '/state/kentucky/', points: '408,227 420,190 480,160 510,126 556,124 584,162 555,202' },
-  { name: 'Oklahoma', count: 1, href: '/state/oklahoma/', points: '26,242 255,238 265,350 170,346 110,325 108,258 26,257' },
-];
 ---
 
 <BaseLayout
@@ -314,30 +303,7 @@ const mapStates = [
     <div class="container">
       <h2>Search Projects by Location</h2>
       <p>See what David Allen Company has done in your area.</p>
-      <div class="home-locations__grid">
-        <div class="home-locations__box" aria-live="polite">
-          <p class="home-locations__title" data-map-title>Select a state to see noteworthy projects</p>
-          <p class="home-locations__hint" data-map-hint>Tap on a state to see more details and search projects in the area.</p>
-        </div>
-        <div class="home-locations__map">
-          <DriveImage
-            src="https://davidallen.com/wp-content/uploads/2025/03/DAC-Map.jpg"
-            alt="Map of states where David Allen Company has completed commercial flooring projects"
-            width={795}
-            height={614}
-            widths={[480, 800]}
-            sizes="(max-width: 960px) 100vw, 795px"
-            loading="lazy"
-          />
-          <svg viewBox="0 0 795 614">
-            {mapStates.map((st) => (
-              <a href={st.href} aria-label={`${st.name}: ${st.count} ${st.count === 1 ? 'project' : 'projects'}`} data-name={st.name} data-count={st.count}>
-                <polygon points={st.points} />
-              </a>
-            ))}
-          </svg>
-        </div>
-      </div>
+      <TerrazzoMap />
     </div>
   </section>
 </BaseLayout>
@@ -923,66 +889,6 @@ const mapStates = [
     margin-bottom: 20px;
   }
 
-  .home-locations__grid {
-    display: grid;
-    grid-template-columns: 265px 1fr;
-    margin-top: 40px;
-  }
-
-  .home-locations__box {
-    background: var(--dac-bg-light);
-    border-radius: 0 0 3px 3px;
-    padding: 45px 25px;
-    border-top: 4px solid var(--dac-blue);
-  }
-
-  .home-locations__title {
-    font-size: 27px;
-    line-height: 34px;
-    font-weight: 700;
-    color: #333;
-    margin: 0;
-    padding-bottom: 12px;
-    border-bottom: 1px solid #dcdcdc;
-  }
-
-  .home-locations__hint {
-    color: #0066cc;
-    font-size: 20px;
-    line-height: 29px;
-    font-weight: 400;
-    margin: 10px 0 0;
-  }
-
-  .home-locations__map {
-    position: relative;
-    line-height: 0;
-  }
-
-  .home-locations__map :global(img) {
-    width: 100%;
-    height: auto;
-  }
-
-  .home-locations__map svg {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-  }
-
-  .home-locations__map polygon {
-    fill: transparent;
-    stroke: transparent;
-    stroke-width: 2;
-  }
-
-  .home-locations__map a:hover polygon,
-  .home-locations__map a:focus-visible polygon {
-    fill: rgba(19, 87, 170, 0.55);
-    stroke: var(--dac-blue);
-  }
-
   @media (max-width: 960px) {
     .home-hero__content {
       padding: 0 22px 88px;
@@ -1019,8 +925,7 @@ const mapStates = [
     .home-industries__inner,
     .home-featured__grid,
     .featured-card,
-    .home-noteworthy__row,
-    .home-locations__grid {
+    .home-noteworthy__row {
       grid-template-columns: minmax(0, 1fr);
     }
     .home-expertise__text {
@@ -1066,9 +971,6 @@ const mapStates = [
     .featured-card__body {
       padding: 24px 20px;
     }
-    .home-locations__box {
-      order: 2;
-    }
   }
 
   @media (max-width: 520px) {
@@ -1100,21 +1002,5 @@ const mapStates = [
       el.classList.add('is-playing');
       el.appendChild(iframe);
     });
-  });
-
-  // Name the state under the pointer in the box beside the map
-  const mapTitle = document.querySelector('[data-map-title]');
-  const mapHint = document.querySelector('[data-map-hint]');
-  const mapDefault = [mapTitle.textContent, mapHint.textContent];
-  document.querySelectorAll('.home-locations__map svg a').forEach((a) => {
-    const show = () => {
-      mapTitle.textContent = a.dataset.name;
-      mapHint.textContent = `${a.dataset.count} ${a.dataset.count === '1' ? 'project' : 'projects'}`;
-    };
-    const reset = () => ([mapTitle.textContent, mapHint.textContent] = mapDefault);
-    a.addEventListener('pointerenter', show);
-    a.addEventListener('focus', show);
-    a.addEventListener('pointerleave', reset);
-    a.addEventListener('blur', reset);
   });
 </script>

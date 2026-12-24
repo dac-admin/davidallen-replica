@@ -1,0 +1,343 @@
+---
+import DriveImage from '@/components/DriveImage.astro';
+import { getProjects } from '@/lib/siteData';
+import photos from '@/data/project-photos.json';
+import shapes from '@/data/map-states.json';
+
+// State outlines: US Census Bureau (public domain). Floors: rendered terrazzo tiles in public/terrazzo.
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const projects = getProjects();
+// Too small to hold a number, so it sits offshore with a line back to the state
+const offshore: Record<string, number[]> = { MD: [1036, 58], DC: [1036, 146] };
+const nudge: Record<string, number[]> = { FL: [800, 590], VA: [858, 172], KY: [650, 172], NC: [850, 250], OK: [235, 245] };
+
+const states = shapes.map((s) => {
+  const list = projects.filter((p) => p.states.some((t) => t.slug === s.slug));
+  return { ...s, list, pin: offshore[s.ab] ?? nudge[s.ab] ?? s.c };
+});
+const active = states.filter((s) => s.list.length).sort((a, b) => b.list.length - a.list.length);
+const count = (n: number) => `${n} ${n === 1 ? 'project' : 'projects'}`;
+const photo = (p: { slug: string; heroImage: string }) => (photos as Record<string, string>)[p.slug] ?? p.heroImage;
+---
+
+<div class="tmap" data-tiles={`${base}/terrazzo/`}>
+  <div class="tmap__panel">
+    {active.map((s, i) => (
+      <div class="tmap__state" data-panel={s.ab} hidden={i > 0}>
+        <h3>{s.name}</h3>
+        <p class="tmap__count">{count(s.list.length)}</p>
+        <ul>
+          {s.list.slice(0, 3).map((p) => (
+            <li>
+              <a href={`/project/${p.slug}/`}>
+                <DriveImage src={photo(p)} width={240} height={180} widths={[240, 480]} sizes="104px" fit="cover" decorative />
+                <span>{p.title}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        <a class="btn btn--primary" href={`/state/${s.slug}/`}>{s.list.length > 1 ? `See all ${s.list.length} projects` : `See ${s.name}`}</a>
+      </div>
+    ))}
+  </div>
+
+  <div class="tmap__floor">
+    <svg class="tmap__slab" viewBox="0 0 1080 780" aria-hidden="true">
+      <g class="tmap__shadow">{states.map((s) => <path d={s.d} />)}</g>
+      <g class="tmap__edge">{states.map((s) => <path d={s.d} />)}</g>
+    </svg>
+    <canvas aria-hidden="true"></canvas>
+    <svg class="tmap__top" viewBox="0 0 1080 780" role="group" aria-label="Projects by state">
+      <g class="tmap__fill">{states.map((s) => <path d={s.d} data-ab={s.ab} data-c={s.c.join()} class:list={{ 'has-work': s.list.length }} />)}</g>
+      <g class="tmap__strip tmap__strip--edge">{states.map((s) => <path d={s.d} />)}</g>
+      <g class="tmap__strip">{states.map((s) => <path d={s.d} />)}</g>
+      <path class="tmap__picked" d={active[0].d} />
+      {active.map((s) => (
+        <a href={`/state/${s.slug}/`} data-ab={s.ab} aria-label={`${s.name}: ${count(s.list.length)}`} class:list={{ 'is-on': s === active[0] }}>
+          <path class="tmap__hit" d={s.d} />
+          {offshore[s.ab] && <path class="tmap__lead" d={`M${s.c.join()}L${s.pin.join()}`} />}
+          <g transform={`translate(${s.pin.join()})`}>
+            <g class="tmap__pin"><circle r="19" /><text dy="6">{s.list.length}</text></g>
+          </g>
+        </a>
+      ))}
+    </svg>
+  </div>
+</div>
+
+<style>
+  .tmap {
+    display: grid;
+    grid-template-columns: 330px 1fr;
+    gap: 36px;
+    align-items: center;
+    margin-top: 32px;
+    /* the floor runs out past the text column on wide screens */
+    margin-right: calc(-1 * clamp(0px, (100vw - 1120px) / 2, 150px));
+  }
+
+  .tmap__panel {
+    background: var(--dac-blue);
+    color: var(--dac-white);
+    border-radius: var(--radius-sm);
+    padding: 34px 30px;
+  }
+
+  .tmap__state h3 {
+    font-family: var(--font-serif);
+    font-size: 34px;
+    font-weight: 400;
+    line-height: 1.15;
+    color: var(--dac-white);
+    margin: 0;
+  }
+
+  .tmap__count {
+    font-size: 19px;
+    font-weight: 600;
+    color: var(--dac-white);
+    margin: 6px 0 22px;
+  }
+
+  .tmap__state ul {
+    list-style: none;
+    margin: 0 0 26px;
+    padding: 0;
+  }
+
+  .tmap__state li a {
+    display: grid;
+    grid-template-columns: 104px 1fr;
+    gap: 14px;
+    align-items: center;
+    margin-bottom: 14px;
+    color: var(--dac-white);
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.3;
+    text-decoration: none;
+  }
+
+  .tmap__state li a:hover span {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .tmap__state li :global(img) {
+    width: 104px;
+    height: 78px;
+    border-radius: var(--radius-sm);
+  }
+
+  .tmap__state .btn {
+    background: var(--dac-white);
+    color: var(--dac-blue);
+  }
+
+  .tmap__state .btn:hover {
+    background: var(--dac-blue-tint);
+  }
+
+  .tmap__floor {
+    position: relative;
+    aspect-ratio: 1080 / 780;
+    touch-action: manipulation;
+  }
+
+  .tmap__floor canvas,
+  .tmap__floor svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .tmap__edge {
+    fill: #7f8c99;
+    stroke: #7f8c99;
+    stroke-width: 5;
+    transform: translateY(9px);
+  }
+
+  .tmap__shadow {
+    fill: #1a2b40;
+    opacity: 0.26;
+    filter: blur(13px);
+    transform: translate(8px, 26px);
+  }
+
+  .tmap__fill path {
+    fill: #dfe4e6;
+  }
+
+  .tmap__fill .has-work {
+    fill: #8ea9cf;
+  }
+
+  .tmap.is-poured .tmap__fill {
+    visibility: hidden;
+  }
+
+  .tmap__strip,
+  .tmap__picked {
+    fill: none;
+    stroke: var(--dac-white);
+    stroke-width: 3.4;
+    stroke-linejoin: round;
+    pointer-events: none;
+  }
+
+  .tmap__strip--edge {
+    stroke: #6d7a88;
+    stroke-width: 5.6;
+  }
+
+  .tmap__picked {
+    stroke-width: 5;
+  }
+
+  .tmap__hit {
+    fill: transparent;
+    cursor: pointer;
+  }
+
+  .tmap__lead {
+    stroke: var(--dac-blue);
+    stroke-width: 2.5;
+  }
+
+  .tmap__pin {
+    cursor: pointer;
+    transition: transform 420ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .tmap__pin circle {
+    fill: var(--dac-white);
+    stroke: var(--dac-blue);
+    stroke-width: 2.5;
+  }
+
+  .tmap__pin text {
+    fill: var(--dac-blue);
+    font: 700 18px var(--font-sans);
+    text-anchor: middle;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tmap .is-on .tmap__pin {
+    transform: scale(1.35);
+  }
+
+  .is-on .tmap__pin circle {
+    fill: var(--dac-blue);
+    stroke: var(--dac-white);
+  }
+
+  .is-on .tmap__pin text {
+    fill: var(--dac-white);
+  }
+
+  .tmap__top a:focus {
+    outline: none;
+  }
+
+  .tmap__top a:focus-visible circle {
+    stroke: #1a1a1a;
+    stroke-width: 5;
+  }
+
+  @media (max-width: 960px) {
+    .tmap {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 26px;
+    }
+
+    .tmap__floor {
+      order: -1;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .tmap__pin {
+      transform: scale(1.75);
+    }
+
+    .tmap .is-on .tmap__pin {
+      transform: scale(2.1);
+    }
+
+    .tmap__panel {
+      padding: 26px 22px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .tmap__pin {
+      transition: none;
+    }
+  }
+</style>
+
+<script>
+  const root = document.querySelector<HTMLElement>('.tmap');
+  if (root) {
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const links = [...root.querySelectorAll<SVGAElement>('.tmap__top a')];
+    const picked = root.querySelector('.tmap__picked')!;
+    const floor = root.querySelector<HTMLElement>('.tmap__floor')!;
+    let current = links[0].dataset.ab!;
+    let pour: ((ab: string, x?: number, y?: number) => void) | null = null;
+
+    const toMap = (e: PointerEvent) => {
+      const b = floor.getBoundingClientRect();
+      return [((e.clientX - b.left) / b.width) * 1080, ((e.clientY - b.top) / b.height) * 780];
+    };
+
+    const pick = (a: SVGAElement, x?: number, y?: number) => {
+      const ab = a.dataset.ab!;
+      if (ab === current) return;
+      current = ab;
+      links.forEach((l) => l.classList.toggle('is-on', l === a));
+      picked.setAttribute('d', a.querySelector('.tmap__hit')!.getAttribute('d')!);
+      root.querySelectorAll<HTMLElement>('[data-panel]').forEach((p) => {
+        p.hidden = p.dataset.panel !== ab;
+        if (!p.hidden && !calm) {
+          p.animate([{ opacity: 0.2, transform: 'translateY(14px)' }, { opacity: 1, transform: 'none' }], { duration: 480, easing: 'cubic-bezier(.16,1,.3,1)' });
+        }
+      });
+      pour?.(ab, x, y);
+    };
+
+    links.forEach((a) => {
+      let wait = 0;
+      let touched = false;
+      a.addEventListener('pointerenter', (e) => {
+        if (e.pointerType !== 'mouse') return;
+        const [x, y] = toMap(e);
+        wait = window.setTimeout(() => pick(a, x, y), 70);
+      });
+      a.addEventListener('pointerleave', () => clearTimeout(wait));
+      a.addEventListener('focus', () => { if (a.matches(':focus-visible')) pick(a); });
+      a.addEventListener('pointerdown', (e) => {
+        touched = e.pointerType !== 'mouse' && a.dataset.ab !== current;
+        if (touched) (a as any)._at = toMap(e);
+      });
+      // On a phone the first tap picks the state, the second opens it
+      a.addEventListener('click', (e) => {
+        if (!touched) return;
+        touched = false;
+        e.preventDefault();
+        pick(a, ...((a as any)._at as [number, number]));
+      });
+    });
+
+    // The floor itself is only fetched when the visitor gets near it
+    new IntersectionObserver((seen, io) => {
+      if (!seen.some((s) => s.isIntersecting)) return;
+      io.disconnect();
+      import('../scripts/terrazzo-floor').then(async ({ startFloor }) => {
+        pour = await startFloor(root, () => current, calm);
+      }).catch(() => {});
+    }, { rootMargin: '500px' }).observe(root);
+  }
+</script>
