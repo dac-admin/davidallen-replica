@@ -150,7 +150,7 @@ const serviceJsonLd = live && isService
   <PageHero
     eyebrow={isService ? 'Specialty Flooring Services' : 'David Allen Company'}
     kicker={live?.hero.kicker}
-    title={live?.hero.title || page.title}
+    title={(live?.hero.title || page.title).replaceAll('&amp;', '&')}
     lead={page.metaDescription}
     backgroundImage={heroBg || undefined}
     breadcrumbs={[
@@ -179,7 +179,7 @@ const serviceJsonLd = live && isService
           <p>
             No openings are listed right now. Call <a href="tel:9198217100">(919) 821-7100</a> to ask about working at David Allen Company.
           </p>
-          <a href="/careers/" class="btn btn--red">Go to Careers</a>
+          <a href="/careers/" class="btn btn--primary">Go to Careers</a>
         </div>
       ) : slug === 'sample-page' ? (
         <div class="notice-card">
@@ -191,7 +191,7 @@ const serviceJsonLd = live && isService
             <a href="/our-work/" class="btn btn--primary">Our Services</a>
             <a href="/projects/" class="btn btn--outline-blue">Project Gallery</a>
             <a href="/careers/" class="btn btn--outline-blue">Careers</a>
-            <a href="/estimates-bidding/" class="btn btn--red">Request Estimate</a>
+            <a href="/estimates-bidding/" class="btn btn--primary">Request Estimate</a>
           </div>
         </div>
       ) : slug === 'thank-you' ? (

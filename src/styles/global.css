@@ -84,12 +84,12 @@ h4 { font-size: var(--text-lg); }
   font-weight: 400;
 }
 
-/* Signature David Allen vertical red bar on section H2s */
+/* Vertical bar beside section headings: blue on white, white on blue or photos */
 .dac-heading {
   font-family: var(--font-serif);
   font-weight: 400;
   color: var(--dac-blue);
-  border-left: 8px solid var(--dac-red);
+  border-left: 8px solid var(--dac-blue);
   padding-left: 20px;
   line-height: 1.1;
   font-size: 40px;
@@ -98,7 +98,7 @@ h4 { font-size: var(--text-lg); }
 
 .dac-heading--white {
   color: var(--dac-white);
-  border-left-color: var(--dac-red);
+  border-left-color: var(--dac-white);
 }
 
 .eyebrow {
@@ -108,7 +108,7 @@ h4 { font-size: var(--text-lg); }
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--dac-red);
+  color: var(--dac-blue);
   margin-bottom: 0.75rem;
 }
 
@@ -133,7 +133,7 @@ h4 { font-size: var(--text-lg); }
   padding-inline: 20px;
 }
 
-/* Red bar hangs in the margin, as on the original */
+/* The bar hangs in the margin, as on the original */
 @media (min-width: 1160px) {
   .container:not(.container--wide) > .dac-heading,
   .container:not(.container--wide) > * > .dac-heading,
@@ -142,10 +142,11 @@ h4 { font-size: var(--text-lg); }
   }
 }
 
-/* Thick red rule under a word or line */
-.red-rule {
+/* Line under a word or phrase */
+.rule {
   display: inline-block;
-  border-bottom: 8px solid var(--dac-red);
+  border-bottom: 4px solid var(--dac-blue);
+  padding-bottom: 5px;
   line-height: 1.1;
 }
 
@@ -164,32 +165,6 @@ h4 { font-size: var(--text-lg); }
 .badge:hover {
   color: var(--dac-white);
   background: var(--dac-blue-dark);
-}
-
-/* Pale blue chevron behind the first section of a page */
-img.pale-chevron {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: left center;
-  pointer-events: none;
-}
-
-/* Fainter behind running text on inner pages, as on the original */
-.has-chevron > img.pale-chevron {
-  opacity: 0.5;
-}
-
-.has-chevron {
-  position: relative;
-  overflow: hidden;
-}
-
-.has-chevron > .container {
-  position: relative;
 }
 
 .container--narrow {
@@ -222,10 +197,10 @@ img.pale-chevron {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  padding: 20px 40px;
+  padding: 17px 30px;
   font-family: var(--font-sans);
   font-size: 18px;
-  font-weight: 400;
+  font-weight: 600;
   line-height: 1;
   border-radius: var(--radius-sm);
   border: 1px solid transparent;
@@ -244,15 +219,14 @@ img.pale-chevron {
   color: var(--dac-white);
 }
 
-.btn--red {
-  background-color: var(--dac-red);
-  border-color: var(--dac-red-hover);
-  color: var(--dac-white);
+/* A blue button would vanish on a blue band */
+.section--blue .btn--primary {
+  background-color: var(--dac-white);
+  color: var(--dac-blue);
 }
 
-.btn--red:hover {
-  background-color: var(--dac-red-hover);
-  color: var(--dac-white);
+.section--blue .btn--primary:hover {
+  background-color: var(--dac-blue-tint);
 }
 
 .btn--outline-white {
@@ -547,7 +521,7 @@ img.pale-chevron {
 }
 
 .card__link:hover {
-  color: var(--dac-red);
+  color: var(--dac-blue-dark);
 }
 
 .sr-only {

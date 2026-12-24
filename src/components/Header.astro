@@ -189,8 +189,23 @@ const workLinks = [
     transition: background-color 220ms ease, box-shadow 220ms ease;
   }
 
+  /* Over a photo, the logo and icons get a small shadow of their own */
+  .site-header:not(.is-scrolled) .site-header__inner {
+    filter: drop-shadow(0 0 1px rgba(0, 0, 0, 0.8)) drop-shadow(0 1px 4px rgba(0, 0, 0, 0.75));
+  }
+
   .site-header.is-scrolled {
     background: var(--dac-blue);
+  }
+
+  /* On phones the logo is too small to read over a photo, so the bar is always blue */
+  @media (max-width: 768px) {
+    .site-header {
+      background: var(--dac-blue);
+    }
+    .site-header:not(.is-scrolled) .site-header__inner {
+      filter: none;
+    }
   }
 
   .site-header__inner {
@@ -255,8 +270,8 @@ const workLinks = [
   }
 
   .overlay-close:hover {
-    background: var(--dac-red);
-    border-color: var(--dac-red);
+    background: var(--dac-blue);
+    border-color: var(--dac-blue);
   }
 
   /* Search overlay */
@@ -308,8 +323,8 @@ const workLinks = [
   }
 
   .search-overlay__links a:hover {
-    background: var(--dac-red);
-    border-color: var(--dac-red);
+    background: var(--dac-blue);
+    border-color: var(--dac-blue);
   }
 
   /* Full-screen #1357AA 4-column overlay matching live davidallen.com */

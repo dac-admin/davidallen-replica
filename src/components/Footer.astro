@@ -181,20 +181,6 @@ const bottomLinks = [
     font-weight: 300;
   }
 
-  /* White chevron rising from the bottom right */
-  .site-footer::before {
-    content: '';
-    position: absolute;
-    top: 620px;
-    left: 78.5%;
-    width: 1000px;
-    height: 1000px;
-    border: 138px solid var(--dac-white);
-    border-radius: 80px;
-    transform: translateX(-50%) rotate(45deg);
-    pointer-events: none;
-  }
-
   .site-footer__inner {
     position: relative;
   }
@@ -336,11 +322,6 @@ const bottomLinks = [
   }
 
   @media (max-width: 960px) {
-    .site-footer::before {
-      top: auto;
-      bottom: -560px;
-      left: 100%;
-    }
     .site-footer {
       contain-intrinsic-size: auto 2400px;
       padding-top: 40px;

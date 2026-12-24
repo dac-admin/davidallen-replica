@@ -95,8 +95,10 @@ const related = post
           <DriveImage src={post.featuredImage} alt="" decorative={true} width={1600} height={640} widths={[800, 1200, 1600]} sizes="100vw" loading="eager" fetchpriority="high" class="article-hero__bg" />
         )}
         <div class="container article-hero__inner">
+          <div class="article-hero__box">
           <h1 class="font-serif">{post.title}</h1>
           <time datetime={post.publishDate}>{new Date(post.publishDate).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}</time>
+          </div>
         </div>
       </header>
 
@@ -154,19 +156,26 @@ const related = post
     width: 100%;
     height: 100%;
     object-fit: cover;
-    filter: brightness(0.55);
   }
 
   .article-hero__inner {
     position: relative;
-    padding-block: calc(var(--header-height) + 40px) 120px;
+    padding-block: calc(var(--header-height) + 40px) 60px;
+  }
+
+  .article-hero__box {
+    max-width: 900px;
+    margin-inline: auto;
+    padding: 28px 32px;
+    background: var(--dac-blue);
+    border-radius: var(--radius-sm);
   }
 
   .article-hero h1 {
     color: var(--dac-white);
-    font-size: clamp(2.25rem, 4.2vw, 60px);
+    font-size: clamp(1.9rem, 3.6vw, 48px);
     line-height: 1.25;
-    margin: 0 0 24px;
+    margin: 0 0 14px;
   }
 
   .article-hero time {

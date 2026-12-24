@@ -1,13 +1,11 @@
 ---
-import DriveImage from '@/components/DriveImage.astro';
 import ContactForm from '@/components/ContactForm.astro';
 
 interface Desk { label: string; phone: string; lines?: string[] }
 const { formTitle, desks, intro, askLocation = false } = Astro.props as { formTitle: string; desks: Desk[]; intro?: string; askLocation?: boolean };
 ---
 
-<section class="contact has-chevron">
-  <DriveImage src="https://davidallen.com/wp-content/uploads/2025/03/DavidAllenCo-BlueLEFT-Wide-20-opacity.png" alt="" decorative={true} width={1440} height={810} loading="lazy" class="pale-chevron" />
+<section class="contact">
   <div class="container contact__grid">
     <div><ContactForm formTitle={formTitle} askLocation={askLocation} /></div>
     <div>

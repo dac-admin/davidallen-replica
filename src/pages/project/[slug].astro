@@ -51,15 +51,17 @@ const galleryImages = project.gallery.length > 0 ? project.gallery : [{ url: pro
       <div class="project__text">
         <p class="project__place">{project.location || project.states[0]?.name}</p>
         <h1>{project.title}</h1>
+        <div class="project__facts">
+          {factRows.map((r) => (
+            <p>
+              <strong>{r.label}:</strong>{' '}
+              {r.items.map((it, i) => <Fragment>{i > 0 && ', '}<a href={`/${r.kind}/${it.slug}/`}>{it.name}</a></Fragment>)}
+            </p>
+          ))}
+          {status && <p><strong>Project Status:</strong> {status}</p>}
+          {project.relatedAwards.map((aw) => <p><strong>Award:</strong> <a href={aw.href}>{aw.name}</a></p>)}
+        </div>
         {body.map((b) => (b.list ? <ul>{b.list.map((item) => <li>{item}</li>)}</ul> : <p>{b.p}</p>))}
-        {factRows.map((r) => (
-          <p>
-            <strong>{r.label}:</strong>{' '}
-            {r.items.map((it, i) => <Fragment>{i > 0 && ', '}<a href={`/${r.kind}/${it.slug}/`}>{it.name}</a></Fragment>)}
-          </p>
-        ))}
-        {status && <p><strong>Project Status:</strong> {status}</p>}
-        {project.relatedAwards.map((aw) => <p><strong>Award:</strong> <a href={aw.href}>{aw.name}</a></p>)}
       </div>
 
       <div>
@@ -72,13 +74,13 @@ const galleryImages = project.gallery.length > 0 ? project.gallery : [{ url: pro
                 width={874}
                 height={1164}
                 widths={[440, 874]}
-                sizes="(max-width: 768px) 100vw, 437px"
+                sizes="(max-width: 960px) 50vw, 400px"
                 loading="lazy"
               />
             </figure>
           ))}
         </div>
-        {galleryImages.length > 6 && <button type="button" class="btn btn--red project__more" id="gallery-more">Load More</button>}
+        {galleryImages.length > 6 && <button type="button" class="btn btn--primary project__more" id="gallery-more">Load More</button>}
       </div>
     </div>
   </section>
@@ -86,14 +88,15 @@ const galleryImages = project.gallery.length > 0 ? project.gallery : [{ url: pro
 
 <style>
   .project {
-    padding-block: 80px 100px;
+    padding-block: 80px 104px;
   }
   .project__layout {
     display: grid;
-    grid-template-columns: 427px 1fr;
-    gap: 40px;
+    grid-template-columns: 440px 1fr;
+    gap: 56px;
     align-items: start;
-    padding-inline: 20px;
+    max-width: 1360px;
+    padding-inline: 40px;
   }
   .project__text {
     font-size: 18px;
@@ -108,20 +111,26 @@ const galleryImages = project.gallery.length > 0 ? project.gallery : [{ url: pro
     font-weight: 700;
   }
   .project__text a {
-    color: var(--dac-red-dark, #c92a38);
+    color: var(--dac-blue);
   }
   .project__text .project__place {
     text-transform: uppercase;
-    font-weight: 400;
+    font-weight: 600;
     color: var(--dac-blue);
   }
   .project__text h1 {
     font-family: var(--font-serif);
-    font-size: 40px;
+    font-size: 44px;
     font-weight: 400;
     line-height: 1.1;
     color: var(--dac-ink-strong);
-    margin: 0 0 10px;
+    margin: 0 0 20px;
+  }
+  .project__facts {
+    background: var(--dac-bg-light);
+    border-top: 4px solid var(--dac-blue);
+    padding: 20px 22px 10px;
+    margin-bottom: 24px;
   }
   .project__text ul {
     margin: 0 0 10px;
@@ -130,7 +139,7 @@ const galleryImages = project.gallery.length > 0 ? project.gallery : [{ url: pro
   .project__gallery {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
+    gap: 16px;
   }
   .project__gallery figure {
     margin: 0;
@@ -148,7 +157,8 @@ const galleryImages = project.gallery.length > 0 ? project.gallery : [{ url: pro
   }
   @media (max-width: 960px) {
     .project__layout {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
+      padding-inline: 22px;
     }
   }
 </style>

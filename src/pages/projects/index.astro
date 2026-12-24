@@ -86,7 +86,7 @@ const totalPages = Math.ceil(projects.length / 10);
             </div>
           ))}
         </div>
-        <button type="button" class="btn btn--red projects__more" id="proj-more">Load More</button>
+        <button type="button" class="btn btn--primary projects__more" id="proj-more">Load More</button>
         <noscript>
           <nav aria-label="Projects archive pages">
             {Array.from({ length: totalPages - 1 }, (_, i) => i + 2).map((n) => <a href={`/projects/page/${n}/`}>Page {n} </a>)}

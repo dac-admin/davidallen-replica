@@ -3501,17 +3501,17 @@
             {
              "t": "icon",
              "icon": "check",
-             "html": "<b>Post-Demolition Renovations</b>Uneven substrates left after tear-outs."
+             "html": "<b>Post-Demolition Renovations:</b> Uneven substrates left after tear-outs."
             },
             {
              "t": "icon",
              "icon": "check",
-             "html": "<b>Structural Movement</b>Concrete deflection, settlement, or slab curl."
+             "html": "<b>Structural Movement:</b> Concrete deflection, settlement, or slab curl."
             },
             {
              "t": "icon",
              "icon": "check",
-             "html": "<b>Material-Specific Tolerances</b>Large format tile requiring 1/8” in 10’ tolerances."
+             "html": "<b>Material-Specific Tolerances:</b> Large format tile requiring 1/8” in 10’ tolerances."
             }
            ]
           }

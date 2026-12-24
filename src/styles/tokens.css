@@ -1,29 +1,3 @@
-/* Brand font, loaded from davidallen.com (it allows cross-site use), so no font file is copied into this repo. */
-@font-face {
-  font-family: 'Stage Grotesk';
-  src: url('https://davidallen.com/wp-content/uploads/2025/01/StageGrotesk-Light.woff') format('woff');
-  font-weight: 300;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Stage Grotesk';
-  src: url('https://davidallen.com/wp-content/uploads/2025/01/StageGrotesk-Regular.woff') format('woff');
-  font-weight: 400;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Stage Grotesk';
-  src: url('https://davidallen.com/wp-content/uploads/2025/01/StageGrotesk-Medium.woff') format('woff');
-  font-weight: 500;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Stage Grotesk';
-  src: url('https://davidallen.com/wp-content/uploads/2025/01/StageGrotesk-Bold.woff') format('woff');
-  font-weight: 600 800;
-  font-display: swap;
-}
-
 /* David Allen Company Design Tokens — 90-95% Visual Parity */
 :root {
   /* Brand Blues */
@@ -33,10 +7,6 @@
   --dac-blue-deep: #1f5a87;
   --dac-blue-light: #43a6d9;
   --dac-blue-tint: #eef4fb;
-
-  /* Signature Accent Red */
-  --dac-red: #e63947;
-  --dac-red-hover: #da2d3b;
 
   /* Neutrals */
   --dac-white: #ffffff;
@@ -56,8 +26,8 @@
   --dac-link: #2b7bb9;
 
   /* Typography Families */
-  --font-sans: 'Stage Grotesk', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
-  --font-serif: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --font-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
 
   /* Type Scale */
   --text-xs: 0.8125rem;
@@ -74,7 +44,7 @@
   --container-narrow: 1100px;
   --header-height: 135px;
   --section-pad-y: clamp(3.5rem, 6vw, 5.5rem);
-  --radius-sm: 5px;
+  --radius-sm: 3px;
   --radius-md: 6px;
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
   --shadow-md: 0 8px 28px rgba(19, 87, 170, 0.12);

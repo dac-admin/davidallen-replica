@@ -1,9 +1,8 @@
 ---
 import { ALLOW_INDEXING } from 'astro:env/client';
-import baskerville400 from '@fontsource/libre-baskerville/files/libre-baskerville-latin-400-normal.woff2?url';
-import baskerville400i from '@fontsource/libre-baskerville/files/libre-baskerville-latin-400-italic.woff2?url';
-import baskerville700 from '@fontsource/libre-baskerville/files/libre-baskerville-latin-700-normal.woff2?url';
-import jakarta from '@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2?url';
+import serif from '@fontsource-variable/source-serif-4/files/source-serif-4-latin-wght-normal.woff2?url';
+import serifItalic from '@fontsource-variable/source-serif-4/files/source-serif-4-latin-wght-italic.woff2?url';
+import sans from '@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2?url';
 import { resolveAsset, isDriveImageUrl, buildFullWidthSrcSet, buildDriveImageUrl, canResize } from '@/lib/assets';
 import { isExcludedFromSearch } from '../../scripts/search-exclusions.mjs';
 
@@ -81,11 +80,11 @@ const robots = !ALLOW_INDEXING ? 'noindex, nofollow' : noindex || isExcludedFrom
 
 const fontFace = (family: string, url: string, weight: string, style = 'normal') =>
   `@font-face{font-family:'${family}';src:url('${url}') format('woff2');font-weight:${weight};font-style:${style};font-display:swap}`;
+// The weight range starts at 400, so "light" text draws at regular weight and stays readable
 const fontCss = [
-  fontFace('Libre Baskerville', baskerville400, '400'),
-  fontFace('Libre Baskerville', baskerville400i, '400', 'italic'),
-  fontFace('Libre Baskerville', baskerville700, '700'),
-  fontFace('Plus Jakarta Sans', jakarta, '200 800'),
+  fontFace('Source Serif 4', serif, '400 700'),
+  fontFace('Source Serif 4', serifItalic, '400 700', 'italic'),
+  fontFace('Hanken Grotesk', sans, '400 800'),
 ].join('');
 
 const organizationSchema = {
@@ -156,12 +155,12 @@ if (jsonLd) {
 <link rel="canonical" href={canonicalUrl} />
 {robots && <meta name="robots" content={robots} />}
 
-<!-- Photos come from Google's image host, the brand sans font from davidallen.com -->
+<!-- Photos come from Google's image host -->
 <link rel="preconnect" href="https://lh3.googleusercontent.com" />
-<link rel="preconnect" href="https://davidallen.com" crossorigin />
 
-<!-- Libre Baskerville (headings) and Plus Jakarta Sans (backup for the brand font) are served with the site -->
-<link rel="preload" as="font" type="font/woff2" href={baskerville400} crossorigin />
+<!-- Both fonts are free ones, served with the site -->
+<link rel="preload" as="font" type="font/woff2" href={serif} crossorigin />
+<link rel="preload" as="font" type="font/woff2" href={sans} crossorigin />
 <style is:inline set:html={fontCss} />
 
 {preloadHref && (

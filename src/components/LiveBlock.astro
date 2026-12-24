@@ -8,6 +8,8 @@ const Self = Astro.self;
 const project = b.t === 'post' ? getProjects().find((p) => p.slug === b.slug) : undefined;
 const lines = b.t === 'heading' ? b.html.split('<br>') : [];
 const tags = project ? [...project.categories.map((c) => ({ ...c, k: 'category' })), ...project.industries.map((c) => ({ ...c, k: 'industry' })), ...project.states.map((c) => ({ ...c, k: 'state' }))] : [];
+// Benefit icons are red picture files; these are shown in the site's blue
+const redIcon = b.t === 'photo' && (b.small || /(design-versatility|cost-effective|eco-friendly|natural-beauty|comfort-underfoot|sound-absorption|design-flexibility)\.png/.test(b.img));
 const icons: Record<string, string> = {
   check: 'M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zm-1.6 16.2-4.6-4.6 1.9-1.9 2.7 2.7 6-6 1.9 1.9z',
   pin: 'M12 1C7.6 1 4 4.6 4 9c0 6 8 14 8 14s8-8 8-14c0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z',
@@ -27,7 +29,7 @@ const icons: Record<string, string> = {
 {b.t === 'heading' && b.red && <p class="lb-kicker" set:html={b.html} />}
 {b.t === 'heading' && !b.red && (
   onPhoto ? (
-    <h2 class="lb-h lb-h--45">{lines.length > 1 ? <Fragment><Fragment set:html={lines[0]} /><br /><span class="red-rule" set:html={lines[1]} /></Fragment> : <span class="red-rule" set:html={b.html} />}</h2>
+    <h2 class="lb-h lb-h--45">{lines.length > 1 ? <Fragment><Fragment set:html={lines[0]} /><br /><span class="rule" set:html={lines[1]} /></Fragment> : <span class="rule" set:html={b.html} />}</h2>
   ) : b.size === 40 || b.size === 45 || b.bar ? (
     <h2 class:list={['dac-heading', { 'dac-heading--white': dark, 'dac-heading--name': b.bar }]} set:html={b.html} />
   ) : b.size === 20 ? (
@@ -45,7 +47,7 @@ const icons: Record<string, string> = {
   <ul class="lb-checks">{b.items.map((i) => <li><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d={icons.check} /></svg><span set:html={i} /></li>)}</ul>
 )}
 {b.t === 'photo' && (
-  <div class:list={['lb-photo', { 'lb-photo--icon': b.small }]}><DriveImage src={b.img} alt={b.alt || ''} width={b.small ? 80 : 550} height={b.small ? 80 : 367} widths={[320, 550, 900]} sizes="(max-width: 960px) 100vw, 550px" loading="lazy" /></div>
+  <div class:list={['lb-photo', { 'lb-photo--icon': b.small, 'lb-photo--blue': redIcon }]}><DriveImage src={b.img} alt={b.alt || ''} width={b.small ? 80 : 550} height={b.small ? 80 : 367} widths={[320, 550, 900]} sizes="(max-width: 960px) 100vw, 550px" loading="lazy" /></div>
 )}
 {b.t === 'callout' && (
   <article class:list={['lb-callout', { 'lb-callout--side': !dark && !b.photo, 'lb-callout--photo': b.photo }]}>
@@ -57,7 +59,7 @@ const icons: Record<string, string> = {
   <figure class="lb-quote"><blockquote set:html={b.html} /><a href="/testimonials/" class="btn btn--sky lb-callout__btn">Hilton Miami</a><figcaption>Client Testimonial</figcaption></figure>
 )}
 {b.t === 'person' && <div class="lb-person"><h3 set:html={b.name} />{b.role && <p set:html={b.role} />}</div>}
-{b.t === 'button' && <a href={b.href} class:list={['btn', (onPhoto || !dark) && !/finished/.test(b.label) ? 'btn--red' : 'btn--sky', { 'btn--mid': /Awards/.test(b.label) }]}>{b.label}</a>}
+{b.t === 'button' && <a href={b.href} class:list={['btn', (onPhoto || !dark) && !/finished/.test(b.label) ? 'btn--primary' : 'btn--sky', { 'btn--mid': /Awards/.test(b.label) }]}>{b.label}</a>}
 {b.t === 'uabb-price-list' && <dl class="lb-prices">{b.items.map((i) => <div><dt>{i.q}</dt><dd>{i.a}</dd></div>)}</dl>}
 {b.t === 'pp-infolist' && b.items.map((i) => <div class="lb-info"><h3 set:html={i.q} /><p set:html={i.a} /></div>)}
 {b.t === 'accordion' && b.items.map((i) => <details class="lb-faq"><summary set:html={i.q} /><div set:html={i.a} /></details>)}
