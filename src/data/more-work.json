@@ -1,0 +1,1143 @@
+{
+ "tennessee": [
+  {
+   "title": "Nashville International Airport",
+   "city": "Nashville",
+   "work": [
+    "terrazzo"
+   ],
+   "award": {
+    "title": "NTMA Honor Award",
+    "year": "2026",
+    "url": "https://ntma.com/awards/nashville-international-airport-2/"
+   }
+  },
+  {
+   "title": "Fairlane Hotel",
+   "city": "Nashville",
+   "work": [
+    "terrazzo"
+   ],
+   "award": {
+    "title": "NTMA Honor Award",
+    "year": "2020",
+    "url": "https://ntma.com/awards/fairlane-hotel/"
+   }
+  },
+  {
+   "title": "Memphis International Airport",
+   "city": "Memphis",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Chattanooga Airport Terminal",
+   "city": "Chattanooga",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Gaylord Opryland Resort",
+   "city": "Nashville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Belmont University College of Medicine",
+   "city": "Nashville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Baptist Memorial Hospital",
+   "city": "Memphis",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Tennessee Tech Engineering Building",
+   "city": "Cookeville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Vanderbilt University Medical Center",
+   "city": "Nashville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "University of Tennessee University Center",
+   "city": "Knoxville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "University of Tennessee Medical Center",
+   "city": "Knoxville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "UTIA Ellington Research Building",
+   "city": "Knoxville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "University of Tennessee Strong Hall",
+   "city": "Knoxville",
+   "work": [
+    "tile"
+   ]
+  },
+  {
+   "title": "East Tennessee State University Academic Building",
+   "city": "Johnson City",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Columbia State Community College Arts and Technology Building",
+   "city": "Franklin",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Carson-Newman University Nursing Building",
+   "city": "Jefferson City",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Tennessee State University Davis Hall",
+   "city": "Nashville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Lee University",
+   "city": "Cleveland",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Hamblen County Justice Center",
+   "city": "Morristown",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Rutherford County Judicial Center",
+   "city": "Murfreesboro",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Memorial Hospital Towers",
+   "city": "Chattanooga",
+   "work": [
+    "terrazzo",
+    "tile"
+   ]
+  },
+  {
+   "title": "Tennessee Oncology",
+   "city": "Nashville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "127 Rosa L. Parks Hotel",
+   "city": "Nashville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "FedExForum",
+   "city": "Memphis",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "CoolSprings Galleria",
+   "city": "Franklin",
+   "work": [
+    "tile"
+   ]
+  },
+  {
+   "title": "Publix",
+   "city": "Knoxville",
+   "work": [
+    "terrazzo"
+   ]
+  }
+ ],
+ "mississippi": [
+  {
+   "title": "Mississippi State University Perry Hall",
+   "city": "Starkville",
+   "work": [
+    "terrazzo"
+   ]
+  }
+ ],
+ "west-virginia": [
+  {
+   "title": "WVU Milan Puskar Center",
+   "city": "Morgantown",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "American Public University System Financial Center",
+   "city": "Charles Town",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "VA Medical Center",
+   "city": "Martinsburg",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Raleigh County Elementary School",
+   "city": "Beckley",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "New River Arts and Sciences Building",
+   "city": "Lewisburg",
+   "work": [
+    "terrazzo"
+   ]
+  }
+ ],
+ "alabama": [
+  {
+   "title": "Huntsville International Airport",
+   "city": "Huntsville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Birmingham-Shuttlesworth International Airport",
+   "city": "Birmingham",
+   "work": [
+    "terrazzo",
+    "tile",
+    "stone"
+   ]
+  },
+  {
+   "title": "Huntsville City Hall",
+   "city": "Huntsville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Huntsville Courthouse",
+   "city": "Huntsville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Grandview Medical Center",
+   "city": "Birmingham",
+   "work": [
+    "terrazzo",
+    "tile"
+   ]
+  },
+  {
+   "title": "Medical West Hospital",
+   "city": "Bessemer",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "South Baldwin Regional Medical Center",
+   "city": "Foley",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Cooper Green Clinic",
+   "city": "Birmingham",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "University of Alabama Ferguson Center",
+   "city": "Tuscaloosa",
+   "work": [
+    "terrazzo",
+    "tile",
+    "stone"
+   ]
+  },
+  {
+   "title": "University of Alabama Sewell-Thomas Stadium",
+   "city": "Tuscaloosa",
+   "work": [
+    "tile"
+   ]
+  },
+  {
+   "title": "Tuskegee University Henderson Hall",
+   "city": "Tuskegee",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Sandra Moon Community Complex",
+   "city": "Huntsville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Wind Creek Casino and Hotel",
+   "city": "Atmore",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Shoals Bank Operations Center",
+   "city": "Muscle Shoals",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Redmont Hotel",
+   "city": "Birmingham",
+   "work": [
+    "tile",
+    "stone"
+   ]
+  }
+ ],
+ "kentucky": [
+  {
+   "title": "Apple Store Oxmoor",
+   "city": "Louisville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Publix",
+   "city": "Louisville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Publix Gateway Commons",
+   "city": "Owensboro",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Publix Yellow Banks Square",
+   "city": "Owensboro",
+   "work": [
+    "terrazzo"
+   ]
+  }
+ ],
+ "maryland": [
+  {
+   "title": "Johns Hopkins Hospital Clinical Building",
+   "city": "Baltimore",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Cole Field House",
+   "city": "College Park",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Howard Community College",
+   "city": "Columbia",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Montgomery College Science East",
+   "city": "Rockville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Fairmont Heights High School",
+   "city": "Capitol Heights",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Gaithersburg High School",
+   "city": "Gaithersburg",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Bullis School",
+   "city": "Potomac",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Washington Adventist Hospital",
+   "city": "Silver Spring",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "I-95 Travel Plazas",
+   "city": "Aberdeen",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Wegmans",
+   "city": "Rockville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Marriott Headquarters Hotel",
+   "city": "Bethesda",
+   "work": [
+    "tile",
+    "stone"
+   ]
+  }
+ ],
+ "dc": [
+  {
+   "title": "Smithsonian Freer Gallery of Art",
+   "city": "Washington",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "George Washington University Museum",
+   "city": "Washington",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Georgetown University South Student Center",
+   "city": "Washington",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "The Wharf, Phase 2",
+   "city": "Washington",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "City Market at O Street",
+   "city": "Washington",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "DC International School",
+   "city": "Washington",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Paul Public Charter School",
+   "city": "Washington",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "H&M Georgetown",
+   "city": "Washington",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "655 New York Avenue",
+   "city": "Washington",
+   "work": [
+    "terrazzo"
+   ]
+  }
+ ],
+ "north-carolina": [
+  {
+   "title": "Charlotte Douglas International Airport Concourse E",
+   "city": "Charlotte",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "NC State James B. Hunt Jr. Library",
+   "city": "Raleigh",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "NC State Fitts-Woolard Hall",
+   "city": "Raleigh",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "NC State Integrative Sciences Building",
+   "city": "Raleigh",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Duke Medicine Pavilion",
+   "city": "Durham",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Wake County Justice Center",
+   "city": "Raleigh",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Durham County Justice Center",
+   "city": "Durham",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "UNC Dental Sciences Building",
+   "city": "Chapel Hill",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "UNC Hospitals Hillsborough Campus",
+   "city": "Hillsborough",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "East Carolina University Student Union",
+   "city": "Greenville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "East Carolina University School of Dental Medicine",
+   "city": "Greenville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "High Point University Arena",
+   "city": "High Point",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Elon University Global Neighborhood",
+   "city": "Elon",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Centene East Coast Headquarters",
+   "city": "Charlotte",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Wake Tech Health Sciences Building",
+   "city": "Raleigh",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Wake County Public Health",
+   "city": "Raleigh",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Coastal Carolina Regional Airport",
+   "city": "New Bern",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Moore County Courthouse",
+   "city": "Carthage",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Rocky Mount High School",
+   "city": "Rocky Mount",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Apex High School",
+   "city": "Apex",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Apex Friendship High School",
+   "city": "Apex",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Willow Spring High School",
+   "city": "Fuquay-Varina",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Fuquay-Varina High School",
+   "city": "Fuquay-Varina",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Southern Pines Elementary School",
+   "city": "Southern Pines",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Pinehurst Elementary School",
+   "city": "Pinehurst",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Aberdeen Elementary School",
+   "city": "Aberdeen",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Grier Middle School",
+   "city": "Gastonia",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Washington PK-12 School",
+   "city": "Plymouth",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Wegmans Ballantyne",
+   "city": "Charlotte",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Publix Peace Street",
+   "city": "Raleigh",
+   "work": [
+    "terrazzo"
+   ]
+  }
+ ],
+ "virginia": [
+  {
+   "title": "National Museum of the United States Army",
+   "city": "Fort Belvoir",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Art Museums of Colonial Williamsburg",
+   "city": "Williamsburg",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Richmond International Airport Concourse A",
+   "city": "Richmond",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Virginia Beach City Hall",
+   "city": "Virginia Beach",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Virginia Tech Innovation Campus",
+   "city": "Alexandria",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Inova Women's Hospital",
+   "city": "Falls Church",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "UVA Musculoskeletal Center at Ivy Road",
+   "city": "Charlottesville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Carilion Clinic Tanglewood",
+   "city": "Roanoke",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "VCU STEM Building",
+   "city": "Richmond",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Virginia General Assembly Building",
+   "city": "Richmond",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Virginia State University Academic Commons",
+   "city": "Petersburg",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Washington County Courthouse",
+   "city": "Abingdon",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Great Neck Middle School",
+   "city": "Virginia Beach",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Princess Anne Middle School",
+   "city": "Virginia Beach",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Kellam High School",
+   "city": "Virginia Beach",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "College Park Elementary School",
+   "city": "Virginia Beach",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Falling Creek Middle School",
+   "city": "Richmond",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Manchester Middle School",
+   "city": "Richmond",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Mecklenburg County Middle and High School",
+   "city": "Boydton",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Crossroads PreK-8 School",
+   "city": "Norfolk",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Page Middle School",
+   "city": "Gloucester",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Old Hundred Elementary School",
+   "city": "Midlothian",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Publix",
+   "city": "Virginia Beach",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Publix",
+   "city": "Suffolk",
+   "work": [
+    "terrazzo"
+   ]
+  }
+ ],
+ "south-carolina": [
+  {
+   "title": "Greenville County Administration Building",
+   "city": "Greenville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "MUSC College of Health Professions",
+   "city": "Charleston",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "College of Charleston Simons Center",
+   "city": "Charleston",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "College of Charleston Stern Center",
+   "city": "Charleston",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Clemson University Daniel Hall",
+   "city": "Clemson",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Clemson University Littlejohn Coliseum",
+   "city": "Clemson",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "GSP International Airport Rental Car Facility",
+   "city": "Greer",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Richland Two Performing Arts Center",
+   "city": "Columbia",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Fort Mill High School #3",
+   "city": "Fort Mill",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Pendleton High School",
+   "city": "Pendleton",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Lake Wylie High School",
+   "city": "York",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "James F. Byrnes High School",
+   "city": "Duncan",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Lexington Elementary School",
+   "city": "Lexington",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Tyger River Elementary School",
+   "city": "Duncan",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Wellford Academy",
+   "city": "Wellford",
+   "work": [
+    "terrazzo"
+   ]
+  }
+ ],
+ "georgia": [
+  {
+   "title": "Atlanta Airport Plane Train Tunnel",
+   "city": "Atlanta",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Children's Healthcare of Atlanta North Druid Hills",
+   "city": "Atlanta",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Georgia World Congress Center",
+   "city": "Atlanta",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Savannah Convention Center",
+   "city": "Savannah",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Chatham County Courthouse",
+   "city": "Savannah",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Northeast Georgia Medical Center",
+   "city": "Gainesville",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Piedmont Athens Regional Patient Tower",
+   "city": "Athens",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Phoebe Putney Emergency and Intensive Care",
+   "city": "Albany",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Columbus Museum",
+   "city": "Columbus",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Toombs County Judicial Complex",
+   "city": "Lyons",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Langford Middle School",
+   "city": "Augusta",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Publix Madison Yards",
+   "city": "Atlanta",
+   "work": [
+    "terrazzo"
+   ]
+  }
+ ],
+ "florida": [
+  {
+   "title": "District One Medical Examiner Facility",
+   "city": "Milton",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Publix",
+   "city": "Lakeland",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Publix",
+   "city": "Melbourne",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Publix",
+   "city": "Celebration",
+   "work": [
+    "terrazzo"
+   ]
+  },
+  {
+   "title": "Publix",
+   "city": "Hollywood",
+   "work": [
+    "terrazzo"
+   ]
+  }
+ ]
+}

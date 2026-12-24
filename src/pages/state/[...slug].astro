@@ -7,7 +7,8 @@ import LocationText from '@/components/LocationText.astro';
 import OfficeCards from '@/components/OfficeCards.astro';
 import { cities, getAwardsBySlug, getOffices, getStateContent } from '@/lib/locations';
 import tilePhotos from '@/data/tile-photos.json';
-import { getTaxonomyRoutes, getProjects, type TaxonomyRoute } from '@/lib/siteData';
+import MoreWorkList from '@/components/MoreWorkList.astro';
+import { getTaxonomyRoutes, getProjects, getMoreWork, type TaxonomyRoute } from '@/lib/siteData';
 
 export function getStaticPaths() {
   const routes = getTaxonomyRoutes().filter((r) => r.kind === 'state');
@@ -26,7 +27,8 @@ const allProjects = getProjects();
 const matched = allProjects.filter(
   (p) => p.states.some((s) => s.slug === route.slug) || route.linkedPaths.includes(p.path)
 );
-if (matched.length === 0) throw new Error(`No projects match ${route.path}. Tag some, or redirect the page.`);
+const more = route.pageNum === 1 ? getMoreWork(route.slug) : [];
+if (matched.length === 0 && more.length === 0) throw new Error(`No projects match ${route.path}. Tag some, or redirect the page.`);
 
 const perPage = 10;
 const startIdx = (route.pageNum - 1) * perPage;
@@ -85,7 +87,7 @@ const siblingPages = getTaxonomyRoutes()
 
   {stateCities.length > 0 && <CityTiles heading={`Cities and Metro Areas in ${inState}`} cities={stateCities} />}
 
-  <LocationProjects
+  {matched.length > 0 && <LocationProjects
     heading={`Projects in ${inState}`}
     projects={items}
     awards={content ? getAwardsBySlug(content.awards) : []}
@@ -102,7 +104,9 @@ const siblingPages = getTaxonomyRoutes()
         )}
       </nav>
     )}
-  </LocationProjects>
+  </LocationProjects>}
+
+  {more.length > 0 && <MoreWorkList heading={matched.length ? `More Work in ${inState}` : `Projects in ${inState}`} jobs={more} />}
 
   {content && <OfficeCards heading="Contact Our Office" offices={getOffices(content.offices)} />}
 </BaseLayout>

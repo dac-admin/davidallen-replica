@@ -1,6 +1,6 @@
 ---
 import DriveImage from '@/components/DriveImage.astro';
-import { getProjects } from '@/lib/siteData';
+import { getProjects, getMoreWork } from '@/lib/siteData';
 import photos from '@/data/project-photos.json';
 import shapes from '@/data/map-states.json';
 
@@ -19,35 +19,35 @@ const nudge: Record<string, number[]> = { FL: [800, 590], VA: [858, 172], KY: [6
 
 // Each floor and its epoxy color. No two states that touch may share a floor.
 const floors: Record<string, string> = {
-  cloud: '#dbdfe0', cream: '#eadfc9', stone: '#a8aeb1', royal: '#015086', aqua: '#34a3b6', gold: '#ddb835',
+  cream: '#eadfc9', stone: '#a8aeb1', royal: '#015086', aqua: '#34a3b6', gold: '#ddb835',
   emerald: '#348a5d', orange: '#eb882c', lime: '#97a554', indigo: '#514c7e', copper: '#b16a37', charcoal: '#383c49',
 };
 const names = Object.keys(floors);
 const floorOf: Record<string, string> = {
   NC: 'royal', FL: 'aqua', VA: 'gold', SC: 'lime', GA: 'orange', DC: 'emerald', MD: 'charcoal', AL: 'indigo', OK: 'copper', KY: 'emerald',
-  TN: 'cloud', AR: 'stone', MS: 'cream', WV: 'stone', DE: 'cream',
+  TN: 'aqua', AR: 'stone', MS: 'gold', WV: 'orange', DE: 'cream',
 };
 
 const states = shapes.map((s) => {
   const list = projects.filter((p) => p.states.some((t) => t.slug === s.slug));
-  // Alabama goes quiet where it has nothing to show; its neighbors are never stone
-  const floor = s.ab === 'AL' && !list.length ? 'stone' : floorOf[s.ab];
-  return { ...s, list, floor, pin: offshore[s.ab] ?? nudge[s.ab] ?? s.c };
+  const more = getMoreWork(s.slug).filter((j) => !category || j.work.includes(category));
+  const floor = floorOf[s.ab];
+  return { ...s, list, more, total: list.length + more.length, floor, pin: offshore[s.ab] ?? nudge[s.ab] ?? s.c };
 });
-const active = states.filter((s) => s.list.length).sort((a, b) => b.list.length - a.list.length);
+const active = states.filter((s) => s.total).sort((a, b) => b.total - a.total);
 const kind = category ? `${category} ` : '';
 const count = (n: number) => `${n} ${kind}${n === 1 ? 'project' : 'projects'}`;
 // A state page lists every kind of work, so only the unfiltered map can promise a number
-const button = (s: { name: string; list: unknown[] }) => category ? 'See every project' : s.list.length > 1 ? `See all ${s.list.length} projects` : `See ${s.name}`;
+const button = (s: { name: string; total: number }) => category ? 'See every project' : s.total > 1 ? `See all ${s.total} projects` : `See ${s.name}`;
 const photo = (p: { slug: string; heroImage: string }) => (photos as Record<string, string>)[p.slug] ?? p.heroImage;
 ---
 
 <div class="tmap" data-tiles={`${base}/terrazzo/`} data-floors={JSON.stringify(floors)}>
   <div class="tmap__panel">
-    {active.map((s, i) => (
+    {[...active, ...states.filter((s) => !s.total)].map((s, i) => (
       <div class="tmap__state" data-panel={s.ab} hidden={i > 0}>
         <h3>{s.name}</h3>
-        <p class="tmap__count">{count(s.list.length)}</p>
+        <p class="tmap__count">{s.total ? count(s.total) : 'No projects listed yet'}</p>
         <ul>
           {s.list.slice(0, 3).map((p) => (
             <li>
@@ -57,8 +57,14 @@ const photo = (p: { slug: string; heroImage: string }) => (photos as Record<stri
               </a>
             </li>
           ))}
+          {s.more.slice(0, s.list.length ? Math.max(0, 3 - s.list.length) : 5).map((j) => (
+            <li class="tmap__job">
+              <strong>{j.title}</strong>
+              <span>{j.award ? `${j.city}, ${j.award.year} ${j.award.title}` : j.city}</span>
+            </li>
+          ))}
         </ul>
-        <a class="btn btn--primary" href={`/state/${s.slug}/`}>{button(s)}</a>
+        {s.total ? <a class="btn btn--primary" href={`/state/${s.slug}/`}>{button(s)}</a> : <a class="btn btn--primary" href="/estimates-bidding/">Request an Estimate</a>}
       </div>
     ))}
   </div>
@@ -75,12 +81,15 @@ const photo = (p: { slug: string; heroImage: string }) => (photos as Record<stri
       <g class="tmap__strip">{states.map((s) => <path d={s.d} />)}</g>
       <path class="tmap__picked tmap__picked--edge" d={active[0].d} />
       <path class="tmap__picked" d={active[0].d} />
+      {states.filter((s) => !s.total).map((s) => (
+        <a href="/estimates-bidding/" data-ab={s.ab} aria-label={`${s.name}: request an estimate`}><path class="tmap__hit" d={s.d} /></a>
+      ))}
       {active.map((s) => (
-        <a href={`/state/${s.slug}/`} data-ab={s.ab} aria-label={`${s.name}: ${count(s.list.length)}`} class:list={{ 'is-on': s === active[0] }}>
+        <a href={`/state/${s.slug}/`} data-ab={s.ab} aria-label={`${s.name}: ${count(s.total)}`} class:list={{ 'is-on': s === active[0] }}>
           <path class="tmap__hit" d={s.d} />
           {offshore[s.ab] && <path class="tmap__lead" d={`M${s.c.join()}L${s.pin.join()}`} />}
           <g transform={`translate(${s.pin.join()})`}>
-            <g class="tmap__pin"><circle r="19" /><text dy="6">{s.list.length}</text></g>
+            <g class="tmap__pin"><circle r="19" /><text dy="6">{s.total}</text></g>
           </g>
         </a>
       ))}
@@ -139,6 +148,17 @@ const photo = (p: { slug: string; heroImage: string }) => (photos as Record<stri
     font-weight: 600;
     line-height: 1.3;
     text-decoration: none;
+  }
+
+  .tmap__job {
+    margin-bottom: 14px;
+    font-size: 17px;
+    line-height: 1.3;
+  }
+
+  .tmap__job strong,
+  .tmap__job span {
+    display: block;
   }
 
   .tmap__state li a:hover span {
@@ -306,7 +326,7 @@ const photo = (p: { slug: string; heroImage: string }) => (photos as Record<stri
     const links = [...root.querySelectorAll<SVGAElement>('.tmap__top a')];
     const picked = root.querySelectorAll('.tmap__picked');
     const floor = root.querySelector<HTMLElement>('.tmap__floor')!;
-    let current = links[0].dataset.ab!;
+    let current = root.querySelector<SVGAElement>('.tmap__top a.is-on')!.dataset.ab!;
     let pour: ((ab: string, x?: number, y?: number) => void) | null = null;
 
     const toMap = (e: PointerEvent) => {

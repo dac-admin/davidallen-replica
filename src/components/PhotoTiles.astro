@@ -1,12 +1,13 @@
 ---
 import DriveImage from '@/components/DriveImage.astro';
-const { tiles } = Astro.props as { tiles: { title: string; href: string; count: number; image?: string }[] };
+const { tiles } = Astro.props as { tiles: { title: string; href: string; count: number; image?: string; floor?: string }[] };
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
 <section class="tiles">
   <div class="container container--wide tiles__grid">
     {tiles.map((t) => (
-      <a href={t.href} class="tile">
+      <a href={t.href} class="tile" style={!t.image && t.floor ? `background-image:url(${base}/terrazzo/${t.floor}.webp);background-size:420px` : undefined}>
         {t.image && <DriveImage src={t.image} alt="" width={870} height={600} widths={[440, 870]} sizes="(max-width: 768px) 100vw, 435px" loading="lazy" />}
         <span class="tile__label">
           <h2>{t.title}</h2>

@@ -1,3 +1,4 @@
+import moreWorkData from '@/data/more-work.json';
 import rawSiteData from '@/data/site-data.json';
 import projectPhotos from '@/data/project-photos.json';
 
@@ -132,8 +133,37 @@ export function getSamples(): SampleItem[] {
   return data.samples || [];
 }
 
+export interface MoreWork {
+  title: string;
+  city: string;
+  work: string[];
+  award?: { title: string; year: string; url: string };
+}
+
+// Finished jobs with no project page or photos yet, by state
+const moreWork = moreWorkData as Record<string, MoreWork[]>;
+export const getMoreWork = (state: string): MoreWork[] => moreWork[state] || [];
+
+// States known only from that list get a page of their own
+const extraStates: TaxonomyRoute[] = Object.keys(moreWork)
+  .filter((slug) => !(data.taxonomyRoutes || []).some((r) => r.kind === 'state' && r.slug === slug))
+  .map((slug) => {
+    const name = slug.split('-').map((w) => w[0].toUpperCase() + w.slice(1)).join(' ');
+    return {
+      kind: 'state',
+      slug,
+      pageNum: 1,
+      path: `/state/${slug}/`,
+      title: `${name} Commercial Flooring Projects`,
+      seoTitle: `${name} Flooring Projects | David Allen`,
+      metaDescription: `See where David Allen Company has installed commercial flooring in ${name}, including ${moreWork[slug][0].title} in ${moreWork[slug][0].city}.`,
+      robots: 'index, follow',
+      linkedPaths: [],
+    } as TaxonomyRoute;
+  });
+
 export function getTaxonomyRoutes(): TaxonomyRoute[] {
-  return data.taxonomyRoutes || [];
+  return [...(data.taxonomyRoutes || []), ...extraStates];
 }
 
 export function getCorePage(pagePath: string): CorePageData | undefined {

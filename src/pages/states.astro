@@ -5,7 +5,7 @@ import tilePhotos from '@/data/tile-photos.json';
 import PhotoTiles from '@/components/PhotoTiles.astro';
 import CityTiles from '@/components/CityTiles.astro';
 import { cities } from '@/lib/locations';
-import { getTaxonomyRoutes, getProjects } from '@/lib/siteData';
+import { getTaxonomyRoutes, getProjects, getMoreWork } from '@/lib/siteData';
 import { getSeoForPath } from '@/lib/content';
 
 const shortName = (t: string) => t.replace(/( Commercial)?( Flooring)?( Projects)?$/, '');
@@ -15,7 +15,7 @@ const stateRoutes = getTaxonomyRoutes()
   .filter((r) => r.kind === 'state' && r.pageNum === 1)
   .map((r) => ({
     ...r,
-    count: projects.filter((p) => p.states.some((s) => s.slug === r.slug)).length,
+    count: projects.filter((p) => p.states.some((s) => s.slug === r.slug)).length + getMoreWork(r.slug).length,
   }))
   .sort((a, b) => a.title.localeCompare(b.title));
 ---
@@ -41,6 +41,6 @@ const stateRoutes = getTaxonomyRoutes()
     ]}
   />
 
-  <PhotoTiles tiles={stateRoutes.filter((r) => r.count > 0).map((r) => ({ title: shortName(r.title), href: r.path, count: r.count, image: (tilePhotos as Record<string, string>)[`state:${shortName(r.title)}`] || projects.find((p) => p.states.some((x) => x.slug === r.slug))?.heroImage }))} />
+  <PhotoTiles tiles={stateRoutes.filter((r) => r.count > 0).map((r) => ({ title: shortName(r.title), href: r.path, floor: ({ tennessee: 'aqua', mississippi: 'gold', 'west-virginia': 'orange' } as Record<string, string>)[r.slug], count: r.count, image: (tilePhotos as Record<string, string>)[`state:${shortName(r.title)}`] || projects.find((p) => p.states.some((x) => x.slug === r.slug))?.heroImage }))} />
   <CityTiles heading="Projects by City and Metro Area" cities={cities} />
 </BaseLayout>

@@ -1,0 +1,54 @@
+---
+import type { MoreWork } from '@/lib/siteData';
+
+const { heading, jobs } = Astro.props as { heading: string; jobs: MoreWork[] };
+const trade = (w: string) => w[0].toUpperCase() + w.slice(1);
+---
+
+<section class="section more">
+  <div class="container container--wide">
+    <h2 class="dac-heading">{heading}</h2>
+    <ul>
+      {jobs.map((j) => (
+        <li>
+          <h3>{j.title}</h3>
+          <p>{j.city} <span aria-hidden="true">|</span> {j.work.map(trade).join(', ')}</p>
+          {j.award && <a href={j.award.url}>{j.award.year} {j.award.title}</a>}
+        </li>
+      ))}
+    </ul>
+    <a class="btn btn--primary" href="/estimates-bidding/">Request an Estimate</a>
+  </div>
+</section>
+
+<style>
+  .more ul {
+    list-style: none;
+    margin: 0 0 40px;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+    column-gap: 40px;
+  }
+  .more li {
+    padding: 18px 0;
+    border-top: 1px solid var(--dac-border-strong);
+  }
+  .more h3 {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: var(--dac-blue);
+    margin: 0 0 4px;
+  }
+  .more p {
+    font-size: 17px;
+    margin: 0;
+  }
+  .more li a {
+    display: inline-block;
+    margin-top: 6px;
+    font-weight: 600;
+  }
+</style>
